@@ -1,0 +1,4798 @@
+{
+ "relations": [
+  {
+   "id": 1,
+   "fromName": "ONE OK ROCK",
+   "toName": "RADWIMPS",
+   "from": "one-ok-rock",
+   "to": "radwimps",
+   "type": "対バン",
+   "typeDetail": "対バン",
+   "directed": false,
+   "summary": "2015-11-25、横浜アリーナ「10th ANNIVERSARY LIVE TOUR RADWIMPSの胎盤」でONE OK ROCKが対バン出演。アンコールで野田洋次郎×Taka「バイ・マイ・サイ」、両バンド全員で「有心論」を共演。",
+   "level": "一次資料",
+   "sources": [
+    {
+     "title": "RADWIMPS公式「RADWIMPSの胎盤 - ライブレポート」",
+     "url": "https://radwimps.jp/10th/taiban/repo1125.php"
+    }
+   ],
+   "mediator": null
+  },
+  {
+   "id": 2,
+   "fromName": "RADWIMPS",
+   "toName": "BUMP OF CHICKEN",
+   "from": "radwimps",
+   "to": "bump-of-chicken",
+   "type": "対バン",
+   "typeDetail": "対バン",
+   "directed": false,
+   "summary": "2025-11-22、横浜アリーナ「RADWIMPS 20th ANNIVERSARY LIVE TOUR」にBUMP OF CHICKENがゲスト出演するツーマンが実現。RADWIMPSはBUMP「アルエ」をカバー、アンコールは両バンド6人で「同じドアをくぐれたら」を演奏。",
+   "level": "専門媒体",
+   "sources": [
+    {
+     "title": "音楽ナタリー「RADWIMPS × BUMP OF CHICKEN、揺るぎない絆に満ちた“伝説の一夜”」",
+     "url": "https://natalie.mu/music/news/650153"
+    }
+   ],
+   "mediator": null
+  },
+  {
+   "id": 3,
+   "fromName": "ONE OK ROCK",
+   "toName": "RADWIMPS",
+   "from": "one-ok-rock",
+   "to": "radwimps",
+   "type": "制作陣（直接）",
+   "typeDetail": "制作陣（直接・個人名義コラボ）",
+   "directed": false,
+   "summary": "熊本地震被災地支援として「野田洋次郎／Taka」名義で「バイ・マイ・サイ」新録バージョンを配信。※バンド名義ではなく両ボーカルの個人名義コラボとして記録する（対バン #1 での共演が起点）。\n日付の確認（v2追加調査）: 音楽ナタリー記事は2016年4月28日 19:27掲載で、本文が同日に新録版を「配信した」と報じている。よって「4月28日」は記事掲載日であると同時に配信開始日と判断する（配信開始時刻や事前告知の有無は未確認）。",
+   "level": "専門媒体",
+   "sources": [
+    {
+     "title": "音楽ナタリー「RADWIMPS野田洋次郎、Takaと歌う『バイ・マイ・サイ』で被災地支援」",
+     "url": "https://natalie.mu/music/news/185485"
+    }
+   ],
+   "mediator": null
+  },
+  {
+   "id": 4,
+   "fromName": "ONE OK ROCK",
+   "toName": "Official髭男dism",
+   "from": "one-ok-rock",
+   "to": "official-higedan-dism",
+   "type": "制作陣（直接）",
+   "typeDetail": "制作陣（直接・個人名義客演）",
+   "directed": false,
+   "summary": "ONE OK ROCK『Luxury Disease』日本盤収録「Gravity feat. 藤原聡（Official髭男dism）」（2022年）で、藤原聡が個人名義でフィーチャリング参加。ROCK IN JAPAN FESTIVAL 2022のワンオクステージへのサプライズ共演が先行。",
+   "level": "専門媒体",
+   "sources": [
+    {
+     "title": "音楽ナタリー「ONE OK ROCK新曲『Gravity』にOfficial髭男dismの藤原聡が参加」",
+     "url": "https://natalie.mu/music/news/491120"
+    },
+    {
+     "title": "ORICON",
+     "url": "https://www.oricon.co.jp/news/2247125/"
+    }
+   ],
+   "mediator": null
+  },
+  {
+   "id": 6,
+   "fromName": "RADWIMPS",
+   "toName": "SEKAI NO OWARI",
+   "from": "radwimps",
+   "to": "sekai-no-owari",
+   "type": "制作陣（カバー参加）",
+   "typeDetail": "制作陣（カバー参加）",
+   "directed": false,
+   "summary": "同トリビュート盤でSEKAI NO OWARIが「最大公約数」をカバー（編曲・プロデュースはセカオワ自身）。",
+   "level": "専門媒体",
+   "sources": [
+    {
+     "title": "ORICON「RADWIMPSトリビュートアルバム、全収録内容が明らかに」",
+     "url": "https://www.oricon.co.jp/news/2419539/full/"
+    },
+    {
+     "title": "音楽ナタリー",
+     "url": "https://natalie.mu/music/news/647244/comment"
+    }
+   ],
+   "mediator": null
+  },
+  {
+   "id": 7,
+   "fromName": "RADWIMPS",
+   "toName": "YOASOBI",
+   "from": "radwimps",
+   "to": "yoasobi",
+   "type": "制作陣（カバー参加）",
+   "typeDetail": "制作陣（カバー参加）",
+   "directed": false,
+   "summary": "同トリビュート盤でYOASOBIが「会心の一撃」をカバー。",
+   "level": "一次資料",
+   "sources": [
+    {
+     "title": "RADWIMPS公式「トリビュートアルバム『Dear Jubilee』全参加アーティスト&楽曲発表」",
+     "url": "https://radwimps.jp/news/16308/"
+    }
+   ],
+   "mediator": null
+  },
+  {
+   "id": 8,
+   "fromName": "RADWIMPS",
+   "toName": "Mrs. GREEN APPLE",
+   "from": "radwimps",
+   "to": "mrs-green-apple",
+   "type": "制作陣（カバー参加）",
+   "typeDetail": "制作陣（カバー参加）",
+   "directed": false,
+   "summary": "同トリビュート盤でMrs. GREEN APPLEが「狭心症」をカバー。",
+   "level": "一次資料",
+   "sources": [
+    {
+     "title": "RADWIMPS公式",
+     "url": "https://radwimps.jp/news/16308/"
+    }
+   ],
+   "mediator": null
+  },
+  {
+   "id": 9,
+   "fromName": "RADWIMPS",
+   "toName": "ヨルシカ",
+   "from": "radwimps",
+   "to": "yorushika",
+   "type": "制作陣（カバー参加）",
+   "typeDetail": "制作陣（カバー参加）",
+   "directed": false,
+   "summary": "同トリビュート盤でヨルシカが「DARMA GRAND PRIX」をカバー。",
+   "level": "一次資料",
+   "sources": [
+    {
+     "title": "RADWIMPS公式",
+     "url": "https://radwimps.jp/news/16308/"
+    }
+   ],
+   "mediator": null
+  },
+  {
+   "id": 10,
+   "fromName": "YOASOBI",
+   "toName": "緑黄色社会",
+   "from": "yoasobi",
+   "to": "ryokuoushoku-shakai",
+   "type": "制作陣（間接）",
+   "typeDetail": "制作陣（間接／媒介者:東京スカパラダイスオーケストラ）",
+   "directed": false,
+   "summary": "スカパラ「管楽器3部作」で幾田りらが「Free Free Free feat.幾田りら」、長屋晴子（緑黄色社会）が完結作「青い春のエチュード feat.長屋晴子」のゲストボーカルを担当し、両曲とも『JUNK or GEM』に収録。※幾田りら・長屋晴子はいずれも個人名義での客演であり、両者の直接の共演・共作ではない。",
+   "level": "専門媒体",
+   "sources": [
+    {
+     "title": "ORICON「スカパラ、新曲ボーカルはリョクシャカ長屋晴子」",
+     "url": "https://www.oricon.co.jp/news/2266148/full/"
+    },
+    {
+     "title": "TOWER RECORDS ONLINE",
+     "url": "http://tower.jp/article/news/2023/02/02/tg010"
+    }
+   ],
+   "mediator": "東京スカパラダイスオーケストラ"
+  },
+  {
+   "id": 11,
+   "fromName": "Mrs. GREEN APPLE",
+   "toName": "Official髭男dism",
+   "from": "mrs-green-apple",
+   "to": "official-higedan-dism",
+   "type": "制作陣（間接）",
+   "typeDetail": "制作陣（間接／媒介者:蔦谷好位置＝KERENMI）",
+   "directed": false,
+   "summary": "KERENMI 1stアルバム『1』（2020年）に藤原聡「ROOFTOPS feat. 藤原聡」と大森元貴「103 feat. motoki ohmori」（蔦谷との共作）が同居。※藤原・大森はいずれも個人名義での参加であり、両者の直接の共作ではない。",
+   "level": "専門媒体",
+   "sources": [
+    {
+     "title": "Real Sound",
+     "url": "https://realsound.jp/2020/01/post-493390.html"
+    },
+    {
+     "title": "Billboard JAPAN",
+     "url": "https://www.billboard-japan.com/d_news/detail/85641/2"
+    }
+   ],
+   "mediator": "蔦谷好位置＝KERENMI"
+  },
+  {
+   "id": 12,
+   "fromName": "SEKAI NO OWARI",
+   "toName": "Official髭男dism",
+   "from": "sekai-no-owari",
+   "to": "official-higedan-dism",
+   "type": "制作陣（間接）",
+   "typeDetail": "制作陣（間接／媒介者:蔦谷好位置）",
+   "directed": false,
+   "summary": "セカオワ「周波数」（2020年）は蔦谷好位置との共同プロデュース。ヒゲダン藤原聡はKERENMI第1弾「ROOFTOPS feat.藤原聡」に個人名義で客演。両組の直接の共作ではない。",
+   "level": "専門媒体",
+   "sources": [
+    {
+     "title": "音楽ナタリー（周波数）",
+     "url": "https://natalie.mu/music/news/382410"
+    },
+    {
+     "title": "音楽ナタリー（KERENMI）",
+     "url": "https://natalie.mu/music/news/309226"
+    }
+   ],
+   "mediator": "蔦谷好位置"
+  },
+  {
+   "id": 13,
+   "fromName": "SEKAI NO OWARI",
+   "toName": "back number",
+   "from": "sekai-no-owari",
+   "to": "back-number",
+   "type": "制作陣（間接）",
+   "typeDetail": "制作陣（間接／媒介者:蔦谷好位置）",
+   "directed": false,
+   "summary": "セカオワ「周波数」の蔦谷との共同プロデュースと、back number楽曲での蔦谷の編曲・プロデュースを介する関係。両組の直接の共作ではない。\n曲ごとのクレジット確認（v2追加調査）: 「高嶺の花子さん」（2013年）編曲: back number & 蔦谷好位置、プロデューサー: 蔦谷好位置（シングルクレジット）。セカオワ側は「周波数」の共同プロデュース（音楽ナタリー）。",
+   "level": "専門媒体",
+   "sources": [
+    {
+     "title": "音楽ナタリー",
+     "url": "https://natalie.mu/music/news/382410"
+    },
+    {
+     "title": "「高嶺の花子さん」クレジット",
+     "url": "https://ja.wikipedia.org/wiki/高嶺の花子さん"
+    }
+   ],
+   "mediator": "蔦谷好位置"
+  },
+  {
+   "id": 14,
+   "fromName": "back number",
+   "toName": "Official髭男dism",
+   "from": "back-number",
+   "to": "official-higedan-dism",
+   "type": "制作陣（間接）",
+   "typeDetail": "制作陣（間接／媒介者:蔦谷好位置）",
+   "directed": false,
+   "summary": "back number楽曲での蔦谷の編曲・プロデュースと、藤原聡のKERENMI客演（個人名義）の組み合わせ。両組の直接の共作ではない。\n曲ごとのクレジット確認（v2追加調査）: 「繋いだ手から」編曲: 蔦谷好位置・back number（歌ネット個別ページ、発売日2014/03/19）。v1で同ページを「高嶺の花子さん」の裏付けにも流用していた点を分離し、各曲のクレジットに差し替えた。",
+   "level": "専門媒体",
+   "sources": [
+    {
+     "title": "歌ネット「繋いだ手から」",
+     "url": "https://www.uta-net.com/song/160780/"
+    },
+    {
+     "title": "音楽ナタリー（KERENMI）",
+     "url": "https://natalie.mu/music/news/309226"
+    }
+   ],
+   "mediator": "蔦谷好位置"
+  },
+  {
+   "id": 15,
+   "fromName": "Mrs. GREEN APPLE",
+   "toName": "back number",
+   "from": "mrs-green-apple",
+   "to": "back-number",
+   "type": "制作陣（間接）",
+   "typeDetail": "制作陣（間接／媒介者:蔦谷好位置）",
+   "directed": false,
+   "summary": "蔦谷好位置はback numberのプロデューサーとして公式プロフィールに明記され、大森元貴とはKERENMI「103」を個人名義で共作。直接の共作・対バンではない。",
+   "level": "専門媒体",
+   "sources": [
+    {
+     "title": "J-WAVE「蔦谷好位置 NAVIGATORS PROFILE」",
+     "url": "https://www.j-wave.co.jp/contents/navigator/tsutayakoichi.html"
+    },
+    {
+     "title": "Billboard JAPAN",
+     "url": "https://www.billboard-japan.com/d_news/detail/85641/2"
+    }
+   ],
+   "mediator": "蔦谷好位置"
+  },
+  {
+   "id": 16,
+   "fromName": "King Gnu",
+   "toName": "SEKAI NO OWARI",
+   "from": "king-gnu",
+   "to": "sekai-no-owari",
+   "type": "制作陣（間接）",
+   "typeDetail": "制作陣（間接／媒介者:真砂陽地＝共通サポート）",
+   "directed": false,
+   "summary": "トランペッター真砂陽地が両組の現場に参加したことを介する関係。真砂はいずれの組の正規メンバーでもなく、関与は公演単位のサポート参加。\n公演・収録単位の照合（v2追加調査）:\nKing Gnu側: 2023年スタジアムツアー「CLOSING CEREMONY」のホーン隊（MELRAW HORNS）に真砂が関与。松井秀太郎がRolling Stone Japanのインタビューで「King Gnu（2023年のスタジアムツアーでMELRAW HORNSに参加）に誘っていただいた真砂陽地さん」と証言している。\nSEKAI NO OWARI側: テレビ番組『夜の音 -TOKYO MIDNIGHT MUSIC-』のスタジオライブ『Fukase SP LIVE』に真砂が参加（ORICON報道）。※これはFukaseのソロプロジェクトの場であり、SEKAI NO OWARI名義の公演ではない点に注意。ORICONは真砂を「SEKAI NO OWARIをはじめKing GnuやMrs. GREEN APPLEなど、名だたるアーティストから信頼を集めるトランペッター」と紹介している。",
+   "level": "専門媒体",
+   "sources": [
+    {
+     "title": "Rolling Stone Japan（松井秀太郎インタビュー）",
+     "url": "https://rollingstonejapan.com/articles/detail/44883/2/1/1"
+    },
+    {
+     "title": "ORICON",
+     "url": "http://www.oricon.co.jp/news/2473227/full/"
+    }
+   ],
+   "mediator": "真砂陽地＝共通サポート"
+  },
+  {
+   "id": 17,
+   "fromName": "King Gnu",
+   "toName": "Mrs. GREEN APPLE",
+   "from": "king-gnu",
+   "to": "mrs-green-apple",
+   "type": "制作陣（間接）",
+   "typeDetail": "制作陣（間接／媒介者:真砂陽地＝共通サポート）",
+   "directed": false,
+   "summary": "真砂陽地がMrs. GREEN APPLEのStudio Session Live #1にサポート（Tp, Chor）として公式レポートに明記。King Gnu側の参加は #16 の照合（2023年スタジアムツアーのホーン隊）の通り。いずれも公演単位の単発サポートで、正規メンバーではない。",
+   "level": "専門媒体＋一次資料",
+   "sources": [
+    {
+     "title": "UNIVERSAL MUSIC JAPAN公式",
+     "url": "https://sp.universal-music.co.jp/mrsgreenapple/10thanniversarycelebration/sslive1/"
+    },
+    {
+     "title": "Rolling Stone Japan",
+     "url": "https://rollingstonejapan.com/articles/detail/44883/2/1/1"
+    },
+    {
+     "title": "ORICON",
+     "url": "http://www.oricon.co.jp/news/2473227/full/"
+    }
+   ],
+   "mediator": "真砂陽地＝共通サポート"
+  },
+  {
+   "id": 18,
+   "fromName": "BUMP OF CHICKEN",
+   "toName": "RADWIMPS",
+   "from": "bump-of-chicken",
+   "to": "radwimps",
+   "type": "影響",
+   "typeDetail": "影響",
+   "directed": true,
+   "summary": "野田洋次郎が「関ジャム 完全燃SHOW」BUMP特集（2023年4月）で「僕の高校時代からずっとスター」「僕にとってずっと大大大好きな大先輩です」と公言し、BUMPから大きな刺激を受けたと明かした。藤原基央・直井由文が野田の自宅を訪れた親交エピソードも紹介された。",
+   "level": "専門媒体（本人発言の他社報道）",
+   "sources": [
+    {
+     "title": "スポニチ「野田洋次郎　憧れの先輩と過ごした夜を回想」",
+     "url": "https://www.sponichi.co.jp/entertainment/news/2023/04/17/articles/20230417s00041000356000c.html"
+    }
+   ],
+   "mediator": null
+  },
+  {
+   "id": 19,
+   "fromName": "BUMP OF CHICKEN",
+   "toName": "SEKAI NO OWARI",
+   "from": "bump-of-chicken",
+   "to": "sekai-no-owari",
+   "type": "影響",
+   "typeDetail": "影響",
+   "directed": true,
+   "summary": "Saoriが「BUMP OF CHICKEN先生がいなかったら、多分私はバンドをやらなかった」、Fukaseも「バンプオブチキンさんがいなかったら、俺は歌詞を書いたりしなかっただろうなぁ」と発言。2023年「関ジャム」BUMP特集でも両名がコメントを寄せた。",
+   "level": "専門媒体",
+   "sources": [
+    {
+     "title": "Real Sound「BUMP OF CHICKEN 結成30周年　DNAを継ぐアーティスト」",
+     "url": "https://realsound.jp/2026/02/post-2307696.html/amp"
+    },
+    {
+     "title": "音楽ナタリー",
+     "url": "https://natalie.mu/music/news/518346"
+    }
+   ],
+   "mediator": null
+  },
+  {
+   "id": 20,
+   "fromName": "BUMP OF CHICKEN",
+   "toName": "Official髭男dism",
+   "from": "bump-of-chicken",
+   "to": "official-higedan-dism",
+   "type": "影響",
+   "typeDetail": "影響",
+   "directed": true,
+   "summary": "藤原聡が学生時代にBUMPを繰り返し聴き、初めて組んだバンドでBUMPの楽曲をコピーしていたことを『SCHOOL OF LOCK!』等で明かした。",
+   "level": "専門媒体",
+   "sources": [
+    {
+     "title": "Real Sound",
+     "url": "https://realsound.jp/2026/02/post-2307696.html/amp"
+    }
+   ],
+   "mediator": null
+  },
+  {
+   "id": 21,
+   "fromName": "ONE OK ROCK",
+   "toName": "Official髭男dism",
+   "from": "one-ok-rock",
+   "to": "official-higedan-dism",
+   "type": "影響",
+   "typeDetail": "影響",
+   "directed": true,
+   "summary": "藤原聡は「ONE OK ROCKは自身の音楽のルーツ」「ボーカリストを目指すきっかけになった人物としてTaka」を公言。2022年2月にはヒゲダンのFM802番組にTakaがゲスト出演した。",
+   "level": "専門媒体",
+   "sources": [
+    {
+     "title": "ORICON「ヒゲダン藤原聡、“音楽ルーツ”のワンオクTakaとラジオでトーク」",
+     "url": "https://www.oricon.co.jp/news/2222240/?anc=304"
+    },
+    {
+     "title": "Real Sound",
+     "url": "https://realsound.jp/2022/01/post-954707.html"
+    }
+   ],
+   "mediator": null
+  },
+  {
+   "id": 22,
+   "fromName": "RADWIMPS",
+   "toName": "King Gnu",
+   "from": "radwimps",
+   "to": "king-gnu",
+   "type": "影響",
+   "typeDetail": "影響",
+   "directed": true,
+   "summary": "新井和輝がJ-WAVE『SPARK』で武田祐介（RADWIMPS Ba）と対談し「僕のベースのほぼ生みの親は武田さんです」と公言。高校3年間RADWIMPSのコピーバンドをやっていた。\n根拠レベルの変更（v2）: 放送局公式（J-WAVE NEWS）の本人対談記事であり、本人の発言については一次資料として扱う（v1は専門媒体）。",
+   "level": "一次資料（本人発言）",
+   "sources": [
+    {
+     "title": "J-WAVE NEWS「新井和輝×武田祐介、ベーシスト同士で語り合う」",
+     "url": "https://news.j-wave.co.jp/2025/12/content-4768.amp.html"
+    },
+    {
+     "title": "ベース・マガジン",
+     "url": "https://bassmagazine.jp/player/interview-kazukiarai-career1/"
+    }
+   ],
+   "mediator": null
+  },
+  {
+   "id": 23,
+   "fromName": "SEKAI NO OWARI",
+   "toName": "King Gnu",
+   "from": "sekai-no-owari",
+   "to": "king-gnu",
+   "type": "称賛",
+   "typeDetail": "称賛",
+   "directed": true,
+   "summary": "Fukaseが音楽ナタリーのKing Gnu『CEREMONY』特集に寄稿し、「白日」を聴いて「なんて美しいんだ」と感じ、この音楽と井口理の声に出逢えて「自分も音楽をやっていて良かったと思った」と明記。先輩側から後輩へのリスペクト表明であり、自身の活動が変わったという影響の表明ではない。\n根拠レベルの変更（v2）: 本人の寄稿文のため、その発言については一次資料（v1は専門媒体）。",
+   "level": "一次資料（本人寄稿）",
+   "sources": [
+    {
+     "title": "音楽ナタリー「King Gnu『CEREMONY』特集（4/4）」",
+     "url": "https://natalie.mu/music/pp/kinggnu05/page/4"
+    }
+   ],
+   "mediator": null
+  },
+  {
+   "id": 24,
+   "fromName": "サカナクション",
+   "toName": "King Gnu",
+   "from": "sakanaction",
+   "to": "king-gnu",
+   "type": "称賛",
+   "typeDetail": "称賛",
+   "directed": true,
+   "summary": "音楽ナタリーのKing Gnu特集が「山口一郎（サカナクション）も彼らの音楽性を高く評価」と明記し、テレ朝POSTも「サカナクション・山口一郎も絶賛」と報道。山口→King Gnuへの評価表明。",
+   "level": "専門媒体",
+   "sources": [
+    {
+     "title": "音楽ナタリー「King Gnu特集」",
+     "url": "https://natalie.mu/music/pp/kinggnu04"
+    },
+    {
+     "title": "テレ朝POST",
+     "url": "https://post.tv-asahi.co.jp/post-77938/amp/"
+    }
+   ],
+   "mediator": null
+  },
+  {
+   "id": 25,
+   "fromName": "YOASOBI",
+   "toName": "King Gnu",
+   "from": "yoasobi",
+   "to": "king-gnu",
+   "type": "称賛",
+   "typeDetail": "称賛（目標意識の公言）",
+   "directed": true,
+   "summary": "Ayaseが新井和輝のJ-WAVE『SPARK』対談で「僕、『白日』が売れすぎて悔しくて、しばらく聴けなかった」と発言し、King Gnuを同時代の目標として意識していたことを明かした。音楽的影響の明言ではなく、目標意識・ライバル意識の公言として記録。",
+   "level": "専門媒体",
+   "sources": [
+    {
+     "title": "J-WAVE NEWS",
+     "url": "https://news.j-wave.co.jp/2026/06/content-5426.html"
+    },
+    {
+     "title": "Billboard JAPAN",
+     "url": "https://www.billboard-japan.com/d_news/detail/162299/2"
+    }
+   ],
+   "mediator": null
+  },
+  {
+   "id": 26,
+   "fromName": "SEKAI NO OWARI",
+   "toName": "緑黄色社会",
+   "from": "sekai-no-owari",
+   "to": "ryokuoushoku-shakai",
+   "type": "影響",
+   "typeDetail": "影響",
+   "directed": true,
+   "summary": "長屋晴子が、高校でバンド結成直後にSEKAI NO OWARIを「ゴリ推し」してメンバーに勧め、バンド初のカバー曲が「虹色の戦争」になったと本人の言葉で語っている。\n出典の差し替え（v2）: 転載（Infoseek）ではなく原掲載の Hanako.tokyo とする。Hanako 1211号「J SONGBOOK 日本の音楽を学ぼう！」掲載の連載「私を創った音楽の歴史。」長屋晴子回（Hanako.tokyo 2022年8月2日配信）。本人のインタビュー発言のため、その発言については一次資料。",
+   "level": "一次資料（本人インタビュー）",
+   "sources": [
+    {
+     "title": "Hanako.tokyo「長屋晴子（緑黄色社会）」（転載版URL",
+     "url": "https://news.infoseek.co.jp/article/hanako_316997/"
+    }
+   ],
+   "mediator": null
+  },
+  {
+   "id": 27,
+   "fromName": "サカナクション",
+   "toName": "Official髭男dism",
+   "from": "sakanaction",
+   "to": "official-higedan-dism",
+   "type": "称賛",
+   "typeDetail": "称賛",
+   "directed": true,
+   "summary": "山口一郎が自身のANN（2026-04-07深夜放送）で「ヒゲダンが出てきた時の初期はびっくりした。凄いなと思った」と公言。\n根拠レベルの変更（v2）: 本人発言を日刊スポーツが報道した二次報道のため、一次資料から専門媒体に格下げ（v1は一次資料）。",
+   "level": "専門媒体（本人発言の他社報道）",
+   "sources": [
+    {
+     "title": "日刊スポーツ",
+     "url": "https://www.nikkansports.com/entertainment/news/202604080000191.html?mode=all&utm_source=AMPbutton&utm_medium=referral"
+    }
+   ],
+   "mediator": null
+  },
+  {
+   "id": 28,
+   "fromName": "サカナクション",
+   "toName": "Mrs. GREEN APPLE",
+   "from": "sakanaction",
+   "to": "mrs-green-apple",
+   "type": "称賛",
+   "typeDetail": "称賛",
+   "directed": true,
+   "summary": "山口一郎がYouTube配信（2026-06-14）で大森元貴と直接話したエピソードを明かし「リスペクトしているし、人としてすごい」と明言。\n根拠レベルの変更（v2）: モデルプレスは芸能メディアによる本人発言の報道のため専門媒体として格付け（v1の注記をレベル表記に統一）。",
+   "level": "専門媒体（本人発言の他社報道）",
+   "sources": [
+    {
+     "title": "モデルプレス",
+     "url": "https://mdpr.jp/news/detail/4799053"
+    }
+   ],
+   "mediator": null
+  },
+  {
+   "id": 29,
+   "fromName": "YOASOBI",
+   "toName": "Official髭男dism",
+   "from": "yoasobi",
+   "to": "official-higedan-dism",
+   "type": "称賛",
+   "typeDetail": "称賛",
+   "directed": true,
+   "summary": "J-WAVE『WOW MUSIC』（2020年12月）でAyaseが小笹大輔と対談し「お世辞抜きで『Pretender』は名曲」と公言。友人ギタリストの紹介で初対面しLINEで親交があることも明かされた。\n根拠レベル: 放送局公式（J-WAVE NEWS）の対談記事であり、本人の発言については一次資料。",
+   "level": "一次資料（本人発言）",
+   "sources": [
+    {
+     "title": "J-WAVE NEWS",
+     "url": "https://news.j-wave.co.jp/2020/12/post-7148.html"
+    }
+   ],
+   "mediator": null
+  },
+  {
+   "id": 30,
+   "fromName": "Official髭男dism",
+   "toName": "back number",
+   "from": "official-higedan-dism",
+   "to": "back-number",
+   "type": "称賛",
+   "typeDetail": "称賛（後輩からの刺激の公言）",
+   "directed": true,
+   "summary": "方向は一方向のみ: back numberの清水依与吏がBillboard JAPANインタビューで「後輩アーティストからも刺激を受けます。例えばヒゲダンとか…同じところで戦えていることが誇らしく、負けたくない」と発言。つまり刺激の向きは「ヒゲダン（後輩）→ back number（先輩）」であり、逆方向の表明は確認されていない。音楽的ルーツではなく刺激・リスペクトとして記録。\n根拠レベルの変更（v2）: 媒体インタビューでの本人コメントのため、その発言については一次資料として扱う（v1は専門媒体）。",
+   "level": "一次資料（本人発言）",
+   "sources": [
+    {
+     "title": "Billboard JAPAN「清水依与吏が新作『ユーモア』を語る」",
+     "url": "https://www.billboard-japan.com/special/preview/02be72a0b613100b009dd1c865cca0c5/3811"
+    }
+   ],
+   "mediator": null
+  },
+  {
+   "id": 31,
+   "fromName": "君島大空",
+   "toName": "King Gnu",
+   "from": "kimishima-ohzora",
+   "to": "king-gnu",
+   "type": "メンバー",
+   "typeDetail": "メンバー",
+   "directed": false,
+   "summary": "King Gnu のベーシスト新井和輝が、君島大空 合奏形態のメンバー。Billboard JAPAN は合奏形態について「西田修大（Gt.）、新井和輝（Ba.）、石若駿（Dr.）のレギュラーメンバーとなる」と明記。判断：メンバー扱いとする。理由＝合奏形態は当初その日限りの編成だったが（TOKIONインタビューで君島本人が経緯を説明）、2019年以来継続する固定編成であり、専門媒体が「レギュラーメンバー」と明示するため、単発サポートとは異なる。名義は「新井和輝（個人）＝King Gnuメンバー／君島大空 合奏形態メンバー」。",
+   "level": "専門媒体",
+   "sources": [
+    {
+     "title": "Billboard JAPAN「君島大空、2ndAL『no public sounds』ツアーに藤本ひかり／新井和輝／石若駿ら参加」",
+     "url": "https://www.billboard-japan.com/d_news/detail/129316/2"
+    },
+    {
+     "title": "音楽ナタリー「君島大空2ndアルバムのリリースツアー詳細発表」",
+     "url": "https://natalie.mu/music/news/538760"
+    },
+    {
+     "title": "TOKION「君島大空、『映帶する煙』インタビュー後編」",
+     "url": "https://tokion.jp/2023/04/17/interview-ohzora-kimishima-vol2/"
+    }
+   ],
+   "mediator": null
+  },
+  {
+   "id": 32,
+   "fromName": "君島大空",
+   "toName": "石若駿",
+   "from": "kimishima-ohzora",
+   "to": "ishiwaka-shun",
+   "type": "メンバー",
+   "typeDetail": "メンバー",
+   "directed": false,
+   "summary": "石若駿が君島大空 合奏形態のドラマー。上記 Billboard JAPAN が石若を合奏形態の「レギュラーメンバー」と明記。判断：#31 と同理由でメンバー扱いとする（石若個人名義。石若の所属バンド Answer to Remember 等への線にはならない）。",
+   "level": "専門媒体",
+   "sources": [
+    {
+     "title": "Billboard JAPAN",
+     "url": "https://www.billboard-japan.com/d_news/detail/129316/2"
+    },
+    {
+     "title": "音楽ナタリー",
+     "url": "https://natalie.mu/music/news/538760"
+    }
+   ],
+   "mediator": null
+  },
+  {
+   "id": 33,
+   "fromName": "the cabs",
+   "toName": "KEYTALK",
+   "from": "the-cabs",
+   "to": "keytalk",
+   "type": "メンバー",
+   "typeDetail": "メンバー",
+   "directed": false,
+   "summary": "首藤義勝（Vo,Ba）が両バンドの正規メンバーだった関係。事実関係を分けて記録する。\nthe cabs 側：首藤は2006年の結成時から在籍し、2013年の解散を経て2025年1月の再結成にも参加している。\nKEYTALK 側の来歴：KEYTALK は2009年結成（公式プロフィール等）。前身バンド「real」は2004年結成ではなく、SYNC NETWORK JAPAN のプロフィールによれば real 名義で2007年10月に下北沢屋根裏で初ライブを行い、2009年10月に KEYTALK へ改名した（v3 の属性表にあった「前身 real は2004年結成」は誤りのため訂正する。なお「2009年7月に4人で結成」とするプロフィール表記もあり、改名・結成の時点表記には資料間の差異がある）。首藤は real 時代からこの4人編成に参加していた。\n首藤の脱退（本人の発表）：首藤は2024年6月に体調不良による休養を発表し、同年7月13日に脱退を発表した。本人の発表文では「首藤とは活動を共にできないとの旨3名からの申し出があり、メンバーの意思を受け入れた形」と説明されている。\nバンド側の公式な扱い：KEYTALK は2024年7月25日に公式Xで、同年8月22日をもってグループ活動を一時休止すること（全国ツアーは中止）を発表した。脱退の発表は首藤本人から、活動休止の発表はバンド公式からと、主体が分かれている。首藤は現在、千也茶丸名義で活動している。",
+   "level": "専門媒体",
+   "sources": [
+    {
+     "title": "音楽ナタリー「the cabsが再結成、8月よりツアー『再生の風景』開催」",
+     "url": "https://natalie.mu/music/news/607055"
+    },
+    {
+     "title": "ORICON NEWS「KEYTALK、8・22にグループ活動一時休止へ」",
+     "url": "https://www.oricon.co.jp/news/2337738/full/?anc=148"
+    },
+    {
+     "title": "ORICON NEWS「KEYTALK、昨夜の公演をもって活動休止へ」",
+     "url": "https://www.oricon.co.jp/news/2341457/full/"
+    },
+    {
+     "title": "SYNC NETWORK JAPAN「KEYTALK」（real 時代の活動・改名の経緯）",
+     "url": "http://syncnet.work/zh/archives/10642"
+    }
+   ],
+   "mediator": null
+  },
+  {
+   "id": 34,
+   "fromName": "the cabs",
+   "toName": "plenty",
+   "from": "the-cabs",
+   "to": "plenty",
+   "type": "メンバー",
+   "typeDetail": "メンバー",
+   "directed": false,
+   "summary": "中村一太（Dr）が the cabs 解散後の2014年8月4日に plenty へ正式メンバーとして加入し、2017年9月16日の解散ラストライブまで在籍した。※plenty は2026年3月3日に再始動を発表したが（公式サイトで発表、新ドラマー古市健太を迎えた3人体制）、中村は新体制に参加していない。",
+   "level": "専門媒体",
+   "sources": [
+    {
+     "title": "音楽ナタリー「plenty新ドラマー加入、明日“一本勝負”開催」",
+     "url": "https://natalie.mu/music/news/122731"
+    },
+    {
+     "title": "音楽ナタリー「plentyが雨の日比谷野音で26曲熱演、13年の活動に幕」",
+     "url": "https://natalie.mu/music/news/249142"
+    },
+    {
+     "title": "plenty 公式サイト「biography」（再始動と現体制）",
+     "url": "https://plenty-web.jp/feature/biography"
+    }
+   ],
+   "mediator": null
+  },
+  {
+   "id": 35,
+   "fromName": "the cabs",
+   "toName": "österreich",
+   "from": "the-cabs",
+   "to": "osterreich",
+   "type": "メンバー",
+   "typeDetail": "メンバー",
+   "directed": false,
+   "summary": "österreich は the cabs のギタリスト高橋國光のソロプロジェクト。判断：メンバーに分類する。理由＝österreich は流動的参加型のプロジェクト名義だが、主体は高橋本人の継続的活動名義であり、the cabs 側の公式プロフィールでも「高橋國光（G, Vo / österreich）」と併記されるため、サポート参加ではなく同一人物の本体活動として扱う。",
+   "level": "専門媒体",
+   "sources": [
+    {
+     "title": "音楽ナタリー",
+     "url": "https://natalie.mu/music/news/607055"
+    },
+    {
+     "title": "Sony Music「österreich シングル『楽園の君』」",
+     "url": "https://www.sonymusic.co.jp/Music/Info/osterreich/rakuen_no_kimi/"
+    }
+   ],
+   "mediator": null
+  },
+  {
+   "id": 36,
+   "fromName": "ひとひら",
+   "toName": "その感激と記録",
+   "from": "hitohira",
+   "to": "sono-kangeki-to-kiroku",
+   "type": "メンバー",
+   "typeDetail": "メンバー",
+   "directed": false,
+   "summary": "山北せな（ひとひら Vo,Gt）が、その感激と記録のギタリストを兼任。当初サポートを経て2023年3月に正式メンバーとして加入した。両バンドの共同企画『穴』シリーズも共催しており、対バン関係も兼ねる（#92）。",
+   "level": "専門媒体",
+   "sources": [
+    {
+     "title": "SPICE「VELTPUNCH長沼 x ひとひら山北 特別対談」",
+     "url": "https://spice.eplus.jp/articles/337695"
+    },
+    {
+     "title": "ぴあ音楽「その感激と記録、1stミニアルバム『身の程を知れ』発売決定」",
+     "url": "https://lp.p.pia.jp/article/news/262058/index.html"
+    },
+    {
+     "title": "Oaiko公式note「その感激と記録 interview」",
+     "url": "https://note.com/oaiko_info/n/ne1f071a43b74"
+    }
+   ],
+   "mediator": null
+  },
+  {
+   "id": 37,
+   "fromName": "ハヌマーン",
+   "toName": "バズマザーズ",
+   "from": "hanuman",
+   "to": "buzz-mothers",
+   "type": "メンバー",
+   "typeDetail": "メンバー",
+   "directed": false,
+   "summary": "山田亮一（Vo,Gt）が両バンドに所属。ハヌマーン（2004年結成、2012年解散）の解散が決まった2011年に重松伸らとバズマザーズを結成したため、2011〜2012年は両バンドに同時在籍していた期間がある。",
+   "level": "専門媒体",
+   "sources": [
+    {
+     "title": "TOWER RECORDS ONLINE「バズマザーズ」",
+     "url": "https://tower.jp/artist/2108971"
+    },
+    {
+     "title": "Mikiki「山田亮一の音楽はなぜ人を魅了する?」",
+     "url": "https://mikiki.tokyo.jp/articles/-/45355"
+    },
+    {
+     "title": "Wikipedia「バズマザーズ」",
+     "url": "http://ja.wikipedia.org/wiki/バズマザーズ"
+    }
+   ],
+   "mediator": null
+  },
+  {
+   "id": 38,
+   "fromName": "ハヌマーン",
+   "toName": "サニアラズ",
+   "from": "hanuman",
+   "to": "saniarazu",
+   "type": "メンバー",
+   "typeDetail": "メンバー",
+   "directed": false,
+   "summary": "山田亮一が両バンドに所属。サニアラズは2017年、山田が「ゆれる」のあみ、重松伸、ピクミンと結成。音楽ナタリーが山田を「山田亮一（Vo, G / バズマザーズ、サニアラズ）」と紹介しており、正規所属は専門媒体でも確認できる。※青木繁之（ハヌマーン Dr）のサニアラズ参加は未確認（候補リスト参照）。",
+   "level": "専門媒体",
+   "sources": [
+    {
+     "title": "音楽ナタリー「山田亮一がバンドメンバー募集」",
+     "url": "https://natalie.mu/music/news/552576"
+    },
+    {
+     "title": "Wikipedia「山田亮一」",
+     "url": "http://ja.wikipedia.org/wiki/山田亮一"
+    }
+   ],
+   "mediator": null
+  },
+  {
+   "id": 39,
+   "fromName": "ハヌマーン",
+   "toName": "山田亮一とアフターソウル",
+   "from": "hanuman",
+   "to": "yamada-ryoichi-to-aftersoul",
+   "type": "メンバー",
+   "typeDetail": "メンバー",
+   "directed": false,
+   "summary": "山田亮一が両バンドに所属。アフターソウルは山田が2024年、X（旧Twitter）でのメンバー募集・オーディションを経て結成した新バンドで、ハヌマーンの楽曲（「リボルバー」「若者のすべて」等）も演奏する。※2026年に名義を「アフターソウル」へ変更したとする資料がある（Wikipedia）が、本データセットでは従来名義で記録する。",
+   "level": "専門媒体",
+   "sources": [
+    {
+     "title": "ぴあ「PK shampoo企画『オルタナティヴサミット』 山田亮一とアフターソウルとの初対バンをレポート」",
+     "url": "https://7cscard.p.pia.jp/articles/-/29068"
+    },
+    {
+     "title": "音楽ナタリー「大麻所持で逮捕された山田亮一が活動再開」",
+     "url": "https://natalie.mu/music/news/586870"
+    }
+   ],
+   "mediator": null
+  },
+  {
+   "id": 40,
+   "fromName": "バズマザーズ",
+   "toName": "サニアラズ",
+   "from": "buzz-mothers",
+   "to": "saniarazu",
+   "type": "メンバー",
+   "typeDetail": "メンバー",
+   "directed": false,
+   "summary": "山田亮一と重松伸の2名が両バンドに所属（重松はバズマザーズの Ba、サニアラズの結成メンバー）。",
+   "level": "専門媒体",
+   "sources": [
+    {
+     "title": "音楽ナタリー",
+     "url": "https://natalie.mu/music/news/552576"
+    },
+    {
+     "title": "Wikipedia「山田亮一」",
+     "url": "http://ja.wikipedia.org/wiki/山田亮一"
+    }
+   ],
+   "mediator": null
+  },
+  {
+   "id": 41,
+   "fromName": "バズマザーズ",
+   "toName": "山田亮一とアフターソウル",
+   "from": "buzz-mothers",
+   "to": "yamada-ryoichi-to-aftersoul",
+   "type": "メンバー",
+   "typeDetail": "メンバー",
+   "directed": false,
+   "summary": "山田亮一が両バンドに所属。ぴあ関西版WEBの座談会で山田の肩書が「山田亮一（vo.gt／山田亮一とアフターソウル、Funk Discussion Brothers、バズマザーズ、サニアラズ、ex.ハヌマーン）」と明記されている。",
+   "level": "専門媒体",
+   "sources": [
+    {
+     "title": "ぴあ関西版WEB「ガガガSP・コザック前田、山田亮一、PK shampoo・ヤマトパンクス座談会」",
+     "url": "https://kansai.pia.co.jp/interview/music/2024-07/psychic-fes-2024.html"
+    },
+    {
+     "title": "音楽ナタリー「山田亮一とアフターソウル、初ライブ予定していた『PSYCHIC FES』出演キャンセル」",
+     "url": "https://natalie.mu/music/news/583760"
+    }
+   ],
+   "mediator": null
+  },
+  {
+   "id": 42,
+   "fromName": "サニアラズ",
+   "toName": "山田亮一とアフターソウル",
+   "from": "saniarazu",
+   "to": "yamada-ryoichi-to-aftersoul",
+   "type": "メンバー",
+   "typeDetail": "メンバー",
+   "directed": false,
+   "summary": "山田亮一が両バンドに所属（#41 と同一出典群で確認）。",
+   "level": "専門媒体",
+   "sources": [
+    {
+     "title": "ぴあ関西版WEB",
+     "url": "https://kansai.pia.co.jp/interview/music/2024-07/psychic-fes-2024.html"
+    },
+    {
+     "title": "音楽ナタリー「山田亮一、新バンドのメンバー募集開始」",
+     "url": "https://natalie.mu/music/news/567605"
+    }
+   ],
+   "mediator": null
+  },
+  {
+   "id": 43,
+   "fromName": "秋山黄色",
+   "toName": "緑黄色社会",
+   "from": "akiyama-kiiro",
+   "to": "ryokuoushoku-shakai",
+   "type": "対バン",
+   "typeDetail": "対バン",
+   "directed": false,
+   "summary": "秋山黄色主催の対バンツアー「秋山黄色 presents BUG SESSION」大阪公演（2024年4月4日、Zepp Osaka Bayside）に緑黄色社会がゲスト出演。主催・ゲスト形式のツーマンであり対バン定義に合致。同レーベル（Epic Records Japan）という事実は線の根拠に使っていない。",
+   "level": "専門媒体",
+   "sources": [
+    {
+     "title": "SPICE「秋山黄色、PEOPLE1＆緑黄色社会を迎えた新たな対バンツアーを発表」",
+     "url": "https://spice.eplus.jp/articles/324681"
+    }
+   ],
+   "mediator": null
+  },
+  {
+   "id": 44,
+   "fromName": "秋山黄色",
+   "toName": "PEOPLE 1",
+   "from": "akiyama-kiiro",
+   "to": "people-1",
+   "type": "対バン",
+   "typeDetail": "対バン",
+   "directed": false,
+   "summary": "「BUG SESSION」名古屋公演（2024年4月5日、Zepp Nagoya）で PEOPLE 1 がゲスト出演。Sony Music 公式も「対バンツアー『BUG SESSION』の名古屋公演でPEOPLE 1と初共演」と明記。個人名義対応づけの #70 とは別に記録する。",
+   "level": "専門媒体",
+   "sources": [
+    {
+     "title": "SPICE",
+     "url": "https://spice.eplus.jp/articles/324681"
+    },
+    {
+     "title": "Sony Music（秋山黄色公式）",
+     "url": "https://www.sonymusic.co.jp/artist/kiroakiyama/info/566555"
+    }
+   ],
+   "mediator": null
+  },
+  {
+   "id": 45,
+   "fromName": "秋山黄色",
+   "toName": "CLAN QUEEN",
+   "from": "akiyama-kiiro",
+   "to": "clan-queen",
+   "type": "対バン",
+   "typeDetail": "対バン",
+   "directed": false,
+   "summary": "「秋山黄色 presents BUG SESSION vol.2」（2025年9月5日、東京キネマ倶楽部）に CLAN QUEEN がゲスト出演。公演内で互いの曲をカバーし合ったが、公演内カバーのため「制作陣（カバー参加）」にはせず対バンの補足として記録する。",
+   "level": "専門媒体",
+   "sources": [
+    {
+     "title": "Rolling Stone Japan「秋山黄色、ゲストにCLAN QUEENを招いた東京キネマ倶楽部での饗宴閉幕」",
+     "url": "https://rollingstonejapan.com/articles/detail/43548"
+    }
+   ],
+   "mediator": null
+  },
+  {
+   "id": 46,
+   "fromName": "ハヌマーン",
+   "toName": "ASIAN KUNG-FU GENERATION",
+   "from": "hanuman",
+   "to": "asian-kung-fu-generation",
+   "type": "対バン",
+   "typeDetail": "対バン",
+   "directed": false,
+   "summary": "2009年12月11日、ASIAN KUNG-FU GENERATION のツアー「Tour 2009 ～酔杯リターンズ～」Zepp Sapporo 公演にハヌマーンがゲスト出演。ツアーゲスト形式のツーマンは対バン定義に含める。",
+   "level": "専門媒体",
+   "sources": [
+    {
+     "title": "Skream!「アジカン、LIVEハウスツアーのゲストを発表！」",
+     "url": "https://skream.jp/news/2009/10/live_1.php"
+    },
+    {
+     "title": "Wikipedia「ハヌマーン (バンド)」（補助）",
+     "url": "http://ja.wikipedia.org/wiki/ハヌマーン_(バンド"
+    }
+   ],
+   "mediator": null
+  },
+  {
+   "id": 47,
+   "fromName": "KEYTALK",
+   "toName": "BLUE ENCOUNT",
+   "from": "keytalk",
+   "to": "blue-encount",
+   "type": "対バン",
+   "typeDetail": "対バン",
+   "directed": false,
+   "summary": "BLUE ENCOUNT 主催の対バンツアー「BLUE ENCOUNT 2MAN TOUR2023『ASSEMBLE A NEW AGE』」仙台公演（2023年10月29日、SENDAI GIGS）で両組がツーマン。※候補ファイルの主催表記（KEYTALK側ツアー）は誤りで、正しくは BLUE ENCOUNT 主催ツアーへの KEYTALK 出演。",
+   "level": "専門媒体",
+   "sources": [
+    {
+     "title": "音楽ナタリー「BLUE ENCOUNTがアニメ『MIX』OPテーマ担当 対バンツアーにフォーリミ、ヘイスミ、オーラルら」",
+     "url": "https://natalie.mu/music/news/531042"
+    }
+   ],
+   "mediator": null
+  },
+  {
+   "id": 48,
+   "fromName": "KEYTALK",
+   "toName": "04 Limited Sazabys",
+   "from": "keytalk",
+   "to": "04-limited-sazabys",
+   "type": "対バン",
+   "typeDetail": "対バン",
+   "directed": false,
+   "summary": "04 Limited Sazabys の全国ツアー「CAVU tour 2015」で KEYTALK が対バン相手として4公演に出演（2015年4月14日 金沢vanvanV4／4月15日 福井CHOP／4月17日 富山Soul Power／4月19日 松本Alecx）。",
+   "level": "専門媒体",
+   "sources": [
+    {
+     "title": "rockin'on.com「04 Limited Sazabys、全国ツアー全対バン発表！」",
+     "url": "http://rockinon.com/news/detail/121759.amp"
+    }
+   ],
+   "mediator": null
+  },
+  {
+   "id": 49,
+   "fromName": "PK shampoo",
+   "toName": "山田亮一とアフターソウル",
+   "from": "pk-shampoo",
+   "to": "yamada-ryoichi-to-aftersoul",
+   "type": "対バン",
+   "typeDetail": "対バン",
+   "directed": false,
+   "summary": "2024年12月12日、東京・新代田FEVERで PK shampoo の企画『新代田オルタナティヴサミット』が開催され、山田亮一とアフターソウルが初のゲストとして出演しツーマンが実現。当初は2024年8月4日の『PSYCHIC FES 2024』（大阪）でアフターソウルの初ライブとして対バン予定だったが、山田の逮捕により出演キャンセルとなり、本公演で実現した。2025年3月29日 大阪・味園ユニバース『千日前オルタナティヴサミット』でも再演が告知された。※候補ファイルの「PK shampoo ⇔ ハヌマーン 2024年対バン」はハヌマーン名義の公演ではなく、本ペアが実体（候補リスト参照）。",
+   "level": "専門媒体",
+   "sources": [
+    {
+     "title": "ぴあ「PK shampoo企画『オルタナティヴサミット』レポート」",
+     "url": "https://7cscard.p.pia.jp/articles/-/29068"
+    },
+    {
+     "title": "音楽ナタリー",
+     "url": "https://natalie.mu/music/news/583760"
+    }
+   ],
+   "mediator": null
+  },
+  {
+   "id": 50,
+   "fromName": "PK shampoo",
+   "toName": "ガガガSP",
+   "from": "pk-shampoo",
+   "to": "gagaga-sp",
+   "type": "対バン",
+   "typeDetail": "対バン",
+   "directed": false,
+   "summary": "2024年3月10日、ガガガSP のツアー『やはり俺たちの青春パンクは間違っていない。』渋谷Star Lounge 公演に PK shampoo が出演（両バンドのフロントマンの発言で確認）。同公演で PK shampoo はガガガSP「忘れられない日々」をカバーした（公演内カバーのため補足扱い）。",
+   "level": "一次資料（本人発言が原掲載）",
+   "sources": [
+    {
+     "title": "ぴあ関西版WEB 座談会",
+     "url": "https://kansai.pia.co.jp/interview/music/2024-07/psychic-fes-2024.html"
+    }
+   ],
+   "mediator": null
+  },
+  {
+   "id": 51,
+   "fromName": "PK shampoo",
+   "toName": "THE BACK HORN",
+   "from": "pk-shampoo",
+   "to": "the-back-horn",
+   "type": "対バン",
+   "typeDetail": "対バン",
+   "directed": false,
+   "summary": "THE BACK HORN の対バンツアー『KYO-MEI対バンツアー 〜共鳴破天の夜〜』2024年7月21日 名古屋CLUB QUATTRO 公演のゲストとして PK shampoo が出演。",
+   "level": "専門媒体",
+   "sources": [
+    {
+     "title": "Billboard JAPAN「THE BACK HORN〖KYO-MEI対バンツアー〗にAge Factory／SIX LOUNGE／PK Shampoo／時速36km」",
+     "url": "https://www.billboard-japan.com/d_news/detail/136579/2"
+    },
+    {
+     "title": "BARKS",
+     "url": "https://barks.jp/news/529464/"
+    }
+   ],
+   "mediator": null
+  },
+  {
+   "id": 52,
+   "fromName": "PK shampoo",
+   "toName": "CRYAMY",
+   "from": "pk-shampoo",
+   "to": "cryamy",
+   "type": "対バン",
+   "typeDetail": "対バン",
+   "directed": false,
+   "summary": "2019年、PK shampoo「奇跡」× CRYAMY「crybaby」のWリリースツアーを福岡・仙台・札幌で開催し、2019年10月18日 下北沢SHELTER で番外編ファイナルツーマンを実施。※2018年のツーマンは Wikipedia のみのため候補に分離した。",
+   "level": "専門媒体",
+   "sources": [
+    {
+     "title": "ぴあ音楽「PK shampoo 『奇跡』× CRYAMY 『crybaby』 Wリリースツアー番外編ファイナルツーマン」",
+     "url": "https://lp.p.pia.jp/event/music/117057/index.html"
+    },
+    {
+     "title": "ぴあ関西版WEB「PK shampoo初インタビュー！」",
+     "url": "https://kansai.pia.co.jp/interview/music/2020-04/pkshampoo.html"
+    }
+   ],
+   "mediator": null
+  },
+  {
+   "id": 53,
+   "fromName": "PK shampoo",
+   "toName": "忘れらんねえよ",
+   "from": "pk-shampoo",
+   "to": "wasureranneyo",
+   "type": "対バン",
+   "typeDetail": "対バン",
+   "directed": false,
+   "summary": "忘れらんねえよの2マンシリーズ「ツレ伝」に PK shampoo が複数回出演（2022年『ツレ伝 令和四年』6月4日 梅田Shangri-La 公演ほか）。2024年には全4公演（横浜・名古屋・千葉・仙台）を両組で回るスプリットツアー『酒クズとツレ伝。』（2024年6月1日〜30日）を開催した。",
+   "level": "専門媒体",
+   "sources": [
+    {
+     "title": "OTOTOY「忘れらんねえよ、〈酒クズとツレ伝。〉のツレはPK shampoo」",
+     "url": "http://ototoy.jp/news/116995"
+    },
+    {
+     "title": "音楽と人.com「忘れ柴田✕PK shampooヤマト。スプリットツアーを前に酒クズ同士のトークバトルを開催」",
+     "url": "https://ongakutohito.com/2024/03/03/wasureranneyo-pkshampoo_interview/"
+    }
+   ],
+   "mediator": null
+  },
+  {
+   "id": 54,
+   "fromName": "PK shampoo",
+   "toName": "a flood of circle",
+   "from": "pk-shampoo",
+   "to": "a-flood-of-circle",
+   "type": "対バン",
+   "typeDetail": "対バン",
+   "directed": false,
+   "summary": "PK shampoo の自主企画ツーマン『From World Wide Web pre.「FIRE WALL」』（Vol.1）2022年10月13日 愛知・ボトムライン公演のゲストとして a flood of circle が出演。",
+   "level": "専門媒体",
+   "sources": [
+    {
+     "title": "ぴあ音楽「PK shampoo、新たなツーマン企画『FIRE WALL』ゲストアーティスト発表」",
+     "url": "https://lp.p.pia.jp/article/news/242235/index.html?detail=true"
+    }
+   ],
+   "mediator": null
+  },
+  {
+   "id": 55,
+   "fromName": "PK shampoo",
+   "toName": "ドミコ",
+   "from": "pk-shampoo",
+   "to": "domico",
+   "type": "対バン",
+   "typeDetail": "対バン",
+   "directed": false,
+   "summary": "同『FIRE WALL』（Vol.1）2022年10月15日 東京・東京キネマ倶楽部公演のゲストとしてドミコが出演。",
+   "level": "専門媒体",
+   "sources": [
+    {
+     "title": "ぴあ音楽",
+     "url": "https://lp.p.pia.jp/article/news/242235/index.html?detail=true"
+    }
+   ],
+   "mediator": null
+  },
+  {
+   "id": 57,
+   "fromName": "the cabs",
+   "toName": "indigo la End",
+   "from": "the-cabs",
+   "to": "indigo-la-end",
+   "type": "対バン",
+   "typeDetail": "対バン",
+   "directed": false,
+   "summary": "the cabs 解散前最後のライブは2013年1月・下北沢ERA での indigo la End とのツーマン（川谷絵音が2026年のツーマン公演MCでこの経緯に言及し、音楽ナタリーのライブレポートが報じた）。再結成後の対バンツアー「the cabs two-man tour \"MORGEN\"」ファイナル（2026年4月21日、KT Zepp Yokohama）でも indigo la End と約13年ぶりのツーマンを実施した（同レポートで開催実施を確認）。称賛の #81 とは別に記録する。",
+   "level": "専門媒体",
+   "sources": [
+    {
+     "title": "音楽ナタリー「the cabsが“戦友”indigo la Endと13年ぶりツーマン、轟音の中で示された未来への一歩」",
+     "url": "https://natalie.mu/music/news/669837"
+    }
+   ],
+   "mediator": null
+  },
+  {
+   "id": 58,
+   "fromName": "the cabs",
+   "toName": "cinema staff",
+   "from": "the-cabs",
+   "to": "cinema-staff",
+   "type": "対バン",
+   "typeDetail": "対バン",
+   "directed": false,
+   "summary": "再結成後の対バンツアー「MORGEN」愛知公演（2026年3月24日、Diamond Hall）に cinema staff が出演しツーマンを実施（音楽ナタリーのファイナル公演レポートが、愛知公演に cinema staff が出演した旨を明記）。",
+   "level": "専門媒体",
+   "sources": [
+    {
+     "title": "音楽ナタリー",
+     "url": "https://natalie.mu/music/news/669837"
+    }
+   ],
+   "mediator": null
+  },
+  {
+   "id": 59,
+   "fromName": "the cabs",
+   "toName": "ストレイテナー",
+   "from": "the-cabs",
+   "to": "straightener",
+   "type": "対バン",
+   "typeDetail": "対バン",
+   "directed": false,
+   "summary": "同対バンツアー「MORGEN」大阪公演にストレイテナーが出演しツーマンを実施（同上レポートで確認）。",
+   "level": "専門媒体",
+   "sources": [
+    {
+     "title": "音楽ナタリー",
+     "url": "https://natalie.mu/music/news/669837"
+    }
+   ],
+   "mediator": null
+  },
+  {
+   "id": 61,
+   "fromName": "cinema staff",
+   "toName": "kurayamisaka",
+   "from": "cinema-staff",
+   "to": "kurayamisaka",
+   "type": "対バン",
+   "typeDetail": "対バン",
+   "directed": false,
+   "summary": "心斎橋JANUS主催のツーマン企画『〇〇と〇〇』シリーズで「cinemasaka」と題したツーマンを開催（2026年、大阪・心斎橋Music Club JANUS、ソールドアウト）。アンコールでは kurayamisaka の阿左美倫平が cinema staff のステージに乱入共演した。影響の #82 とは別に記録する。",
+   "level": "専門媒体",
+   "sources": [
+    {
+     "title": "ぴあ関西版WEB「相思相愛バンドによる最強ツーマン『cinemasaka』ライブレポート」",
+     "url": "https://kansai.pia.co.jp/interview/music/2026-03/cinemasaka.html"
+    }
+   ],
+   "mediator": null
+  },
+  {
+   "id": 62,
+   "fromName": "kurayamisaka",
+   "toName": "MONO NO AWARE",
+   "from": "kurayamisaka",
+   "to": "mono-no-aware",
+   "type": "対バン",
+   "typeDetail": "対バン",
+   "directed": false,
+   "summary": "ライブナタリー企画「MONO NO AWARE × kurayamisaka」（2026年3月5日、LIQUIDROOM）で初のツーマンを実施。玉置周啓（MONO NO AWARE）が kurayamisaka を「パラレルワールドのMONO NO AWARE」と称賛した旨も報じられている（称賛要素は補足に留める）。",
+   "level": "専門媒体",
+   "sources": [
+    {
+     "title": "音楽ナタリー「MONO NO AWAREとkurayamisakaはパラレルワールドでつながる？初ツーマンレポート」",
+     "url": "https://natalie.mu/music/news/662854"
+    }
+   ],
+   "mediator": null
+  },
+  {
+   "id": 63,
+   "fromName": "cinema staff",
+   "toName": "ひとひら",
+   "from": "cinema-staff",
+   "to": "hitohira",
+   "type": "対バン",
+   "typeDetail": "対バン",
+   "directed": false,
+   "summary": "ひとひらのツアー「hitohira en tour 2025-2026」ファイナル（2026年3月28日、渋谷WWW X）が、ひとひらが敬愛する cinema staff とのツーマンとして実施された。影響の #83 とは別に記録する。",
+   "level": "専門媒体",
+   "sources": [
+    {
+     "title": "rockin'on.com「ひとひら ライブレポート（LIVE SPARKS!）」",
+     "url": "https://rockinon.com/live/detail/214744"
+    }
+   ],
+   "mediator": null
+  },
+  {
+   "id": 64,
+   "fromName": "ひとひら",
+   "toName": "österreich",
+   "from": "hitohira",
+   "to": "osterreich",
+   "type": "対バン",
+   "typeDetail": "対バン",
+   "directed": false,
+   "summary": "ひとひらのツアー「hitohira en tour 2025-2026」大阪公演（2026年1月10日、南堀江SOCORE FACTORY）の対バン相手が österreich。影響の #84 とは別に記録する。",
+   "level": "専門媒体",
+   "sources": [
+    {
+     "title": "ぴあ音楽（ツアー公演情報）",
+     "url": "https://lp.p.pia.jp/article/news/439789/index.html?detail=true"
+    }
+   ],
+   "mediator": null
+  },
+  {
+   "id": 65,
+   "fromName": "ひとひら",
+   "toName": "People In The Box",
+   "from": "hitohira",
+   "to": "people-in-the-box",
+   "type": "対バン",
+   "typeDetail": "対バン",
+   "directed": false,
+   "summary": "Oaiko主催ツーマン企画シリーズ『みちしるべ』最終公演（2025年9月14日、新代田FEVER）でツーマンを実施（ソールドアウト）。影響として候補に保留した旧 #85 とは別に、本対バンは確定として記録する。",
+   "level": "専門媒体",
+   "sources": [
+    {
+     "title": "音楽ナタリー「令和オルタナティブロックシーン最前線（2/2）」",
+     "url": "https://natalie.mu/music/pp/reiwa-alternative/page/2"
+    }
+   ],
+   "mediator": null
+  },
+  {
+   "id": 66,
+   "fromName": "ひとひら",
+   "toName": "cetow",
+   "from": "hitohira",
+   "to": "cetow",
+   "type": "対バン",
+   "typeDetail": "対バン",
+   "directed": false,
+   "summary": "ひとひら初の自主企画ツーマン『Sunlight』（2024年11月30日、Spotify O-nest）の対バン相手が cetow。影響の #86 とは別に記録する。",
+   "level": "専門媒体",
+   "sources": [
+    {
+     "title": "ぴあ音楽「ひとひら、主催ツーマン『Sunlight』開催決定 対バンは京都発インストロックバンドcetow」",
+     "url": "https://lp.p.pia.jp/article/news/380669/index.html"
+    }
+   ],
+   "mediator": null
+  },
+  {
+   "id": 67,
+   "fromName": "ひとひら",
+   "toName": "雪国",
+   "from": "hitohira",
+   "to": "yukiguni",
+   "type": "対バン",
+   "typeDetail": "対バン",
+   "directed": false,
+   "summary": "同じレーベル Oaiko 主催のツーマンイベント『これまでとここから』（2025年10月4日、東京キネマ倶楽部）で共演。両組とも Oaiko 所属である点は補足属性として記録する（同レーベル自体は線の根拠にしていない）。",
+   "level": "専門媒体",
+   "sources": [
+    {
+     "title": "ぴあ音楽「雪国×ひとひらのOaiko主催ツーマンイベント『これまでとここから』」",
+     "url": "https://lp.p.pia.jp/article/news/439789/index.html?detail=true"
+    }
+   ],
+   "mediator": null
+  },
+  {
+   "id": 68,
+   "fromName": "ひとひら",
+   "toName": "KOTORI",
+   "from": "hitohira",
+   "to": "kotori",
+   "type": "対バン",
+   "typeDetail": "対バン",
+   "directed": false,
+   "summary": "ひとひらのツアー「hitohira en tour 2025-2026」京都公演（2026年3月14日、KYOTO MUSE）の対バン相手が KOTORI。補足：梅畑洋介（ひとひら, Dr）はプレイスタイルへの影響源として元KOTORIの細川千弘の名を挙げている（個人単位の影響公言、Rolling Stone Japanインタビュー）。",
+   "level": "専門媒体",
+   "sources": [
+    {
+     "title": "ぴあ音楽",
+     "url": "https://lp.p.pia.jp/article/news/439789/index.html?detail=true"
+    },
+    {
+     "title": "音楽ナタリー",
+     "url": "https://natalie.mu/music/pp/reiwa-alternative/page/2"
+    }
+   ],
+   "mediator": null
+  },
+  {
+   "id": 69,
+   "fromName": "KEYTALK",
+   "toName": "the band apart",
+   "from": "keytalk",
+   "to": "the-band-apart",
+   "type": "対バン",
+   "typeDetail": "対バン",
+   "directed": false,
+   "summary": "2016年4月1日、熊谷HEAVEN'S ROCK VJ-1 で開催された「モルタルレコードpresents『15執念企画～MY RESPECT MUSIC』」でツーマンを実施。影響の #89、カバー参加の #73 とは別に記録する。",
+   "level": "専門媒体",
+   "sources": [
+    {
+     "title": "Skream!「the band apart × KEYTALK 対談インタビュー」",
+     "url": "https://skream.jp/interview/2018/09/the_band_apart_keytalk.php"
+    }
+   ],
+   "mediator": null
+  },
+  {
+   "id": 73,
+   "fromName": "KEYTALK",
+   "toName": "the band apart",
+   "from": "keytalk",
+   "to": "the-band-apart",
+   "type": "制作陣（カバー参加）",
+   "typeDetail": "制作陣（カバー参加）",
+   "directed": false,
+   "summary": "the band apart 結成20周年トリビュート盤『tribute to the band apart』（2018年9月19日）に KEYTALK が「Snowscape」のカバーで参加。トリビュート盤へのカバー収録であり、種別定義どおり「カバー参加」に分類する（直接共作ではない）。",
+   "level": "専門媒体",
+   "sources": [
+    {
+     "title": "音楽ナタリー「the band apartトリビュートにHUSKING BEE、KEYTALK、tricot、坂本真綾が参加」",
+     "url": "https://natalie.mu/music/news/292028"
+    },
+    {
+     "title": "ORICON「tribute to the band apart」",
+     "url": "https://www.oricon.co.jp/prof/52027/products/1289507/1/"
+    }
+   ],
+   "mediator": null
+  },
+  {
+   "id": 74,
+   "fromName": "cinema staff",
+   "toName": "the band apart",
+   "from": "cinema-staff",
+   "to": "the-band-apart",
+   "type": "制作陣（カバー参加）",
+   "typeDetail": "制作陣（カバー参加）",
+   "directed": false,
+   "summary": "同トリビュート盤『tribute to the band apart』に cinema staff が「fool proof」のカバーで参加（収録曲1曲目）。",
+   "level": "専門媒体",
+   "sources": [
+    {
+     "title": "音楽ナタリー",
+     "url": "https://natalie.mu/music/news/292028"
+    },
+    {
+     "title": "ORICON",
+     "url": "https://www.oricon.co.jp/prof/52027/products/1289507/1/"
+    }
+   ],
+   "mediator": null
+  },
+  {
+   "id": 75,
+   "fromName": "ストレイテナー",
+   "toName": "the band apart",
+   "from": "straightener",
+   "to": "the-band-apart",
+   "type": "制作陣（カバー参加）",
+   "typeDetail": "制作陣（カバー参加）",
+   "directed": false,
+   "summary": "同トリビュート盤『tribute to the band apart』にストレイテナーが「Can't remember」のカバーで参加。",
+   "level": "専門媒体",
+   "sources": [
+    {
+     "title": "音楽ナタリー",
+     "url": "https://natalie.mu/music/news/292028"
+    },
+    {
+     "title": "ORICON",
+     "url": "https://www.oricon.co.jp/prof/52027/products/1289507/1/"
+    }
+   ],
+   "mediator": null
+  },
+  {
+   "id": 76,
+   "fromName": "ASIAN KUNG-FU GENERATION",
+   "toName": "kurayamisaka",
+   "from": "asian-kung-fu-generation",
+   "to": "kurayamisaka",
+   "type": "影響",
+   "typeDetail": "影響",
+   "directed": true,
+   "summary": "清水正太郎が Mikiki インタビューで「自分がバンドミュージックを聴くきっかけになったバンド」と明言。DIGLE インタビューでも「僕のバンド人生はラジオで流れている ASIAN KUNG-FU GENERATION を聴いて始まった」と述べ、15歳頃に聴いてエレキギターを買った経緯まで語っている。活動の起点レベルの明言であり影響の定義に合致。",
+   "level": "一次資料（本人発言が原掲載）",
+   "sources": [
+    {
+     "title": "Mikiki「kurayamisakaの〈燃料〉になった、時代を超えた出会い」",
+     "url": "https://mikiki.tokyo.jp/articles/-/42652"
+    },
+    {
+     "title": "DIGLE「kurayamisakaが繋ぐ\"憧れの連鎖\"」",
+     "url": "https://mag.digle.tokyo/interview/236446"
+    }
+   ],
+   "mediator": null
+  },
+  {
+   "id": 77,
+   "fromName": "ハヌマーン",
+   "toName": "PK shampoo",
+   "from": "hanuman",
+   "to": "pk-shampoo",
+   "type": "影響",
+   "typeDetail": "影響",
+   "directed": true,
+   "summary": "ヤマトパンクスが、大学の軽音サークルで先輩に教わりハヌマーンのコピーをベーシストとして演奏したこと、「お二方（コザック前田と山田亮一）がいなかったら僕は自分でバンドを組んでなかった」と明言。活動の起点レベルの言明。補足：ヤマトはハヌマーン「アパルトの中の恋人達」のカバー動画を公開し、公演でも同曲の一節を歌ったが、公演内カバーのため「カバー参加」には分類しない。",
+   "level": "一次資料（本人発言が原掲載）",
+   "sources": [
+    {
+     "title": "ぴあ関西版WEB 座談会",
+     "url": "https://kansai.pia.co.jp/interview/music/2024-07/psychic-fes-2024.html"
+    },
+    {
+     "title": "ぴあ「PK shampoo企画『オルタナティヴサミット』レポート」",
+     "url": "https://7cscard.p.pia.jp/articles/-/29068"
+    }
+   ],
+   "mediator": null
+  },
+  {
+   "id": 78,
+   "fromName": "ガガガSP",
+   "toName": "PK shampoo",
+   "from": "gagaga-sp",
+   "to": "pk-shampoo",
+   "type": "影響",
+   "typeDetail": "影響",
+   "directed": true,
+   "summary": "ヤマトパンクスが、高校時代に友人からもらったiPodに入っていたガガガSP等のパンクが「音楽の原体験」であり「お二方がいなかったらバンドを組んでなかった」と明言。Ba ニシオカケンタロウも「ガガガSPで楽器を始めた」と公言している。",
+   "level": "一次資料（本人発言が原掲載）",
+   "sources": [
+    {
+     "title": "ぴあ関西版WEB 座談会",
+     "url": "https://kansai.pia.co.jp/interview/music/2024-07/psychic-fes-2024.html"
+    }
+   ],
+   "mediator": null
+  },
+  {
+   "id": 80,
+   "fromName": "Yogee New Waves",
+   "toName": "PK shampoo",
+   "from": "yogee-new-waves",
+   "to": "pk-shampoo",
+   "type": "影響",
+   "typeDetail": "影響",
+   "directed": true,
+   "summary": "ヤマトパンクスが「PK shampooは元々Yogee New Wavesやろうって始めたバンドなんです。僕以外の三人もYogeeめっちゃ好きで、サークルでコピーバンドやってたりもした」と明言。バンド結成の起点レベルの言明。",
+   "level": "一次資料（本人発言が原掲載）",
+   "sources": [
+    {
+     "title": "ぴあ関西版WEB「PK shampoo初インタビュー！」",
+     "url": "https://kansai.pia.co.jp/interview/music/2020-04/pkshampoo.html"
+    }
+   ],
+   "mediator": null
+  },
+  {
+   "id": 81,
+   "fromName": "indigo la End",
+   "toName": "the cabs",
+   "from": "indigo-la-end",
+   "to": "the-cabs",
+   "type": "称賛",
+   "typeDetail": "称賛",
+   "directed": true,
+   "summary": "川谷絵音（indigo la End）が2026年4月のツーマン公演のMCで、the cabs について「本当にずっと大好きで、最初の頃からすごいバンドだと思っていて。自分たちはどちらかと言うとその背中を見ていた側だった」と語った。※v3 では「影響」に分類していたが、監査対応で再検証した結果、発言はリスペクトの表明にとどまり本人の活動の起点・転機の明言ではないため「称賛」へ格下げし、方向も称賛した側（indigo la End）→対象（the cabs）に修正した。対バンの #57 とは別に記録する。",
+   "level": "専門媒体",
+   "sources": [
+    {
+     "title": "音楽ナタリー",
+     "url": "https://natalie.mu/music/news/669837"
+    }
+   ],
+   "mediator": null
+  },
+  {
+   "id": 82,
+   "fromName": "cinema staff",
+   "toName": "kurayamisaka",
+   "from": "cinema-staff",
+   "to": "kurayamisaka",
+   "type": "影響",
+   "typeDetail": "影響",
+   "directed": true,
+   "summary": "阿左美倫平（kurayamisaka, Ba）が「僕はギターから楽器を始めたんですが、ベースをやりたいって思ったきっかけはcinema staffでした」と明言。楽器転向の起点レベル。対バンの #61 とは別に記録する。",
+   "level": "専門媒体",
+   "sources": [
+    {
+     "title": "Rolling Stone Japan「kurayamisakaインタビュー」",
+     "url": "https://rollingstonejapan.com/articles/detail/42658/2/1/1"
+    }
+   ],
+   "mediator": null
+  },
+  {
+   "id": 83,
+   "fromName": "cinema staff",
+   "toName": "ひとひら",
+   "from": "cinema-staff",
+   "to": "hitohira",
+   "type": "影響",
+   "typeDetail": "影響",
+   "directed": true,
+   "summary": "山北せな（ひとひら）が「自分たちのやっている音楽ジャンルはcinema staffの存在なくしては語れない」と語り、アンコールでは「cinema staffの影響をすごく受けて作った曲」として「誰かの季節に」を披露した。対バンの #63 とは別に記録する。",
+   "level": "専門媒体",
+   "sources": [
+    {
+     "title": "rockin'on.com",
+     "url": "https://rockinon.com/live/detail/214744"
+    }
+   ],
+   "mediator": null
+  },
+  {
+   "id": 84,
+   "fromName": "österreich",
+   "toName": "ひとひら",
+   "from": "osterreich",
+   "to": "hitohira",
+   "type": "影響",
+   "typeDetail": "影響",
+   "directed": true,
+   "summary": "山北せな（ひとひら）が「今やってるような音楽の影響で言うと、高校生のときにösterreichやさよならポエジーを聴いたのが大きくて」と発言。音楽ナタリー特集でも、山北が österreich・the cabs 等を知ったことでオルタナ／シューゲイザーへの志向を定めたと記される。対バンの #64 とは別に記録する。",
+   "level": "専門媒体",
+   "sources": [
+    {
+     "title": "SPICE",
+     "url": "https://spice.eplus.jp/articles/337695"
+    },
+    {
+     "title": "音楽ナタリー",
+     "url": "https://natalie.mu/music/pp/reiwa-alternative/page/2"
+    }
+   ],
+   "mediator": null
+  },
+  {
+   "id": 86,
+   "fromName": "cetow",
+   "toName": "ひとひら",
+   "from": "cetow",
+   "to": "hitohira",
+   "type": "影響",
+   "typeDetail": "影響",
+   "directed": true,
+   "summary": "Rolling Stone Japan のメンバー全員インタビューで、古宮康平（Gt）が「自分はほぼcetowで構成されてます（笑）。cetowが2〜3年前ぐらいに東京でやったライブに行って、やばいなと思って、そこからインストを聴き始めたので」と発言し、山北せなも「やっぱりcetowとtoeの影響は大きいと思いますね」と述べている。インストゥルメンタル志向の起点レベルの本人明言であり影響の定義に合致する。※v3 では根拠をぴあ音楽の編集部記述（「ひとひらがインストゥルメンタルバンドに興味を持つきっかけとなり、サウンド面でも大きな影響を与えたバンド」）としていたが、監査対応で本人発言の原掲載に差し替えた。対バンの #66 とは別に記録する。\n出典（補助）: ぴあ音楽 https://lp.p.pia.jp/article/news/380669/index.html",
+   "level": "一次資料（本人発言が原掲載）",
+   "sources": [
+    {
+     "title": "Rolling Stone Japan「ひとひらインタビュー オルタナ新世代の結成秘話」",
+     "url": "https://rollingstonejapan.com/articles/detail/43950"
+    }
+   ],
+   "mediator": null
+  },
+  {
+   "id": 87,
+   "fromName": "the cabs",
+   "toName": "ひとひら",
+   "from": "the-cabs",
+   "to": "hitohira",
+   "type": "影響",
+   "typeDetail": "影響",
+   "directed": true,
+   "summary": "山北せな（ひとひら）が「自分ももちろん、the cabsからもすごく影響を受けてます」と明言。音楽ナタリー特集でも the cabs は山北の志向を定めたバンドの一つとされる。※高橋國光との交流・セッション共演の主張は裏取りできず候補に分離した。",
+   "level": "専門媒体",
+   "sources": [
+    {
+     "title": "SPICE",
+     "url": "https://spice.eplus.jp/articles/337695"
+    },
+    {
+     "title": "音楽ナタリー",
+     "url": "https://natalie.mu/music/pp/reiwa-alternative/page/2"
+    }
+   ],
+   "mediator": null
+  },
+  {
+   "id": 88,
+   "fromName": "ONE OK ROCK",
+   "toName": "ひとひら",
+   "from": "one-ok-rock",
+   "to": "hitohira",
+   "type": "影響",
+   "typeDetail": "影響",
+   "directed": true,
+   "summary": "梅畑洋介（ひとひら, Dr）が「僕が一番コピーしたのはONE OK ROCKですかね。Tomoyaのドラムに惚れ込んで、ずっとコピーをしてました」、吉田悠人（Ba）が「僕も初めて買ったCDがONE OK ROCKなので、その影響を受けつつ」と、メンバー2名が影響を公言。監査対応で再検証：反復コピーと初購入CDは、v2 #20（BUMP OF CHICKEN → Official髭男dism：学生時代の反復聴取＋初めて組んだバンドでのコピー＝影響）と同水準の形成期の体験であり、両名とも本人の言葉で「影響」として述べているため影響の認定を維持する。留保として、梅畑は現在のプレイスタイルへの影響源としては元KOTORIの細川千弘・Age Factory のマシコナカト・The 1975 のジョージ・ダニエルを別に挙げている。",
+   "level": "専門媒体",
+   "sources": [
+    {
+     "title": "Rolling Stone Japan「ひとひらインタビュー オルタナ新世代の結成秘話」",
+     "url": "https://rollingstonejapan.com/articles/detail/43950"
+    }
+   ],
+   "mediator": null
+  },
+  {
+   "id": 89,
+   "fromName": "the band apart",
+   "toName": "KEYTALK",
+   "from": "the-band-apart",
+   "to": "keytalk",
+   "type": "影響",
+   "typeDetail": "影響",
+   "directed": true,
+   "summary": "八木優樹（Dr）が「僕も自分がドラムをやる上で、一番強く影響を受けたのはバンアパですね」、小野武正（Gt）もバンアパを聴いてジャズ／ファンクへ興味を広げたと発言。Skream! 対談でも八木が「めちゃくちゃ真似してました。the band apartになりたかった」と語る。対バンの #69、カバー参加の #73 とは別に記録する。",
+   "level": "専門媒体",
+   "sources": [
+    {
+     "title": "音楽ナタリー「KEYTALK『コースター』インタビュー」",
+     "url": "https://natalie.mu/music/pp/keytalk"
+    },
+    {
+     "title": "Skream!",
+     "url": "https://skream.jp/interview/2018/09/the_band_apart_keytalk.php"
+    }
+   ],
+   "mediator": null
+  },
+  {
+   "id": 90,
+   "fromName": "kurayamisaka",
+   "toName": "NUMBER GIRL",
+   "from": "kurayamisaka",
+   "to": "number-girl",
+   "type": "称賛",
+   "typeDetail": "称賛",
+   "directed": true,
+   "summary": "清水正太郎が楽曲「sekisei inko」について「NUMBER GIRL、ART-SCHOOL、Nirvana とか、いろいろなバンドから影響を受けた曲」「そういう\"憧れの連鎖\"はかなり意識しています」と発言（DIGLE）。堀田庸輔は、清水が NUMBER GIRL「透明少女」の堀田の\"叩いてみた\"動画を観たことがバンドへの誘いのきっかけだったと語る。ただし清水の発言は特定楽曲のリファレンス／憧れの表明にとどまり、「活動の起点」の明言ではないため、厳密定義により影響ではなく称賛として記録する。※v3 では見出しの矢印が「NUMBER GIRL → kurayamisaka」と逆向きだったため、監査対応で「称賛した側→対象」に修正した。",
+   "level": "一次資料（本人発言が原掲載）",
+   "sources": [
+    {
+     "title": "DIGLE",
+     "url": "https://mag.digle.tokyo/interview/236446"
+    },
+    {
+     "title": "Mikiki",
+     "url": "https://mikiki.tokyo.jp/articles/-/42652"
+    }
+   ],
+   "mediator": null
+  },
+  {
+   "id": 91,
+   "fromName": "ASIAN KUNG-FU GENERATION",
+   "toName": "NUMBER GIRL",
+   "from": "asian-kung-fu-generation",
+   "to": "number-girl",
+   "type": "称賛",
+   "typeDetail": "称賛",
+   "directed": true,
+   "summary": "後藤正文が NUMBER GIRL デビュー15周年企画で「俺は当時、誰よりもナンバーガールになりたかった。」とコメント（UNIVERSAL MUSIC JAPAN 公式ページに原掲載）。楽曲名「N.G.S」（Number Girl Syndrome）も傍証になるが、発言自体は憧れの表明であり「活動の起点になった」とは述べていないため、影響ではなく称賛として記録する。対バン等の直接接点は確認できなかった。※v3 では見出しの矢印が「NUMBER GIRL → ASIAN KUNG-FU GENERATION」と逆向きだったため、監査対応で「称賛した側→対象」に修正した。",
+   "level": "一次資料（公式発表）",
+   "sources": [
+    {
+     "title": "UNIVERSAL MUSIC JAPAN「著名人の皆様より、NUMBER GIRL15周年に寄せ、コメントを頂きました！」",
+     "url": "http://www.universal-music.co.jp/number-girl/news/2014_comment/"
+    },
+    {
+     "title": "rockin'on.com",
+     "url": "https://rockinon.com/news/detail/103471"
+    }
+   ],
+   "mediator": null
+  },
+  {
+   "id": 92,
+   "fromName": "ひとひら",
+   "toName": "その感激と記録",
+   "from": "hitohira",
+   "to": "sono-kangeki-to-kiroku",
+   "type": "対バン",
+   "typeDetail": "対バン",
+   "directed": false,
+   "summary": "両バンドの共同企画『穴』シリーズ。vol.3 は2デイズで開催され、Day1（2025年2月22日、Rinky Dink Studio 下北沢）に その感激と記録／ひとひら／Nikoん／NOUGAT、Day2（2025年2月23日、下北沢ERA）に その感激と記録／ひとひら／VELTPUNCH が出演した（VELTPUNCH公式Instagramのフライヤーで確認）。Day2 と同日・同会場での ひとひら のライブ映像（公式YouTube「Seamless」2025.2.23 at 下北沢ERA）が公開されており、実施の傍証となる。共同主催者同士がともに出演した企画であり、複数組出演のイベントだが主催形式の共演として対バンに記録する。メンバーの #36 とは別に記録する。なお vol.4 は2026年12月26日・渋谷WWW X で開催予定（告知のみのため本件には含めない）。",
+   "level": "専門媒体（v3.1追加調査で確定）",
+   "sources": [
+    {
+     "title": "VELTPUNCH公式Instagram（『穴』vol.3 フライヤー）",
+     "url": "https://www.instagram.com/p/DGXkv4Yx9Jv/"
+    },
+    {
+     "title": "ひとひら公式YouTube「『Seamless』(Live)」（2025.2.23 at 下北沢ERA）",
+     "url": "https://www.youtube.com/watch?v=IgJ6ANh-7hs"
+    }
+   ],
+   "mediator": null
+  },
+  {
+   "id": 93,
+   "fromName": "きのこ帝国",
+   "toName": "ひとひら",
+   "from": "kinoko-teikoku",
+   "to": "hitohira",
+   "type": "影響",
+   "typeDetail": "影響",
+   "directed": true,
+   "summary": "Rolling Stone Japan のメンバー全員インタビューで、山北せな（ひとひら）が「最初はKANA-BOONを踏襲したパワーコードの4つ打ちの曲とかをやってたんですけど、高2の後半くらいからはきのこ帝国の影響でシューゲイズ的な音楽を好むようになって、そっち方面のアプローチを取り入れた楽曲を作ることが多くなった」と発言。前身バンド「夕暮れ八時」時代の作風の転機を本人がきのこ帝国の影響として明言しており、活動の転機レベルの言明として影響に認定する。監査対応の追加調査（きのこ帝国の接続確保）で確認した。",
+   "level": "専門媒体（v3.1追加調査で確定）",
+   "sources": [
+    {
+     "title": "Rolling Stone Japan「ひとひらインタビュー オルタナ新世代の結成秘話」",
+     "url": "https://rollingstonejapan.com/articles/detail/43950"
+    }
+   ],
+   "mediator": null
+  },
+  {
+   "id": 94,
+   "fromName": "Srv.Vinci",
+   "toName": "King Gnu",
+   "from": "srv-vinci",
+   "to": "king-gnu",
+   "type": "前身・改名",
+   "typeDetail": "前身・改名",
+   "directed": false,
+   "summary": "Srv.Vinci は King Gnu の前身バンド。年表（v4.1で訂正）: 2013年、常田大希が石若駿らと共に前前身バンド「Mrs.Vinci」を結成し、ほどなく「Srv.Vinci」へ改名して活動を開始した。メンバー変更を経て2015年に現在の4人体制（常田大希・井口理・新井和輝・勢喜遊）となり、2015年9月16日に1stアルバム『Mad Me More Softly』をリリース。2017年4月27日に「King Gnu」へ改名した。v4 の「2015年に始動」という記述は誤りであり、2015年は初アルバム発売・現体制化の年である。種別の判断理由: 別バンド同士の兼任ではなく同一バンドの改名による連続であるため、「メンバー」と誤読されないよう v4.1 で独立区分「前身・改名」とした。相関図で描く際は「前身（改名）」であることを必ず明記すること。",
+   "level": "専門媒体（本人発言含む）／その他",
+   "sources": [
+    {
+     "title": "Wikipedia「King Gnu」（来歴：2013年に Mrs.Vinci 結成→Srv.Vinci へ改名、2015年に現在の4人体制となり『Mad me more softly』リリース、2017年4月27日に King Gnu へ改名）",
+     "url": "https://ja.wikipedia.org/wiki/King_Gnu"
+    },
+    {
+     "title": "「石若駿が語る、技巧派ドラマーの成り立ちと複数のプロジェクト、そしてmillennium paradeまで」Musicman（Srv.Vinci のレコーディングと離脱の経緯を本人が説明）",
+     "url": "https://www.musicman.co.jp/artist/341702"
+    }
+   ],
+   "mediator": null
+  },
+  {
+   "id": 95,
+   "fromName": "Srv.Vinci",
+   "toName": "石若駿",
+   "from": "srv-vinci",
+   "to": "ishiwaka-shun",
+   "type": "メンバー",
+   "typeDetail": "メンバー",
+   "directed": false,
+   "summary": "石若駿は Srv.Vinci の初代ドラマー（初期メンバー）。1st demo（2015年）と1stアルバム『Mad Me More Softly』（2015年）のレコーディングに参加し、レコーディング終了後、翌年の自身のスケジュールが埋まっていたため離脱したことを Musicman インタビューで本人が説明している。以後の Srv.Vinci／King Gnu 名義作品への参加は確認できない。種別は「過去在籍」としてメンバーに分類する。",
+   "level": "専門媒体（本人発言）",
+   "sources": [
+    {
+     "title": "Musicman インタビュー",
+     "url": "https://www.musicman.co.jp/artist/341702"
+    },
+    {
+     "title": "Wikipedia「石若駿」ディスコグラフィ",
+     "url": "https://ja.wikipedia.org/wiki/%E7%9F%B3%E8%8B%A5%E9%A7%BF"
+    }
+   ],
+   "mediator": null
+  },
+  {
+   "id": 96,
+   "fromName": "millennium parade",
+   "toName": "King Gnu",
+   "from": "millennium-parade",
+   "to": "king-gnu",
+   "type": "メンバー",
+   "typeDetail": "メンバー",
+   "directed": false,
+   "summary": "millennium parade は King Gnu の常田大希が主宰するプロジェクトであり、本線は常田大希の主宰・在籍によって成立する。新井和輝・勢喜遊の位置づけ（v4.1で記述を修正）: 両名については、初ワンマン（2019年）の出演者表のみを根拠に「正規兼任」とは言わない。millennium parade は固定バンドではなく楽曲ごとに編成が変動するプロジェクトであり、「正規メンバー」という制度自体が存在しない。ただし Wikipedia「MILLENNIUM PARADE」の「主なメンバー」欄には常田大希と並んで新井和輝（Ba）・勢喜遊（Dr）が継続して掲載されており（石若駿は「その他のメンバー」に分類される対比）、両名はプロジェクトの主要メンバー格として位置づけるのが正確である。種別の判断理由: 主宰者である常田の兼任を主根拠とし、主要メンバー格の共有（常田・新井・勢喜）も第三者を介する間接関係ではないため、制作陣（間接）ではなくメンバーに分類する。",
+   "level": "専門媒体／その他",
+   "sources": [
+    {
+     "title": "TOWER RECORDS ONLINE「常田大希（King Gnu）新プロジェクト『millennium parade』、初となるワンマン公演開催」（2019年5月22日・恵比寿LIQUIDROOMの初ワンマンのバンドメンバーとして新井和輝・勢喜遊・石若駿らを明記）",
+     "url": "https://tower.jp/article/news/2019/05/23/tg006"
+    },
+    {
+     "title": "Billboard JAPAN「King Gnu常田の新プロジェクト\"millennium parade\"が初ライブ」",
+     "url": "https://www.billboard-japan.com/d_news/detail/75868/2"
+    },
+    {
+     "title": "Wikipedia「MILLENNIUM PARADE」（主なメンバー欄に常田大希・新井和輝・勢喜遊、「その他のメンバー」欄に石若駿）",
+     "url": "http://ja.wikipedia.org/wiki/MILLENNIUM_PARADE"
+    }
+   ],
+   "mediator": null
+  },
+  {
+   "id": 97,
+   "fromName": "millennium parade",
+   "toName": "Srv.Vinci",
+   "from": "millennium-parade",
+   "to": "srv-vinci",
+   "type": "メンバー",
+   "typeDetail": "メンバー",
+   "directed": false,
+   "summary": "常田大希が両プロジェクトの中心人物（Srv.Vinci のバンドリーダー／millennium parade の主宰者）であり、石若駿も Srv.Vinci の初代ドラマーと millennium parade（前身 DTMP 時代から）のドラマーの双方を務めた。種別の判断理由: 中心人物の兼任（正規メンバー格の共有）であるためメンバーに分類する。なお millennium parade の前身は DTMP（Daiki Tsuneta Millennium Parade、2016年アルバム『http://』）であり、Srv.Vinci とは別系統のプロジェクトである点は混同しないこと。",
+   "level": "専門媒体（本人発言含む）／その他",
+   "sources": [
+    {
+     "title": "Musicman インタビュー",
+     "url": "https://www.musicman.co.jp/artist/341702"
+    },
+    {
+     "title": "Wikipedia「MILLENNIUM PARADE」",
+     "url": "http://ja.wikipedia.org/wiki/MILLENNIUM_PARADE"
+    }
+   ],
+   "mediator": null
+  },
+  {
+   "id": 98,
+   "fromName": "millennium parade",
+   "toName": "石若駿",
+   "from": "millennium-parade",
+   "to": "ishiwaka-shun",
+   "type": "制作陣（直接）",
+   "typeDetail": "制作陣（直接・演奏参加）",
+   "directed": false,
+   "summary": "石若駿は millennium parade の前身 DTMP 時代から「全部参加して叩いていた」と本人が発言し、1stアルバム『THE MILLENNIUM PARADE』（2021年）では勢喜遊とツインドラム体制の中核ドラマーを務めた。種別の判断理由（v4.1で変更）: DTMP時代から2021年期までの中核的な演奏参加の実績は維持するが、「当時の固定編成」を明記した公式・専門媒体資料は確認できず、Wikipedia の現行メンバー整理でも石若は「その他のメンバー（主に millennium parade 時代にグループの中心となって活動していたメンバー）」に分類されている。このため v4.1 ではメンバーから制作陣（直接・演奏参加）に変更する。2024年の MILLENNIUM PARADE への改名・海外契約後の作品への参加は未確認であり、この留保を必ず併記すること（候補12参照）。",
+   "level": "専門媒体",
+   "sources": [
+    {
+     "title": "Musicman インタビュー（本人発言）",
+     "url": "https://www.musicman.co.jp/artist/341702"
+    },
+    {
+     "title": "TOWER RECORDS ONLINE",
+     "url": "https://tower.jp/article/news/2019/05/23/tg006"
+    },
+    {
+     "title": "Wikipedia「MILLENNIUM PARADE」（その他のメンバー欄に石若駿）",
+     "url": "http://ja.wikipedia.org/wiki/MILLENNIUM_PARADE"
+    }
+   ],
+   "mediator": null
+  },
+  {
+   "id": 99,
+   "fromName": "CRCK/LCKS",
+   "toName": "石若駿",
+   "from": "crck-lcks",
+   "to": "ishiwaka-shun",
+   "type": "メンバー",
+   "typeDetail": "メンバー",
+   "directed": false,
+   "summary": "CRCK/LCKS（小西遼 Sax／小田朋美 Vo,Key／井上銘 Gt／越智俊介 Ba／石若駿 Dr）の固定メンバー。2015年結成、1st EP『CRCK/LCKS』（2016年）から結成10周年アルバム『まにまに』（2025年）まで継続参加している。",
+   "level": "その他／専門媒体相当",
+   "sources": [
+    {
+     "title": "Wikipedia「CRCK/LCKS」",
+     "url": "https://ja.wikipedia.org/wiki/CRCK/LCKS"
+    },
+    {
+     "title": "NEWSjp「CRCK/LCKS、2ndアルバム『まにまに』リリース決定」",
+     "url": "https://news.jp/i/1335088296891744903?c=428427385053398113?c=428427385053398113"
+    }
+   ],
+   "mediator": null
+  },
+  {
+   "id": 100,
+   "fromName": "Answer to Remember",
+   "toName": "石若駿",
+   "from": "answer-to-remember",
+   "to": "ishiwaka-shun",
+   "type": "メンバー",
+   "typeDetail": "メンバー",
+   "directed": false,
+   "summary": "石若駿自身が全曲作曲・編曲・プロデュースする大型プロジェクトで、石若はリーダー。2019年始動、1st『Answer to Remember』（2019年）、2nd『Answer to Remember II』（2024年、第17回CDショップ大賞2025 ジャズ賞受賞）。種別の判断理由: v3.1 #35（österreich＝高橋國光のソロプロジェクトをメンバーに分類）の先例に従い、同一人物の本体プロジェクトはメンバーに分類する。",
+   "level": "一次資料（公式）／専門媒体",
+   "sources": [
+    {
+     "title": "石若駿 公式サイト「BIOGRAPHY」",
+     "url": "http://www.shun-ishiwaka.com/about"
+    },
+    {
+     "title": "Rolling Stone Japan「石若駿はさらなる地平へ」",
+     "url": "https://rollingstonejapan.com:443/articles/detail/32696?n=3&e=41438"
+    }
+   ],
+   "mediator": null
+  },
+  {
+   "id": 101,
+   "fromName": "SMTK",
+   "toName": "石若駿",
+   "from": "smtk",
+   "to": "ishiwaka-shun",
+   "type": "メンバー",
+   "typeDetail": "メンバー",
+   "directed": false,
+   "summary": "石若駿（Dr）が率いる固定カルテット（松丸契 Sax／細井徳太郎 Gt／マーティ・ホロベック Ba）。ミニアルバムおよび『Super Magic Tokyo Karma』（2020年）等をリリース。種別の判断理由は #100 と同じ（自身のリーダープロジェクト）。",
+   "level": "一次資料（公式）／専門媒体",
+   "sources": [
+    {
+     "title": "石若駿 公式サイト「BIOGRAPHY」",
+     "url": "http://www.shun-ishiwaka.com/about"
+    },
+    {
+     "title": "AllMusic「Shun Ishiwaka — Biography, Discography」",
+     "url": "https://www.allmusic.com/artist/shun-ishiwaka-mn0003463840"
+    }
+   ],
+   "mediator": null
+  },
+  {
+   "id": 102,
+   "fromName": "Songbook PROJECT",
+   "toName": "石若駿",
+   "from": "songbook-project",
+   "to": "ishiwaka-shun",
+   "type": "メンバー",
+   "typeDetail": "メンバー",
+   "directed": false,
+   "summary": "石若駿自身の「うた」プロジェクト（Songbook Trio 等の形態を含む）。角銅真実、西田修大らと2016年に開始し、石若はドラムのほかピアノ・キーボードも担当。『Songbook』（2016年）から2026年『Songbook7』まで継続。種別の判断理由は #100 と同じ（自身のリーダープロジェクト）。",
+   "level": "一次資料（公式）／専門媒体",
+   "sources": [
+    {
+     "title": "石若駿 公式サイト「BIOGRAPHY」",
+     "url": "http://www.shun-ishiwaka.com/about"
+    },
+    {
+     "title": "ステージナタリー「石若駿のプロフィール」",
+     "url": "https://natalie.mu:8443/stage/artist/114610"
+    }
+   ],
+   "mediator": null
+  },
+  {
+   "id": 103,
+   "fromName": "日野皓正",
+   "toName": "石若駿",
+   "from": "hino-terumasa",
+   "to": "ishiwaka-shun",
+   "type": "メンバー",
+   "typeDetail": "メンバー",
+   "directed": false,
+   "summary": "日野皓正クインテットのメンバー。石若は2004年に日野皓正クインテットのライブへゲスト出演（当時11〜12歳）したのち、高校進学後に日野皓正クインテットに加入するため上京したと AllMusic が記述する。以後も長期にわたり共演を継続し、2024年の「石若駿20周年」特集には日野本人から祝辞が寄せられている。種別は日野皓正クインテットへの加入・在籍としてメンバーに分類する（ジャズ編成のメンバーシップである旨を明記）。",
+   "level": "専門媒体",
+   "sources": [
+    {
+     "title": "AllMusic",
+     "url": "https://www.allmusic.com/artist/shun-ishiwaka-mn0003463840"
+    },
+    {
+     "title": "音楽ナタリー「石若駿20周年ワッツアップ祭り開催記念 石若駿×くるり佐藤征史対談＆ゆかりのアーティストによるお祝いメッセージ」（日野皓正の祝辞）",
+     "url": "https://natalie.mu/music/pp/shunishiwaka20th/page/3"
+    }
+   ],
+   "mediator": null
+  },
+  {
+   "id": 104,
+   "fromName": "せだい",
+   "toName": "kurayamisaka",
+   "from": "sedai",
+   "to": "kurayamisaka",
+   "type": "メンバー",
+   "typeDetail": "メンバー",
+   "directed": false,
+   "summary": "清水正太郎が、せだいのギターと kurayamisaka のギター（リーダー、ほぼ全曲の作詞作曲）を兼任している。種別は正規メンバーの兼任としてメンバーに分類する。楽曲面の直接関係は #111 に分けて記録する。",
+   "level": "専門媒体（本人発言）／その他",
+   "sources": [
+    {
+     "title": "CINRA「kurayamisaka・清水正太郎ロングインタビュー」",
+     "url": "https://topics.smt.docomo.ne.jp/article/cinranet/entertainment/cinranet-https_www.cinra.net_article_202610-upcomingartist16_kurayamisaka_imgwyk"
+    },
+    {
+     "title": "Wikipedia「Kurayamisaka」",
+     "url": "https://ja.wikipedia.org/wiki/Kurayamisaka"
+    }
+   ],
+   "mediator": null
+  },
+  {
+   "id": 106,
+   "fromName": "the bercedes menz",
+   "toName": "the band apart",
+   "from": "the-bercedes-menz",
+   "to": "the-band-apart",
+   "type": "対バン",
+   "typeDetail": "対バン",
+   "directed": false,
+   "summary": "the band apart 主催イベント「SMOOTH LIKE GREENSPIA 2026 -10th Special- DAY2」（2026年10月11日、服部緑地野外音楽堂）に the bercedes menz が対バン出演（ストレイテナーとのスリーマン）。称賛の関係は #125 に分けて記録する。",
+   "level": "専門媒体",
+   "sources": [
+    {
+     "title": "ぴあ音楽「GREENSPIA2日目はリスペクトが交差した3組の競演！『SMOOTH LIKE GREENSPIA 2026』レポート」",
+     "url": "https://lp.p.pia.jp/article/news/517255/index.html"
+    },
+    {
+     "title": "OTOTOY",
+     "url": "https://ototoy.jp/news/130321"
+    }
+   ],
+   "mediator": null
+  },
+  {
+   "id": 107,
+   "fromName": "the bercedes menz",
+   "toName": "ストレイテナー",
+   "from": "the-bercedes-menz",
+   "to": "straightener",
+   "type": "対バン",
+   "typeDetail": "対バン",
+   "directed": false,
+   "summary": "上記「SMOOTH LIKE GREENSPIA 2026」DAY2 のスリーマンにおける共演者同士の対バン（主催は the band apart）。スリーマンの共演者同士である旨を明記する。",
+   "level": "専門媒体",
+   "sources": [
+    {
+     "title": "ぴあ音楽 レポート",
+     "url": "https://lp.p.pia.jp/article/news/517255/index.html"
+    }
+   ],
+   "mediator": null
+  },
+  {
+   "id": 108,
+   "fromName": "崎山蒼志",
+   "toName": "君島大空",
+   "from": "sakiyama-soushi",
+   "to": "kimishima-ohzora",
+   "type": "制作陣（直接）",
+   "typeDetail": "制作陣（直接）",
+   "directed": false,
+   "summary": "共作曲「潜水 (with 君島大空)」（2019年9月20日配信、アルバム『並む踊り』収録）。君島大空がサウンド・プロデュース、編曲、コーラス、ギター等の演奏を担当した共同制作。崎山本人は「君島さんに再構築（編曲）していただき」とコメントしている。名義は「崎山蒼志 with 君島大空」。",
+   "level": "専門媒体",
+   "sources": [
+    {
+     "title": "Skream!「高校生SSW 崎山蒼志、敬愛する君島大空と共同制作の新曲『潜水』9/20配信リリース決定」",
+     "url": "https://skream.jp/news/2019/08/sakiyamasoushi_sensui_release.php"
+    },
+    {
+     "title": "OTOTOY「『自分だけでは全く作れなかった』──崎山蒼志、新世代アーティストたちと作る2ndアルバム『並む踊り』」",
+     "url": "https://ototoy.jp/feature/2019110603"
+    }
+   ],
+   "mediator": null
+  },
+  {
+   "id": 109,
+   "fromName": "崎山蒼志",
+   "toName": "石若駿",
+   "from": "sakiyama-soushi",
+   "to": "ishiwaka-shun",
+   "type": "制作陣（直接）",
+   "typeDetail": "制作陣（直接）",
+   "directed": false,
+   "summary": "上記「潜水」のレコーディングに石若駿がドラムで参加（クレジット「ドラム：石若駿」）。崎山作品として初のバンド・サウンドの音源であり、崎山本人が mora インタビューでレコーディングの様子を語っている。名義は個人名義の演奏参加。",
+   "level": "専門媒体",
+   "sources": [
+    {
+     "title": "Skream!",
+     "url": "https://skream.jp/news/2019/08/sakiyamasoushi_sensui_release.php"
+    },
+    {
+     "title": "mora「崎山蒼志さんとギターを弾きながら―――『並む踊り』リリース記念インタビュー」（本人発言）",
+     "url": "https://mora.jp/topics/interview/namuodori/"
+    },
+    {
+     "title": "Wikipedia「崎山蒼志」（ディスコグラフィのクレジット記載）",
+     "url": "http://ja.wikipedia.org/wiki/崎山蒼志"
+    }
+   ],
+   "mediator": null
+  },
+  {
+   "id": 110,
+   "fromName": "崎山蒼志",
+   "toName": "SMTK",
+   "from": "sakiyama-soushi",
+   "to": "smtk",
+   "type": "制作陣（直接）",
+   "typeDetail": "制作陣（直接）",
+   "directed": false,
+   "summary": "Dos Monos「春の猿の歌 (feat. 崎山蒼志, SMTK, 小田朋美)」（2021年、アルバム『Dos Siki』関連）に、崎山蒼志と石若駿率いる SMTK が同一曲へ客演参加した。媒介作品は Dos Monos（収録対象外）の楽曲だが、両組（名義）の同一曲への直接参加であるため制作陣（直接）に分類し、Dos Monos の楽曲である旨を明記する。",
+   "level": "専門媒体",
+   "sources": [
+    {
+     "title": "FASHION PRESS 系記事「Dos Monosが2ndアルバム『Dos Siki』をリメイク、石若駿のSMTKら参加楽曲など収録」",
+     "url": "https://woman.excite.co.jp/article/lifestyle/rid_Fashionpress_75979/"
+    },
+    {
+     "title": "TOWER RECORDS ONLINE",
+     "url": "http://tower.jp/article/feature_item/2021/08/06/0705"
+    }
+   ],
+   "mediator": null
+  },
+  {
+   "id": 111,
+   "fromName": "せだい",
+   "toName": "kurayamisaka",
+   "from": "sedai",
+   "to": "kurayamisaka",
+   "type": "制作陣（直接）",
+   "typeDetail": "制作陣（直接）",
+   "directed": false,
+   "summary": "kurayamisaka の「modify Youth」は、せだいの佐久間ゲンソウが作った曲を kurayamisaka が再アレンジしたもの。清水正太郎の兼任（#104）を介したバンド間の楽曲流通であり、制作陣（直接）として分けて記録する。",
+   "level": "専門媒体（本人発言）／その他",
+   "sources": [
+    {
+     "title": "CINRA「kurayamisaka・清水正太郎ロングインタビュー」",
+     "url": "https://topics.smt.docomo.ne.jp/article/cinranet/entertainment/cinranet-https_www.cinra.net_article_202610-upcomingartist16_kurayamisaka_imgwyk"
+    },
+    {
+     "title": "Wikipedia「Kurayamisaka」",
+     "url": "https://ja.wikipedia.org/wiki/Kurayamisaka"
+    }
+   ],
+   "mediator": null
+  },
+  {
+   "id": 113,
+   "fromName": "くるり",
+   "toName": "石若駿",
+   "from": "quruli",
+   "to": "ishiwaka-shun",
+   "type": "制作陣（直接）",
+   "typeDetail": "制作陣（直接・ライブサポート）",
+   "directed": false,
+   "summary": "石若駿は くるり（岸田繁／佐藤征史）の近年のライブにおける固定布陣のサポートドラマー（松本大樹 Gt、野崎泰弘 Key らと並ぶ）。全国ツアー（Rolling Stone Japan 2019年記事時点で明記）、『愛の太陽EP』リリースツアー（2023年）、京都音楽博覧会2023（「近年のくるりの屋台骨を支える石若駿」と紹介）、ライブハウスツアー2024、ツアー25/26 でも同一布陣が報じられている。種別の判断理由: 石若は くるりの正規メンバーではないためメンバーには分類せず、段階対応の方針に従い制作陣（直接）＋ライブサポートと明記する。レコーディング参加は作品ごとの確認が必要で、14th『感覚は道標』（2023年）のレコーディング本体はオリジナルメンバーの森信行を含む3人体制であり、石若の同作へのレコーディング参加は未確認（候補参照）。",
+   "level": "専門媒体",
+   "sources": [
+    {
+     "title": "SPICE「『京都音楽博覧会2023』くるりの出演メンバーが決定」",
+     "url": "https://spice.eplus.jp/articles/322185"
+    },
+    {
+     "title": "Rolling Stone Japan「石若駿はさらなる地平へ」",
+     "url": "https://rollingstonejapan.com:443/articles/detail/32696?n=3&e=41438"
+    }
+   ],
+   "mediator": null
+  },
+  {
+   "id": 114,
+   "fromName": "星野源",
+   "toName": "石若駿",
+   "from": "hoshino-gen",
+   "to": "ishiwaka-shun",
+   "type": "制作陣（直接）",
+   "typeDetail": "制作陣（直接・サポート）",
+   "directed": false,
+   "summary": "レコーディング参加:「不思議」（2021年）、「生命体」（2023年）はいずれもドラム＝石若駿と公式クレジットされ、アルバム『Gen』（2025年）にも参加ミュージシャンとしてクレジット。ライブ参加: 全国ツアー「MAD HOPE」（2025年）では伊吹文裕とのダブルキャスト体制で石若が大阪城ホール公演（2025年6月25日、映像化作品収録）等を担当した。全ツアー帯同ではないため、段階2（主要な反復参加）として制作陣（直接）＋サポートと明記する。",
+   "level": "専門媒体",
+   "sources": [
+    {
+     "title": "ドラマガWeb「星野源の新曲『生命体』は石若駿の躍動するドラムが光る」",
+     "url": "https://drumsmagazine.jp/news/hoshino-gen-seimeitai/"
+    },
+    {
+     "title": "ドラマガWeb「星野源、全国ツアー『MAD HOPE』映像化｜石若駿＆伊吹文裕のダブル・キャスト体制も話題」",
+     "url": "https://drumsmagazine.jp/news/gen-hoshino-mad-hope-footage/"
+    }
+   ],
+   "mediator": null
+  },
+  {
+   "id": 115,
+   "fromName": "KID FRESINO",
+   "toName": "石若駿",
+   "from": "kid-fresino",
+   "to": "ishiwaka-shun",
+   "type": "制作陣（直接）",
+   "typeDetail": "制作陣（直接・サポート）",
+   "directed": false,
+   "summary": "KID FRESINO のバンド編成のドラマーとしてレコーディング・ライブに反復起用されている（ステージナタリーの石若プロフィールに「くるり、KID FRESINOのサポートなど」と明記）。フジロック2022 では KID FRESINO のステージに出演。個別作品名の網羅は未確認のため、反復参加の事実の範囲で記録する。",
+   "level": "専門媒体",
+   "sources": [
+    {
+     "title": "ステージナタリー「石若駿のプロフィール」",
+     "url": "https://natalie.mu:8443/stage/artist/114610"
+    },
+    {
+     "title": "Rolling Stone Japan",
+     "url": "https://rollingstonejapan.com:443/articles/detail/32696?n=3&e=41438"
+    }
+   ],
+   "mediator": null
+  },
+  {
+   "id": 116,
+   "fromName": "中村佳穂",
+   "toName": "石若駿",
+   "from": "nakamura-kaho",
+   "to": "ishiwaka-shun",
+   "type": "制作陣（直接）",
+   "typeDetail": "制作陣（直接・サポート）",
+   "directed": false,
+   "summary": "「さよならクレール」（2022年、ドラマーは石若駿と明記）、「スカフィンのうた」（2023年、「過去に何度も共演した石若駿」がドラム＆パーカッションとリリース告知に明記）に参加。中村佳穂 BAND の東京公演へのゲスト参加や Answer to Remember への参加など、相互の共演が続いている。",
+   "level": "専門媒体相当（公式リリース転載）／その他",
+   "sources": [
+    {
+     "title": "GetNews「中村佳穂、ポカリスエットWEB CM曲『スカフィンのうた』本日リリース」（リリース情報転載）",
+     "url": "https://getnews.jp/archives/3424858"
+    },
+    {
+     "title": "Wikipedia「中村佳穂」",
+     "url": "https://ja.wikipedia.org/wiki/%E4%B8%AD%E6%9D%91%E4%BD%B3%E7%A9%82"
+    }
+   ],
+   "mediator": null
+  },
+  {
+   "id": 117,
+   "fromName": "米津玄師",
+   "toName": "石若駿",
+   "from": "yonezu-kenshi",
+   "to": "ishiwaka-shun",
+   "type": "制作陣（直接）",
+   "typeDetail": "制作陣（直接・レコーディング）",
+   "directed": false,
+   "summary": "レコーディング参加のみ確認（ライブ帯同は未確認）。「感電」（2020年、『STRAY SHEEP』収録）のドラムを石若が担当したことは、アルバムの演奏クレジット（Discogs）と、2020年6月27日の石若本人による X での参加発信で確認できる。「地球儀」（2023年）のドラムも石若と Mikiki が記述。「KICK BACK」（2022年）への参加を示すドラム専門サイトの記述は一次クレジットでの裏取りが未了のため、本明細の根拠には含めない。",
+   "level": "専門媒体／その他",
+   "sources": [
+    {
+     "title": "Discogs『Stray Sheep』クレジット",
+     "url": "https://www.discogs.com/release/15728633-Kenshi-Yonezu-Stray-Sheep"
+    },
+    {
+     "title": "Wikipedia「感電 (米津玄師の曲)」（石若本人の発言を引用）",
+     "url": "https://ja.wikipedia.org/wiki/%E6%84%9F%E9%9B%BB_(%E7%B1%B3%E6%B4%A5%E7%8E%84%E5%B8%AB%E3%81%AE%E6%9B%B2"
+    },
+    {
+     "title": "Mikiki「地球儀」評",
+     "url": "https://mikiki.tokyo.jp/articles/-/34829"
+    }
+   ],
+   "mediator": null
+  },
+  {
+   "id": 118,
+   "fromName": "椎名林檎",
+   "toName": "石若駿",
+   "from": "sheena-ringo",
+   "to": "ishiwaka-shun",
+   "type": "制作陣（直接）",
+   "typeDetail": "制作陣（直接・ライブサポート）",
+   "directed": false,
+   "summary": "椎名林檎のソロ公演2つでバンドメンバー（ドラム）を務めた。『(生)林檎博'24 ―景気の回復―』（2024年、ライブ評に Dr＝石若駿と明記）と、全国ホールツアー「椎名林檎 党大会 令和八年列島巡回」（2026年、公式ライブレポートにバンドメンバー筆頭格で石若駿 ds と明記）。東京事変としての参加ではない（両公演とも椎名林檎のソロ公演であり、東京事変バンド本体への参加は未確認）。裏づけ範囲はライブのみであり、椎名林檎作品へのレコーディング参加は未確認（v4.1で段階表の表記をこの範囲に合わせて修正）。",
+   "level": "一次資料（公式レポート）／専門媒体",
+   "sources": [
+    {
+     "title": "Universal Music 公式「椎名林檎 党大会 令和八年列島巡回 オフィシャル・ライブレポート」",
+     "url": "https://sp.universal-music.co.jp/ringo/tour2026/report/"
+    },
+    {
+     "title": "Real Sound「椎名林檎のコラボを総括するゴージャスな一夜」",
+     "url": "https://realsound.jp/2024/12/post-1877869.html"
+    }
+   ],
+   "mediator": null
+  },
+  {
+   "id": 119,
+   "fromName": "上原ひろみ",
+   "toName": "石若駿",
+   "from": "uehara-hiromi",
+   "to": "ishiwaka-shun",
+   "type": "制作陣（直接）",
+   "typeDetail": "制作陣（直接・共演）",
+   "directed": false,
+   "summary": "劇場アニメ『BLUE GIANT』（2023年公開、音楽＝上原ひろみ）で、玉田俊二のドラム実演奏を石若が担当した（上原が石若を指名したことが製作発表に明記されている）。イベント「JAZZ NOT ONLY JAZZ」（2024年）でも共演。種別の判断理由と注意: これは上原のバンドへのサポート参加ではなく、指名による共演であるため、制作陣（直接）に「共演」と明記して分類する。上原ひろみ個人名義のアルバム／ツアーへのサポート参加は未確認。",
+   "level": "一次資料（製作発表・本人発言）／専門媒体",
+   "sources": [
+    {
+     "title": "シネフィル「大人気コミックのアニメーション映画化『BLUE GIANT』音楽は上原ひろみ！劇中の演奏をサックス・馬場智章 ピアノ・上原ひろみ ドラム・石若駿が担当」（製作発表）",
+     "url": "https://cinefil.tokyo/_ct/17578280"
+    },
+    {
+     "title": "音楽ナタリー「石若駿20周年」特集（上原ひろみの祝辞）",
+     "url": "https://natalie.mu/music/pp/shunishiwaka20th/page/3"
+    }
+   ],
+   "mediator": null
+  },
+  {
+   "id": 120,
+   "fromName": "崎山蒼志",
+   "toName": "österreich",
+   "from": "sakiyama-soushi",
+   "to": "osterreich",
+   "type": "制作陣（間接）",
+   "typeDetail": "制作陣（間接／媒介者:ドラマーGOTO）",
+   "directed": false,
+   "summary": "ドラマー GOTO は崎山蒼志のバンドと österreich の両方で演奏するミュージシャンで、自身が関わるアーティストのみを集めた「GOTO Festival」（2023年3月23日、Spotify O-EAST）に両組が出演し、GOTO 本人も両組での演奏にコメントしている。両組の直接の共作・ツーマンは未確認（候補参照）。",
+   "level": "専門媒体",
+   "sources": [
+    {
+     "title": "QJWeb「礼賛、崎山蒼志、あら恋、Mega Shinnosuke…ドラマーGOTOが、9バンドぶっつづけで演奏するイベントとは？」（GOTO 本人コメント）",
+     "url": "https://qjweb.jp/feature/83915/3/"
+    },
+    {
+     "title": "Skream!",
+     "url": "https://skream.jp/news/2023/01/goto_festival.php"
+    }
+   ],
+   "mediator": "ドラマーGOTO"
+  },
+  {
+   "id": 121,
+   "fromName": "ウ山あまね",
+   "toName": "崎山蒼志",
+   "from": "uyama-amane",
+   "to": "sakiyama-soushi",
+   "type": "制作陣（間接）",
+   "typeDetail": "制作陣（間接／媒介者:PAS TASTA）",
+   "directed": false,
+   "summary": "ウ山あまねがメンバーである PAS TASTA と崎山蒼志の共作シングル「river relief」（2023年3月1日）。さらに PAS TASTA の1stアルバム『GOOD POP』（2023年）に崎山が客演参加している。PAS TASTA 自体は収録対象外のノードのため、媒介者として明記し間接に分類する。",
+   "level": "専門媒体／その他",
+   "sources": [
+    {
+     "title": "fnmnl「PAS TASTAインタビュー」（客演ラインナップに崎山蒼志）",
+     "url": "https://fnmnl.tv/2023/05/02/152668"
+    },
+    {
+     "title": "Wikipedia「崎山蒼志」（ディスコグラフィ記載）",
+     "url": "http://ja.wikipedia.org/wiki/崎山蒼志"
+    }
+   ],
+   "mediator": "PAS TASTA"
+  },
+  {
+   "id": 122,
+   "fromName": "the bercedes menz",
+   "toName": "kurayamisaka",
+   "from": "the-bercedes-menz",
+   "to": "kurayamisaka",
+   "type": "制作陣（間接）",
+   "typeDetail": "制作陣（間接／媒介者:田中喉笛交響楽団への内藤さち参加）",
+   "directed": false,
+   "summary": "the bercedes menz の田中喉笛のソロプロジェクト「田中喉笛交響楽団」のアルバム『sample sale』（2024年）に、内藤さち（kurayamisaka）がフィーチャリング・ボーカルで参加した。バンド同士の直接共作ではなく、接続の実体は第三のプロジェクト（田中喉笛交響楽団）を介した関係であるため、個人名義コラボの分類基準3により制作陣（間接）に分類する（v4.1で基準を明文化し、本件への適用を明記）。",
+   "level": "専門媒体",
+   "sources": [
+    {
+     "title": "TURN「現行国内インディー／オルタナ ディスクガイド」",
+     "url": "https://turntokyo.com/features/supercar-no-idenshi-discguide-1/"
+    }
+   ],
+   "mediator": "田中喉笛交響楽団への内藤さち参加"
+  },
+  {
+   "id": 123,
+   "fromName": "柴田聡子",
+   "toName": "君島大空",
+   "from": "shibata-satoko",
+   "to": "kimishima-ohzora",
+   "type": "制作陣（間接）",
+   "typeDetail": "制作陣（間接／媒介者:RYUTist『RYUTist 2023-2024』への楽曲提供）",
+   "directed": false,
+   "summary": "新潟のアイドルグループ RYUTist の集大成パッケージ『RYUTist 2023-2024』に、柴田聡子（「Unknown Us」「WOOT!」作詞作曲）と君島大空（「流石」）がそれぞれ新曲を提供した。同一作品への提供者同士であり、両者の直接の共作・共演ではない。共通の提供先を媒介者とする間接として記録し、間接度が高いことを明記する（v2 #15 の先例に倣う）。",
+   "level": "専門媒体",
+   "sources": [
+    {
+     "title": "音楽ナタリー「集大成の作品に柴田聡子、君島大空、石若駿による新曲」",
+     "url": "https://natalie.mu/music/news/601732"
+    }
+   ],
+   "mediator": "RYUTist『RYUTist 2023-2024』への楽曲提供"
+  },
+  {
+   "id": 124,
+   "fromName": "柴田聡子",
+   "toName": "石若駿",
+   "from": "shibata-satoko",
+   "to": "ishiwaka-shun",
+   "type": "制作陣（間接）",
+   "typeDetail": "制作陣（間接／媒介者:RYUTist『RYUTist 2023-2024』への楽曲提供）",
+   "directed": false,
+   "summary": "同上パッケージに石若駿も「薄明光線」（作曲編曲）を提供しており、柴田聡子と石若駿は提供者同士として接続する。柴田と石若の直接の共演・共作は未確認であり（柴田のバンドのドラマーはイトケンで石若ではない）、この線は間接のみであることを必ず明記すること。",
+   "level": "専門媒体",
+   "sources": [
+    {
+     "title": "音楽ナタリー",
+     "url": "https://natalie.mu/music/news/601732"
+    }
+   ],
+   "mediator": "RYUTist『RYUTist 2023-2024』への楽曲提供"
+  },
+  {
+   "id": 125,
+   "fromName": "the bercedes menz",
+   "toName": "the band apart",
+   "from": "the-bercedes-menz",
+   "to": "the-band-apart",
+   "type": "称賛",
+   "typeDetail": "称賛",
+   "directed": true,
+   "summary": "the bercedes menz のワダカズナリは「成人してから the band apart にハマり、バンドを始める前にはコピーバンドを組んでいた」とライブ MC で語り、自身の曲「開口部」の冒頭でバンアパ「夜の向こうへ」の一節を披露したことがライブレポートで報じられている。種別の判断理由（v4.1で影響から格下げ）: 「コピーバンドを組んだ」という形成期の行動は確認できるが、the band apart が自身の活動の起点・転機になったという明言はこの MC にはなく、追加の本人発言でも裏付けが取れなかった（音楽と人インタビューで結成動機として本人が語っているのは SuiseiNoboAz への影響であり、候補9参照）。影響の定義（起点・転機の明言）に届かないため、リスペクト表明として称賛に分類する。なお公演内でのカバー的演奏は制作陣（カバー参加）の定義（音源収録）には当たらないため、そちらには数えない。",
+   "level": "専門媒体（本人発言の報道）",
+   "sources": [
+    {
+     "title": "ぴあ音楽「GREENSPIA2日目はリスペクトが交差した3組の競演！『SMOOTH LIKE GREENSPIA 2026』レポート」",
+     "url": "https://lp.p.pia.jp/article/news/517255/index.html"
+    }
+   ],
+   "mediator": null
+  },
+  {
+   "id": 126,
+   "fromName": "君島大空",
+   "toName": "the bercedes menz",
+   "from": "kimishima-ohzora",
+   "to": "the-bercedes-menz",
+   "type": "称賛",
+   "typeDetail": "称賛",
+   "directed": true,
+   "summary": "君島大空主催ツーマン『THE SADDEST CORE vol.1』（対バンとしての実施確認は候補16参照）は、「彼らの作品を聴いた君島が競演を熱望したことでツーマンが決定した」と音楽ナタリーが報じている。君島側のリスペクトの表明として称賛に分類する。本件の根拠は告知記事自体であり、公演の実施確認とは独立に成立する。",
+   "level": "専門媒体",
+   "sources": [
+    {
+     "title": "音楽ナタリー",
+     "url": "https://natalie.mu/music/news/570122"
+    }
+   ],
+   "mediator": null
+  },
+  {
+   "id": 127,
+   "fromName": "indigo la End",
+   "toName": "崎山蒼志",
+   "from": "indigo-la-end",
+   "to": "sakiyama-soushi",
+   "type": "称賛",
+   "typeDetail": "称賛",
+   "directed": true,
+   "summary": "2018年、崎山蒼志の『日村がゆく』出演映像の拡散時に、川谷絵音（indigo la End）が称賛コメントを寄せ、崎山が注目される契機になった。",
+   "level": "専門媒体／その他",
+   "sources": [
+    {
+     "title": "Cinemas Plus／エキサイトニュース「崎山蒼志の大いなる魅力」",
+     "url": "https://www.excite.co.jp/news/article/CinemasPlus_047910/"
+    },
+    {
+     "title": "Wikipedia「崎山蒼志」",
+     "url": "http://ja.wikipedia.org/wiki/崎山蒼志"
+    }
+   ],
+   "mediator": null
+  },
+  {
+   "id": 128,
+   "fromName": "くるり",
+   "toName": "崎山蒼志",
+   "from": "quruli",
+   "to": "sakiyama-soushi",
+   "type": "称賛",
+   "typeDetail": "称賛",
+   "directed": true,
+   "summary": "2018年、岸田繁（くるり）も川谷絵音と同時期に崎山蒼志への称賛コメントを寄せ、注目契機を作った側の1人である。名義は岸田繁個人の発言として明記する。",
+   "level": "専門媒体／その他",
+   "sources": [
+    {
+     "title": "Cinemas Plus／エキサイトニュース",
+     "url": "https://www.excite.co.jp/news/article/CinemasPlus_047910/"
+    },
+    {
+     "title": "Wikipedia「崎山蒼志」",
+     "url": "http://ja.wikipedia.org/wiki/崎山蒼志"
+    }
+   ],
+   "mediator": null
+  },
+  {
+   "id": 130,
+   "fromName": "上原ひろみ",
+   "toName": "KEYTALK",
+   "from": "uehara-hiromi",
+   "to": "keytalk",
+   "type": "影響",
+   "typeDetail": "影響",
+   "directed": true,
+   "summary": "KEYTALK のバンド名は、上原ひろみの楽曲「Keytalk」（2ndアルバム『Brain』2004年収録）に由来する。命名者はドラムの八木優樹で、前身 real から2009年10月4日の渋谷GUILTY公演で改名した際に命名。本人が ORICON（2013）で「僕が尊敬するピアニストの上原ひろみさんに『KEYTALK』という曲があって」と明言し、Festival Life（2021）でも再言明。種別は「命名＝バンドのアイデンティティの起点」として影響に分類（称賛に倒す余地があることは keytalk_hiromi_origin.md に両論併記）。上原側の事後承諾エピソードは八木側証言のみで、上原本人・公式資料での裏付けは未確認。\n詳細: hidden_files/keytalk_hiromi_origin.md",
+   "level": "一次資料（本人発言が原掲載）",
+   "sources": [
+    {
+     "title": "ORICON NEWS（2013）八木優樹インタビュー",
+     "url": null
+    },
+    {
+     "title": "Festival Life（2021）",
+     "url": null
+    }
+   ],
+   "mediator": null
+  },
+  {
+   "id": 131,
+   "fromName": "フィッシュライフ",
+   "toName": "多次元制御機構よだか",
+   "from": "fish-life",
+   "to": "tajigen-seigyo-kikou-yodaka",
+   "type": "前身・改名",
+   "typeDetail": "前身・改名",
+   "directed": true,
+   "summary": "フィッシュライフのフロントマン林直大（Vo/G、全曲作詞作曲）が、2018年のバンド解散後に立ち上げたソロプロジェクトが多次元制御機構よだか。バンドの改名ではなく「前バンドのフロントマンによる後継プロジェクト」であり、種別は前身・改名に分類する（同一人物の連続性は音楽ナタリーのインタビューが系譜として明記）。",
+   "level": "専門媒体",
+   "sources": [
+    {
+     "title": "「多次元制御機構よだかインタビュー」音楽ナタリー",
+     "url": "https://natalie.mu/music/pp/mcmyodaka"
+    }
+   ],
+   "mediator": null
+  },
+  {
+   "id": 132,
+   "fromName": "竹内電気",
+   "toName": "ONIGAWARA",
+   "from": "takeuchi-denki",
+   "to": "onigawara",
+   "type": "前身・改名",
+   "typeDetail": "前身・改名",
+   "directed": true,
+   "summary": "竹内電気のリーダー竹内サティフォと、2011年に竹内電気を脱退していた斉藤伸也の2人が、2013年に ONIGAWARA を本格始動させた。前身バンドの中心メンバー2名がそのまま新ユニットの全メンバーであるため、前身・改名に分類しつつ、実質はメンバーの引き継ぎでもあることを併記する。両名が結成経緯を本人発言で語っている。",
+   "level": "専門媒体",
+   "sources": [
+    {
+     "title": "「ONIGAWARAインタビュー」ぴあ関西版WEB",
+     "url": "https://kansai.pia.co.jp/interview/music/2017-05/onigawara-hitchartwonerae.html"
+    },
+    {
+     "title": "BARKS",
+     "url": "https://barks.jp/news/748787/"
+    }
+   ],
+   "mediator": null
+  },
+  {
+   "id": 133,
+   "fromName": "ゲスの極み乙女",
+   "toName": "indigo la End",
+   "from": "gesu-no-kiwami-otome",
+   "to": "indigo-la-end",
+   "type": "メンバー",
+   "typeDetail": "メンバー",
+   "directed": false,
+   "summary": "川谷絵音（Vo/Gt、作詞作曲）が両バンドのフロントマンとして同時在籍する兼任。2014年4月2日に両バンドが同時メジャーデビューしたことは BARKS・音楽ナタリーが報じており、本拡張の最重要線。川谷は両バンドで音楽性を書き分けている旨も対談で語られている。",
+   "level": "専門媒体",
+   "sources": [
+    {
+     "title": "「ゲスの極み乙女。とindigo la End、川谷絵音を中心とする両バンドが同時メジャーデビュー決定」BARKS",
+     "url": "https://barks.jp/news/712052/"
+    },
+    {
+     "title": "「ゲスの極み乙女。とindigo la End、4月に同時デビュー決定」音楽ナタリー",
+     "url": "http://natalie.mu/music/news/108057"
+    },
+    {
+     "title": "「ゲスの極み乙女。『みんなノーマル』＆indigo la End『あの街レコード』川谷絵音インタビュー」音楽ナタリー",
+     "url": "https://natalie.mu/music/pp/gesu_indigolaend"
+    }
+   ],
+   "mediator": null
+  },
+  {
+   "id": 134,
+   "fromName": "ゲスの極み乙女",
+   "toName": "indigo la End",
+   "from": "gesu-no-kiwami-otome",
+   "to": "indigo-la-end",
+   "type": "メンバー",
+   "typeDetail": "メンバー",
+   "directed": false,
+   "summary": "休日課長（Ba）は indigo la End の元ベーシスト（2010年2月〜2011年7月、在籍時は「絵にならない課長」名義）。就職に伴い脱退した後、川谷絵音の誘いでゲスの極み乙女に加入した。正式在籍→脱退の経歴であり単発サポートではないためメンバー（過去在籍）に分類する。なお在籍期間の明記は現状 Wikipedia とモデルプレスのプロフィールに拠っており、音楽専門媒体での明記は追加裏取りでも確認できなかったため、根拠レベルは「その他」とし、その旨を明記する。",
+   "level": "その他",
+   "sources": [
+    {
+     "title": "「休日課長」Wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E4%BC%91%E6%97%A5%E8%AA%B2%E9%95%B7"
+    },
+    {
+     "title": "モデルプレス「ゲスの極み乙女」プロフィール",
+     "url": "https://mdpr.jp/model/detail/2339"
+    }
+   ],
+   "mediator": null
+  },
+  {
+   "id": 135,
+   "fromName": "奥田民生",
+   "toName": "UNICORN",
+   "from": "okuda-tamio",
+   "to": "unicorn",
+   "type": "メンバー",
+   "typeDetail": "メンバー",
+   "directed": false,
+   "summary": "奥田民生は UNICORN のボーカル・ギターとして、1986年の加入から1993年の解散、2009年の再結成を経て現在まで在籍する中心メンバー。前身・改名ではなく在籍関係である。メンバーは ABEDON、手島いさむ、EBI、川西幸一、奥田民生の5人。根拠は現状 Wikipedia が中心であり、公式サイトでの補強が望ましい旨を注記する。",
+   "level": "その他",
+   "sources": [
+    {
+     "title": "「UNICORN」Wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/UNICORN"
+    },
+    {
+     "title": "「奥田民生」Wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/%E5%A5%A5%E7%94%B0%E6%B0%91%E7%94%9F"
+    }
+   ],
+   "mediator": null
+  },
+  {
+   "id": 136,
+   "fromName": "奥田民生",
+   "toName": "サンフジンズ",
+   "from": "okuda-tamio",
+   "to": "sunfujins",
+   "type": "メンバー",
+   "typeDetail": "メンバー",
+   "directed": false,
+   "summary": "奥田民生・岸田繁（くるり）・伊藤大地による3ピースバンド「サンフジンズ」（2013年結成、2015年1stアルバム発売）のメンバー。兼任ユニットとしての在籍であり、サポートではない。",
+   "level": "専門媒体",
+   "sources": [
+    {
+     "title": "ORICON NEWS",
+     "url": "https://www.oricon.co.jp/news/2038886/?ref_cd=newsphotorelation_2"
+    },
+    {
+     "title": "「奥田民生『JAPAN JAM』セッションにくるり岸田繁登場」音楽ナタリー",
+     "url": "https://natalie.mu/music/news/89199"
+    }
+   ],
+   "mediator": null
+  },
+  {
+   "id": 137,
+   "fromName": "くるり",
+   "toName": "サンフジンズ",
+   "from": "quruli",
+   "to": "sunfujins",
+   "type": "メンバー",
+   "typeDetail": "メンバー",
+   "directed": false,
+   "summary": "岸田繁（くるり）がサンフジンズのメンバーとして在籍する兼任。#136 と対をなし、奥田民生 ⇔ くるり の接続はこのユニットを介して表現する（直接のメンバー線を別途引くと二重計上になるため引かない）。",
+   "level": "専門媒体",
+   "sources": [
+    {
+     "title": "ORICON NEWS",
+     "url": "https://www.oricon.co.jp/news/2038886/?ref_cd=newsphotorelation_2"
+    }
+   ],
+   "mediator": null
+  },
+  {
+   "id": 138,
+   "fromName": "THE KEBABS",
+   "toName": "UNISON SQUARE GARDEN",
+   "from": "the-kebabs",
+   "to": "unison-square-garden",
+   "type": "メンバー",
+   "typeDetail": "メンバー",
+   "directed": false,
+   "summary": "田淵智也（Ba）が両バンドに在籍する兼任。THE KEBABS は田淵智也、佐々木亮介（a flood of circle）、新井弘毅、鈴木浩之の4人組。",
+   "level": "専門媒体",
+   "sources": [
+    {
+     "title": "「多次元制御機構よだかインタビュー」音楽ナタリー",
+     "url": "https://natalie.mu/music/pp/mcmyodaka"
+    },
+    {
+     "title": "「THE KEBABS」Wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/THE_KEBABS"
+    }
+   ],
+   "mediator": null
+  },
+  {
+   "id": 139,
+   "fromName": "THE KEBABS",
+   "toName": "a flood of circle",
+   "from": "the-kebabs",
+   "to": "a-flood-of-circle",
+   "type": "メンバー",
+   "typeDetail": "メンバー",
+   "directed": false,
+   "summary": "佐々木亮介（Vo/Gt）が両バンドに在籍する兼任。メンバー構成の根拠は現状 Wikipedia が中心のため根拠レベルは「その他」とする。",
+   "level": "その他",
+   "sources": [
+    {
+     "title": "「THE KEBABS」Wikipedia",
+     "url": "https://ja.wikipedia.org/wiki/THE_KEBABS"
+    }
+   ],
+   "mediator": null
+  },
+  {
+   "id": 140,
+   "fromName": "赤い公園",
+   "toName": "Aooo",
+   "from": "akai-kouen",
+   "to": "aooo",
+   "type": "メンバー",
+   "typeDetail": "メンバー",
+   "directed": false,
+   "summary": "石野理子が赤い公園の2代目ボーカル（2018年加入、2021年の解散まで在籍）を務めた後、2023年に結成したバンド Aooo でボーカルを務める在籍・兼任関係。赤い公園の解散後のメンバーの現行バンドとしての接続である。",
+   "level": "専門媒体",
+   "sources": [
+    {
+     "title": "Sony Music Cocotame「石野理子インタビュー」",
+     "url": "https://cocotame.jp/series/047519/"
+    }
+   ],
+   "mediator": null
+  },
+  {
+   "id": 141,
+   "fromName": "ゲスの極み乙女",
+   "toName": "DADARAY",
+   "from": "gesu-no-kiwami-otome",
+   "to": "dadaray",
+   "type": "メンバー",
+   "typeDetail": "メンバー",
+   "directed": false,
+   "summary": "休日課長（Ba）が両バンドに在籍する兼任。DADARAY は休日課長、REIS、えつこの3人組（2017年結成）で、音楽ナタリーが結成を報じている。",
+   "level": "専門媒体",
+   "sources": [
+    {
+     "title": "「ゲスの極み乙女。休日課長が新ユニットDADARAY結成、楽曲は川谷絵音が制作」音楽ナタリー",
+     "url": "https://natalie.mu/music/news/218958"
+    }
+   ],
+   "mediator": null
+  },
+  {
+   "id": 142,
+   "fromName": "ゲスの極み乙女",
+   "toName": "ichikoro",
+   "from": "gesu-no-kiwami-otome",
+   "to": "ichikoro",
+   "type": "メンバー",
+   "typeDetail": "メンバー",
+   "directed": false,
+   "summary": "ichikoro は川谷絵音、休日課長、ちゃんMARI（いずれもゲスの極み乙女のメンバー）らが所属するインストバンド。公式始動時は別名義（Think／Holy／M 等）で実名が伏せられていたが、Real Sound の川谷絵音特集が ichikoro の文脈で休日課長・ちゃんMARI の実名を挙げており、対応は専門媒体の記述の組み合わせで傍証できる。単独記事で対応表まで明記した出典がない点は注記する。",
+   "level": "専門媒体",
+   "sources": [
+    {
+     "title": "「話題のギタリストichika、トリプルギターのインストバンドichikoro始動」音楽ナタリー",
+     "url": "https://natalie.mu/music/news/275072"
+    },
+    {
+     "title": "Real Sound 川谷絵音特集",
+     "url": "https://realsound.jp/2021/03/post-722160_2.html"
+    }
+   ],
+   "mediator": null
+  },
+  {
+   "id": 143,
+   "fromName": "indigo la End",
+   "toName": "ichikoro",
+   "from": "indigo-la-end",
+   "to": "ichikoro",
+   "type": "メンバー",
+   "typeDetail": "メンバー",
+   "directed": false,
+   "summary": "川谷絵音が両バンドに在籍する兼任。根拠と注記は #142 と同じ。",
+   "level": "専門媒体",
+   "sources": [
+    {
+     "title": "Real Sound 川谷絵音特集",
+     "url": "https://realsound.jp/2021/03/post-722160_2.html"
+    },
+    {
+     "title": "音楽ナタリー",
+     "url": "https://natalie.mu/music/news/275072"
+    }
+   ],
+   "mediator": null
+  },
+  {
+   "id": 144,
+   "fromName": "竹内電気",
+   "toName": "UNISON SQUARE GARDEN",
+   "from": "takeuchi-denki",
+   "to": "unison-square-garden",
+   "type": "対バン",
+   "typeDetail": "対バン",
+   "directed": false,
+   "summary": "UNISON SQUARE GARDEN の全国ツアー「TOUR2009」で、2009年6月2日高松・6月3日広島・6月4日松山の3公演に竹内電気がゲスト出演した。",
+   "level": "専門媒体",
+   "sources": [
+    {
+     "title": "「UNISON SQUARE GARDEN 全国ツアー対バンゲスト第2弾発表」rockin'on.com",
+     "url": "http://rockinon.com/news/detail/18496.amp"
+    }
+   ],
+   "mediator": null
+  },
+  {
+   "id": 145,
+   "fromName": "フジファブリック",
+   "toName": "UNISON SQUARE GARDEN",
+   "from": "fujifabric",
+   "to": "unison-square-garden",
+   "type": "対バン",
+   "typeDetail": "対バン",
+   "directed": false,
+   "summary": "①フジファブリック主催ツーマン「フジフレンドパーク2017」（2017年6月30日）で対バンし、アンコールで斎藤宏介と「若者のすべて」をセッション。②UNISON SQUARE GARDEN 主催対バンツアー「fun time HOLIDAY 8」札幌公演（2020年）のゲストにフジファブリックが発表されたが、同ツアーは新型コロナウイルス感染拡大のため延期され2020年内は未実施となった（ぴあ報道）。2022年に振替開催されたが、当該ペアでの実施は未確認。したがって②は「告知あり・実施未確認」として扱い、本線の根拠は①とする。",
+   "level": "専門媒体",
+   "sources": [
+    {
+     "title": "rockin'on.com",
+     "url": "http://rockinon.com/news/detail/163257.amp"
+    },
+    {
+     "title": "音楽ナタリー",
+     "url": "https://natalie.mu/music/news/365756"
+    },
+    {
+     "title": "ぴあ音楽（「fun time HOLIDAY 8」の延期に関する報道）",
+     "url": "https://lp.p.pia.jp/article/news/123172/index.html"
+    }
+   ],
+   "mediator": null
+  },
+  {
+   "id": 146,
+   "fromName": "クリープハイプ",
+   "toName": "フジファブリック",
+   "from": "creep-hyp",
+   "to": "fujifabric",
+   "type": "対バン",
+   "typeDetail": "対バン",
+   "directed": false,
+   "summary": "フジファブリックの自主企画2マン「フジフレンドパーク2016」（2016年7月6日）にクリープハイプが出演した。",
+   "level": "専門媒体",
+   "sources": [
+    {
+     "title": "SPICE",
+     "url": "https://spice.eplus.jp/articles/62095"
+    }
+   ],
+   "mediator": null
+  },
+  {
+   "id": 147,
+   "fromName": "クリープハイプ",
+   "toName": "UNISON SQUARE GARDEN",
+   "from": "creep-hyp",
+   "to": "unison-square-garden",
+   "type": "対バン",
+   "typeDetail": "対バン",
+   "directed": false,
+   "summary": "UNISON SQUARE GARDEN の結成20周年武道館公演「fun time 歌小屋」（2024年7月26日）のゲストにクリープハイプが出演した。",
+   "level": "一次資料・専門媒体",
+   "sources": [
+    {
+     "title": "UNISON SQUARE GARDEN 公式ファンクラブ",
+     "url": "https://usg-unicity.com/s/fc11/news/list?ima=2033&page=28"
+    },
+    {
+     "title": "Rolling Stone Japan",
+     "url": "https://rollingstonejapan.com/articles/detail/41375?n=14&e=4326"
+    }
+   ],
+   "mediator": null
+  },
+  {
+   "id": 148,
+   "fromName": "パスピエ",
+   "toName": "フジファブリック",
+   "from": "passepied",
+   "to": "fujifabric",
+   "type": "対バン",
+   "typeDetail": "対バン",
+   "directed": false,
+   "summary": "パスピエの自主企画「印象E」名古屋公演（2016年6月15日）の対バン相手がフジファブリック。",
+   "level": "専門媒体",
+   "sources": [
+    {
+     "title": "SPICE",
+     "url": "https://spice.eplus.jp/articles/49434"
+    }
+   ],
+   "mediator": null
+  },
+  {
+   "id": 149,
+   "fromName": "パスピエ",
+   "toName": "UNISON SQUARE GARDEN",
+   "from": "passepied",
+   "to": "unison-square-garden",
+   "type": "対バン",
+   "typeDetail": "対バン",
+   "directed": false,
+   "summary": "パスピエの自主企画「印象E」新木場STUDIO COAST公演（2016年6月17日）の対バン相手が UNISON SQUARE GARDEN。",
+   "level": "専門媒体",
+   "sources": [
+    {
+     "title": "SPICE",
+     "url": "https://spice.eplus.jp/articles/49434"
+    }
+   ],
+   "mediator": null
+  },
+  {
+   "id": 150,
+   "fromName": "ヒトリエ",
+   "toName": "UNISON SQUARE GARDEN",
+   "from": "hitorie",
+   "to": "unison-square-garden",
+   "type": "対バン",
+   "typeDetail": "対バン",
+   "directed": false,
+   "summary": "①ヒトリエ主催ツーマン企画「nexUs vol.4」（2018年1月17日）。キュレーターの wowaka が「いま日本で一番僕自身が見たいツーマン」と語り招聘。②UNISON SQUARE GARDEN 主催「fun time HOLIDAY 8」福岡公演（2020年4月9日、Zepp Fukuoka）のゲストにヒトリエの出演が発表された（ヒトリエ公式ニュースで告知を確認）が、同ツアーは新型コロナウイルスのため延期され2020年内は未実施（#145 参照）。したがって②は「告知あり・実施未確認」として扱い、本線の根拠は①とする。",
+   "level": "専門媒体",
+   "sources": [
+    {
+     "title": "音楽ナタリー",
+     "url": "https://natalie.mu/music/news/365756"
+    },
+    {
+     "title": "UtaTen",
+     "url": "https://utaten.com/news/index/13878"
+    },
+    {
+     "title": "ヒトリエ公式ニュース（snowwhitemusic.com アーティストページ、2020年2月4日付「fun time HOLIDAY 8」出演決定）",
+     "url": "http://snowwhitemusic.com/artist.html"
+    }
+   ],
+   "mediator": null
+  },
+  {
+   "id": 151,
+   "fromName": "ヒトリエ",
+   "toName": "パスピエ",
+   "from": "hitorie",
+   "to": "passepied",
+   "type": "対バン",
+   "typeDetail": "対バン",
+   "directed": false,
+   "summary": "ヒトリエ主催の対バンイベント「nexUs vol.3」（2017年9月11日、恵比寿LIQUIDROOM）で、ヒトリエのメンバーがキュレーターを務めパスピエをゲストに招聘した。候補調査では個人ブログが根拠だったが、追加裏取りで SPICE のライブレポート（セットリスト付き）を確認した。",
+   "level": "専門媒体",
+   "sources": [
+    {
+     "title": "「ヒトリエ × パスピエ それぞれの流儀で会場を揺るがした2組は果たして\"似ていた\"のか」SPICE",
+     "url": "https://spice.eplus.jp/articles/147951/amp"
+    }
+   ],
+   "mediator": null
+  },
+  {
+   "id": 152,
+   "fromName": "おいしくるメロンパン",
+   "toName": "ヒトリエ",
+   "from": "oisicle-melonpan",
+   "to": "hitorie",
+   "type": "対バン",
+   "typeDetail": "対バン",
+   "directed": false,
+   "summary": "対バンシリーズ「GRIOTTO」東名阪ツアーの大阪公演（2025年8月28日、梅田クラブクアトロ）で両組が対バンした。候補調査の「ヒトリエ主催系イベント」という表現は出典で確認できなかったため採らず、対バンシリーズの1公演として記録する。",
+   "level": "専門媒体",
+   "sources": [
+    {
+     "title": "「『GRIOTTO』東名阪ツアー」公演情報 ぴあ音楽",
+     "url": "https://lp.p.pia.jp/event/music/420928/index.html"
+    },
+    {
+     "title": "BARKS",
+     "url": "https://barks.jp/news/997134/"
+    }
+   ],
+   "mediator": null
+  },
+  {
+   "id": 153,
+   "fromName": "ゲスの極み乙女",
+   "toName": "indigo la End",
+   "from": "gesu-no-kiwami-otome",
+   "to": "indigo-la-end",
+   "type": "対バン",
+   "typeDetail": "対バン",
+   "directed": false,
+   "summary": "川谷絵音の両バンドによる対バン企画「馳せ合い」シリーズ（vol.2は2021年開催と報道）。2014年12月にも沖縄で両バンド＋1組の対バンを実施した。",
+   "level": "専門媒体",
+   "sources": [
+    {
+     "title": "音楽ナタリー",
+     "url": "https://natalie.mu/music/news/129870"
+    }
+   ],
+   "mediator": null
+  },
+  {
+   "id": 154,
+   "fromName": "ゲスの極み乙女",
+   "toName": "RADWIMPS",
+   "from": "gesu-no-kiwami-otome",
+   "to": "radwimps",
+   "type": "対バン",
+   "typeDetail": "対バン",
+   "directed": false,
+   "summary": "RADWIMPS の対バンツアー「RADWIMPSの胎盤」2015年11月12日 Zepp Sapporo 公演のゲストにゲスの極み乙女が出演し、アンコールでセッションした。",
+   "level": "専門媒体",
+   "sources": [
+    {
+     "title": "音楽ナタリー",
+     "url": "https://amp.natalie.mu/music/news/166049"
+    },
+    {
+     "title": "RADWIMPS公式",
+     "url": "https://radwimps.jp/10th/taiban/repo1112.php"
+    }
+   ],
+   "mediator": null
+  },
+  {
+   "id": 155,
+   "fromName": "クリープハイプ",
+   "toName": "RADWIMPS",
+   "from": "creep-hyp",
+   "to": "radwimps",
+   "type": "対バン",
+   "typeDetail": "対バン",
+   "directed": false,
+   "summary": "「RADWIMPSの胎盤」2015年11月18日 Zepp Fukuoka 公演のゲストにクリープハイプが出演した（#154 のゲスとは別日・別会場）。",
+   "level": "専門媒体",
+   "sources": [
+    {
+     "title": "BARKS",
+     "url": "http://www.barks.jp/news/?id=1000119784"
+    }
+   ],
+   "mediator": null
+  },
+  {
+   "id": 156,
+   "fromName": "クリープハイプ",
+   "toName": "back number",
+   "from": "creep-hyp",
+   "to": "back-number",
+   "type": "対バン",
+   "typeDetail": "対バン",
+   "directed": false,
+   "summary": "back number 初の対バンツアー「anti sleeps tour 2024」ファイナル（2024年12月、マリンメッセ福岡）にクリープハイプが出演し、互いの曲をカバーし合った。",
+   "level": "専門媒体",
+   "sources": [
+    {
+     "title": "THE FIRST TIMES",
+     "url": "https://www.thefirsttimes.jp/report/0000540965/"
+    }
+   ],
+   "mediator": null
+  },
+  {
+   "id": 157,
+   "fromName": "おいしくるメロンパン",
+   "toName": "People In The Box",
+   "from": "oisicle-melonpan",
+   "to": "people-in-the-box",
+   "type": "対バン",
+   "typeDetail": "対バン",
+   "directed": false,
+   "summary": "おいしくるメロンパン初の2マンツアー（2019年6月27日、京都・磔磔）の相手が People In The Box。おいしくるメロンパンは cinema staff へ直接ではなく People In The Box 経由で既存マップに入るのが正確である。",
+   "level": "専門媒体",
+   "sources": [
+    {
+     "title": "rockin'on.com",
+     "url": "https://rockinon.com/news/detail/185633.amp"
+    }
+   ],
+   "mediator": null
+  },
+  {
+   "id": 158,
+   "fromName": "さよならポエジー",
+   "toName": "cinema staff",
+   "from": "sayonara-poetry",
+   "to": "cinema-staff",
+   "type": "対バン",
+   "typeDetail": "対バン",
+   "directed": false,
+   "summary": "2026年2月14日、神戸VARIT.にて「さよならポエジー × bacho × cinema staff」スリーマンを開催。フェスの同日出演ではなく3組を冠した対バン公演のため対バンに該当する。",
+   "level": "専門媒体",
+   "sources": [
+    {
+     "title": "チケットぴあ公演情報",
+     "url": "https://t.pia.jp/pia/event/event.do?eventCd=2545224"
+    }
+   ],
+   "mediator": null
+  },
+  {
+   "id": 159,
+   "fromName": "さよならポエジー",
+   "toName": "KOTORI",
+   "from": "sayonara-poetry",
+   "to": "kotori",
+   "type": "対バン",
+   "typeDetail": "対バン",
+   "directed": false,
+   "summary": "KOTORI 主催「LOCAL MATCH 2026」で、KOTORI が「対バンしたいバンド」としてさよならポエジーを招聘し、北海道3公演でツーマンを行った。両フロントマンの対談も Real Sound に掲載されている。",
+   "level": "専門媒体",
+   "sources": [
+    {
+     "title": "Billboard JAPAN",
+     "url": "https://billboard-japan.com/d_news/detail/155650"
+    },
+    {
+     "title": "「KOTORI 横山優也×さよならポエジー オサキアユ対談」Real Sound",
+     "url": "https://realsound.jp/2026/01/post-2282914_2.html"
+    }
+   ],
+   "mediator": null
+  },
+  {
+   "id": 160,
+   "fromName": "フジファブリック",
+   "toName": "くるり",
+   "from": "fujifabric",
+   "to": "quruli",
+   "type": "対バン",
+   "typeDetail": "対バン",
+   "directed": false,
+   "summary": "2024年11月10日、大阪城ホールで開催された「フジファブリック20th anniversary 3マンSPECIAL LIVE『ノンフィクション』」で、フジファブリック・くるり・ASIAN KUNG-FU GENERATION の3マンが行われた。",
+   "level": "一次資料",
+   "sources": [
+    {
+     "title": "フジファブリック20周年特設サイト",
+     "url": "https://fujifabric.com/special/20th/nonfiction/"
+    }
+   ],
+   "mediator": null
+  },
+  {
+   "id": 161,
+   "fromName": "フジファブリック",
+   "toName": "ASIAN KUNG-FU GENERATION",
+   "from": "fujifabric",
+   "to": "asian-kung-fu-generation",
+   "type": "対バン",
+   "typeDetail": "対バン",
+   "directed": false,
+   "summary": "#160 と同じ2024年11月10日 大阪城ホール3マンでの対バン。",
+   "level": "一次資料",
+   "sources": [
+    {
+     "title": "フジファブリック20周年特設サイト",
+     "url": "https://fujifabric.com/special/20th/nonfiction/"
+    }
+   ],
+   "mediator": null
+  },
+  {
+   "id": 162,
+   "fromName": "UNISON SQUARE GARDEN",
+   "toName": "04 Limited Sazabys",
+   "from": "unison-square-garden",
+   "to": "04-limited-sazabys",
+   "type": "対バン",
+   "typeDetail": "対バン",
+   "directed": false,
+   "summary": "UNISON SQUARE GARDEN の結成20周年対バンライブ追加公演（2024年11月18日、Zepp Nagoya）のゲストが 04 Limited Sazabys。",
+   "level": "一次資料",
+   "sources": [
+    {
+     "title": "UNISON SQUARE GARDEN 公式20thサイト",
+     "url": "https://www.unison-s-g.com/20th/bills/"
+    }
+   ],
+   "mediator": null
+  },
+  {
+   "id": 163,
+   "fromName": "UNISON SQUARE GARDEN",
+   "toName": "BLUE ENCOUNT",
+   "from": "unison-square-garden",
+   "to": "blue-encount",
+   "type": "対バン",
+   "typeDetail": "対バン",
+   "directed": false,
+   "summary": "結成20周年対バン（2024年6月8日、Zepp Fukuoka）のゲストが BLUE ENCOUNT。",
+   "level": "専門媒体・一次資料",
+   "sources": [
+    {
+     "title": "TOWER RECORDS ONLINE",
+     "url": "http://tower.jp/article/news/2024/03/14/tg001"
+    },
+    {
+     "title": "BLUE ENCOUNT公式",
+     "url": "https://lc.blueencount.jp/contents/ticket/page/3"
+    }
+   ],
+   "mediator": null
+  },
+  {
+   "id": 164,
+   "fromName": "UNISON SQUARE GARDEN",
+   "toName": "indigo la End",
+   "from": "unison-square-garden",
+   "to": "indigo-la-end",
+   "type": "対バン",
+   "typeDetail": "対バン",
+   "directed": false,
+   "summary": "結成20周年対バン追加公演（2024年11月24日、高崎）のゲストが indigo la End。",
+   "level": "一次資料",
+   "sources": [
+    {
+     "title": "UNISON SQUARE GARDEN 公式20thサイト",
+     "url": "https://www.unison-s-g.com/20th/bills/"
+    }
+   ],
+   "mediator": null
+  },
+  {
+   "id": 165,
+   "fromName": "UNISON SQUARE GARDEN",
+   "toName": "a flood of circle",
+   "from": "unison-square-garden",
+   "to": "a-flood-of-circle",
+   "type": "対バン",
+   "typeDetail": "対バン",
+   "directed": false,
+   "summary": "結成20周年対バン「渋谷が極まる」（2024年7月10日、Spotify O-EAST）のゲストが a flood of circle と People In The Box の3マン形式。",
+   "level": "一次資料・専門媒体",
+   "sources": [
+    {
+     "title": "UNISON SQUARE GARDEN 公式20thサイト",
+     "url": "https://www.unison-s-g.com/20th/bills/"
+    }
+   ],
+   "mediator": null
+  },
+  {
+   "id": 166,
+   "fromName": "UNISON SQUARE GARDEN",
+   "toName": "People In The Box",
+   "from": "unison-square-garden",
+   "to": "people-in-the-box",
+   "type": "対バン",
+   "typeDetail": "対バン",
+   "directed": false,
+   "summary": "#165 と同じ「渋谷が極まる」（2024年7月10日）での対バン。",
+   "level": "一次資料・専門媒体",
+   "sources": [
+    {
+     "title": "UNISON SQUARE GARDEN 公式20thサイト",
+     "url": "https://www.unison-s-g.com/20th/bills/"
+    }
+   ],
+   "mediator": null
+  },
+  {
+   "id": 169,
+   "fromName": "ヒトリエ",
+   "toName": "a flood of circle",
+   "from": "hitorie",
+   "to": "a-flood-of-circle",
+   "type": "対バン",
+   "typeDetail": "対バン",
+   "directed": false,
+   "summary": "a flood of circle の結成20周年対バンツアー「日本武道館への道」京都公演（2026年3月1日、磔磔）でヒトリエがゲスト出演する。",
+   "level": "専門媒体",
+   "sources": [
+    {
+     "title": "Yahoo!ニュース（音楽ナタリー配信）",
+     "url": "https://news.yahoo.co.jp/articles/8c796ab5db803c263693ae0557b442304a6f2d78"
+    }
+   ],
+   "mediator": null
+  },
+  {
+   "id": 170,
+   "fromName": "NEE",
+   "toName": "PEOPLE 1",
+   "from": "nee",
+   "to": "people-1",
+   "type": "対バン",
+   "typeDetail": "対バン",
+   "directed": false,
+   "summary": "①2021年6月3日、恵比寿LIQUIDROOM「BLT LIVE BOOSTER vol.1」で対バン（PEOPLE 1 にとってバンドとしての初ライブ）。②2024年3月29日、大阪「SUPER JUMPIN'JACK 2024」で Kroi とともに3組対バン形式で共演。",
+   "level": "専門媒体",
+   "sources": [
+    {
+     "title": "音楽ナタリー",
+     "url": "https://natalie.mu/music/news/550502"
+    }
+   ],
+   "mediator": null
+  },
+  {
+   "id": 171,
+   "fromName": "さよならポエジー",
+   "toName": "LOSTAGE",
+   "from": "sayonara-poetry",
+   "to": "lostage",
+   "type": "対バン",
+   "typeDetail": "対バン",
+   "directed": false,
+   "summary": "スプリットツアー「クアトロ横断編」（2026年1月、広島・名古屋・大阪・渋谷）を LOSTAGE と共同で開催した。",
+   "level": "専門媒体",
+   "sources": [
+    {
+     "title": "SPICE",
+     "url": "https://spice.eplus.jp/articles/341963"
+    }
+   ],
+   "mediator": null
+  },
+  {
+   "id": 172,
+   "fromName": "さよならポエジー",
+   "toName": "bacho",
+   "from": "sayonara-poetry",
+   "to": "bacho",
+   "type": "対バン",
+   "typeDetail": "対バン",
+   "directed": false,
+   "summary": "#158 と同じ2026年2月14日 神戸VARIT. スリーマンでの対バン（主催3組のうちの2組）。",
+   "level": "専門媒体",
+   "sources": [
+    {
+     "title": "チケットぴあ公演情報",
+     "url": "https://t.pia.jp/pia/event/event.do?eventCd=2545224"
+    }
+   ],
+   "mediator": null
+  },
+  {
+   "id": 173,
+   "fromName": "cinema staff",
+   "toName": "bacho",
+   "from": "cinema-staff",
+   "to": "bacho",
+   "type": "対バン",
+   "typeDetail": "対バン",
+   "directed": false,
+   "summary": "#158 と同じ2026年2月14日 神戸VARIT. スリーマンでの対バン。bacho は既存組 cinema staff と新規組さよならポエジーを1ノードで橋渡しする位置にある。",
+   "level": "専門媒体",
+   "sources": [
+    {
+     "title": "チケットぴあ公演情報",
+     "url": "https://t.pia.jp/pia/event/event.do?eventCd=2545224"
+    }
+   ],
+   "mediator": null
+  },
+  {
+   "id": 174,
+   "fromName": "THE KEBABS",
+   "toName": "赤い公園",
+   "from": "the-kebabs",
+   "to": "akai-kouen",
+   "type": "対バン",
+   "typeDetail": "対バン",
+   "directed": false,
+   "summary": "2019年9月18日、TSUTAYA O-EAST で「THE KEBABS激震〜道玄坂の血戦〜」として両組が対バンした。",
+   "level": "専門媒体",
+   "sources": [
+    {
+     "title": "「THE KEBABSが初の愛知ワンマン、東京で赤い公園と『道玄坂の血戦』」音楽ナタリー",
+     "url": "https://natalie.mu/music/news/336990"
+    },
+    {
+     "title": "rockin'on.com",
+     "url": "https://rockinon.com/news/detail/187231"
+    }
+   ],
+   "mediator": null
+  },
+  {
+   "id": 175,
+   "fromName": "THE KEBABS",
+   "toName": "ヒトリエ",
+   "from": "the-kebabs",
+   "to": "hitorie",
+   "type": "対バン",
+   "typeDetail": "対バン",
+   "directed": false,
+   "summary": "THE KEBABS の対バンツアー「THE KEBABS 激突」（2026年6月、札幌 cube garden 公演）のゲストがヒトリエ。",
+   "level": "専門媒体",
+   "sources": [
+    {
+     "title": "「THE KEBABS対バンツアーにWienners、SCOOBIE DO、ドーパン、ヒトリエ出演」音楽ナタリー",
+     "url": "https://natalie.mu/music/news/663683"
+    },
+    {
+     "title": "BARKS",
+     "url": "https://barks.jp/news/1049084"
+    }
+   ],
+   "mediator": null
+  },
+  {
+   "id": 176,
+   "fromName": "tricot",
+   "toName": "赤い公園",
+   "from": "tricot",
+   "to": "akai-kouen",
+   "type": "対バン",
+   "typeDetail": "対バン",
+   "directed": false,
+   "summary": "相互に対バン実績がある。赤い公園の対バンツアー2015大阪公演の相手が tricot で、tricot の「爆祭2019」（#168）にも赤い公園が招聘された。赤い公園のラストライブでは tricot のキダモティフォがサポートギターを務めた。",
+   "level": "専門媒体",
+   "sources": [
+    {
+     "title": "音楽ナタリー",
+     "url": "https://natalie.mu/music/news/334793"
+    },
+    {
+     "title": "「赤い公園、ラストライブで29曲を届け解散」音楽ナタリー",
+     "url": "https://natalie.mu/music/news/430208"
+    }
+   ],
+   "mediator": null
+  },
+  {
+   "id": 177,
+   "fromName": "藍坊主",
+   "toName": "UNISON SQUARE GARDEN",
+   "from": "aobozu",
+   "to": "unison-square-garden",
+   "type": "対バン",
+   "typeDetail": "対バン",
+   "directed": false,
+   "summary": "UNISON SQUARE GARDEN 主催の対バン企画ツアー『fun time HOLIDAY 3』（ツーマン形式）に藍坊主がゲストとして招聘され、2011年4月2日 福岡BEAT STATION、4月3日 広島CLUB QUATTRO の2公演でツーマンを行った。両者はトイズファクトリーのレーベルメイトでもあるが、線の根拠はこの主催対バンである。",
+   "level": "専門媒体",
+   "sources": [
+    {
+     "title": "「ユニゾン自主企画にTHE BACK HORN、MONOBRIGHT、藍坊主、BIGMAMAが参戦」rockin'on.com",
+     "url": "http://rockinon.com/news/detail/47127.amp"
+    },
+    {
+     "title": "TOWER RECORDS ONLINE",
+     "url": "https://tower.jp/article/news/2011/03/10/76317"
+    }
+   ],
+   "mediator": null
+  },
+  {
+   "id": 178,
+   "fromName": "藍坊主",
+   "toName": "THE BACK HORN",
+   "from": "aobozu",
+   "to": "the-back-horn",
+   "type": "対バン",
+   "typeDetail": "対バン",
+   "directed": false,
+   "summary": "2011年8月23日、恵比寿LIQUIDROOMの7周年企画『LIQUIDROOM 7th ANNIVERSARY presents \"UNDER THE INFLUENCE\"』で、藍坊主と THE BACK HORN による初の2マンライブが開催された。hozzy 本人も対談で「前回THE BACK HORNと恵比寿LIQUIDROOMプレゼンツで2マン（2011年8月）をさせてもらった」と振り返っている。",
+   "level": "一次資料・専門媒体",
+   "sources": [
+    {
+     "title": "LIQUIDROOM公式スケジュール（2011年8月）",
+     "url": "https://www.liquidroom.net/schedule/2011/08"
+    },
+    {
+     "title": "JUNGLE☆LIFE「hozzy(藍坊主) × 村松 拓(Nothing's Carved In Stone)」",
+     "url": "https://www.jungle.ne.jp/sp_post/hozzy%e8%97%8d%e5%9d%8a%e4%b8%bb-x-%e6%9d%91%e6%9d%be-%e6%8b%93nothings-carved-in-stone/"
+    }
+   ],
+   "mediator": null
+  },
+  {
+   "id": 179,
+   "fromName": "藍坊主",
+   "toName": "a flood of circle",
+   "from": "aobozu",
+   "to": "a-flood-of-circle",
+   "type": "対バン",
+   "typeDetail": "対バン",
+   "directed": false,
+   "summary": "2016年6月9日、下北沢LIVEHOLICの1周年企画『LIVEHOLIC 1st Anniversary series Vol.1』で両組がツーマンを行った。Skream! のレポートは「この2組がガチンコのツーマンを行うのは今回が初」と明記している。",
+   "level": "専門媒体",
+   "sources": [
+    {
+     "title": "「藍坊主 / a flood of circle」Skream! ライヴ・レポート",
+     "url": "https://skream.jp/livereport/2016/06/liveholic_1st_anniversary_series_vol1.php"
+    }
+   ],
+   "mediator": null
+  },
+  {
+   "id": 180,
+   "fromName": "藍坊主",
+   "toName": "People In The Box",
+   "from": "aobozu",
+   "to": "people-in-the-box",
+   "type": "対バン",
+   "typeDetail": "対バン",
+   "directed": false,
+   "summary": "2015年11月18日、梅田CLUB QUATTRO で開催された藍坊主の主催対バンツアー『藍空音楽祭』（藍坊主がリスペクトするバンドを招く企画）に People In The Box が出演した。主催側からの招聘形式であり、フェスの同日出演ではない。",
+   "level": "専門媒体",
+   "sources": [
+    {
+     "title": "SPICE",
+     "url": "http://spice.eplus.jp/articles/24201/amp"
+    },
+    {
+     "title": "BARKS",
+     "url": "https://barks.jp/news/756395"
+    }
+   ],
+   "mediator": null
+  },
+  {
+   "id": 181,
+   "fromName": "多次元制御機構よだか",
+   "toName": "UNISON SQUARE GARDEN",
+   "from": "tajigen-seigyo-kikou-yodaka",
+   "to": "unison-square-garden",
+   "type": "制作陣（直接）",
+   "typeDetail": "制作陣（直接）",
+   "directed": false,
+   "summary": "田淵智也（UNISON SQUARE GARDEN）が、よだかのサウンドプロデューサーを務め、ベースのレギュラーサポートとしても参加している（正メンバーではないため種別は制作陣（直接）とし、サポートであることを明記する）。起点は田淵プロデュースの DIALOGUE+ への楽曲提供での協働。メジャーデビューEP『ODYSSEY』（2025年）のサウンドプロデュースも田淵が担当した。",
+   "level": "専門媒体",
+   "sources": [
+    {
+     "title": "音楽ナタリー",
+     "url": "https://natalie.mu/music/pp/mcmyodaka"
+    },
+    {
+     "title": "音楽ナタリー",
+     "url": "https://natalie.mu/music/news/650678"
+    },
+    {
+     "title": "Real Sound",
+     "url": "https://realsound.jp/2025/09/post-2151599.html"
+    }
+   ],
+   "mediator": null
+  },
+  {
+   "id": 182,
+   "fromName": "多次元制御機構よだか",
+   "toName": "THE KEBABS",
+   "from": "tajigen-seigyo-kikou-yodaka",
+   "to": "the-kebabs",
+   "type": "制作陣（直接）",
+   "typeDetail": "制作陣（直接）",
+   "directed": false,
+   "summary": "よだかのライブ編成は、田淵智也（Ba）と鈴木浩之（Dr）という THE KEBABS のメンバー2名がレギュラーサポートを務める3ピース編成である。#181 の UNISON SQUARE GARDEN 線の実体側の接続として記録する。",
+   "level": "専門媒体",
+   "sources": [
+    {
+     "title": "音楽ナタリー",
+     "url": "https://natalie.mu/music/pp/mcmyodaka"
+    }
+   ],
+   "mediator": null
+  },
+  {
+   "id": 183,
+   "fromName": "クリープハイプ",
+   "toName": "ヨルシカ",
+   "from": "creep-hyp",
+   "to": "yorushika",
+   "type": "制作陣（直接）",
+   "typeDetail": "制作陣（直接）",
+   "directed": false,
+   "summary": "n-buna（ヨルシカ）がクリープハイプの「ex ダーリン」をリアレンジし、メジャーデビュー10周年記念日（2022年4月18日）にバンドバージョンとして配信された。「キケンナアソビ」のリミックスも n-buna が担当している。",
+   "level": "専門媒体",
+   "sources": [
+    {
+     "title": "音楽ナタリー",
+     "url": "https://natalie.mu/music/news/471724"
+    },
+    {
+     "title": "Real Sound",
+     "url": "https://realsound.jp/2022/04/post-1011503.html"
+    }
+   ],
+   "mediator": null
+  },
+  {
+   "id": 184,
+   "fromName": "フジファブリック",
+   "toName": "くるり",
+   "from": "fujifabric",
+   "to": "quruli",
+   "type": "制作陣（直接）",
+   "typeDetail": "制作陣（直接）",
+   "directed": false,
+   "summary": "山内総一郎（フジファブリック）が、2010年の「京都音楽博覧会」から くるり のサポートギタリストとして参加し、レコーディングにも参加している。個人のサポート参加であることを明記する（対バンは #160 で別途記録）。",
+   "level": "一次資料",
+   "sources": [
+    {
+     "title": "フジファブリック20周年特設サイト",
+     "url": "https://fujifabric.com/special/20th/nonfiction/"
+    }
+   ],
+   "mediator": null
+  },
+  {
+   "id": 185,
+   "fromName": "フジファブリック",
+   "toName": "ASIAN KUNG-FU GENERATION",
+   "from": "fujifabric",
+   "to": "asian-kung-fu-generation",
+   "type": "制作陣（直接）",
+   "typeDetail": "制作陣（直接）",
+   "directed": false,
+   "summary": "金澤ダイスケ（フジファブリック）が ASIAN KUNG-FU GENERATION のツアーやレコーディングにキーボードで参加している。個人の参加であることを明記する（対バンは #161 で別途記録）。",
+   "level": "一次資料",
+   "sources": [
+    {
+     "title": "フジファブリック20周年特設サイト",
+     "url": "https://fujifabric.com/special/20th/nonfiction/"
+    }
+   ],
+   "mediator": null
+  },
+  {
+   "id": 186,
+   "fromName": "浦上想起",
+   "toName": "米津玄師",
+   "from": "urakami-souki",
+   "to": "yonezu-kenshi",
+   "type": "制作陣（直接）",
+   "typeDetail": "制作陣（直接）",
+   "directed": false,
+   "summary": "米津玄師の「POP SONG」（2022年）で浦上想起がピアノ（Piano/Synth.）を演奏した。坂東祐大のアレンジ上での単発参加だが、楽曲クレジットのある直接参加である（反復サポートではない点を注記する）。",
+   "level": "一次資料・専門媒体",
+   "sources": [
+    {
+     "title": "Real Sound",
+     "url": "https://realsound.jp/2022/02/post-971734.html"
+    },
+    {
+     "title": "浦上想起 本人note",
+     "url": "https://note.com/urakamifamily/n/ne3b74cf2dc55"
+    }
+   ],
+   "mediator": null
+  },
+  {
+   "id": 187,
+   "fromName": "浦上想起",
+   "toName": "SMTK",
+   "from": "urakami-souki",
+   "to": "smtk",
+   "type": "制作陣（直接）",
+   "typeDetail": "制作陣（直接）",
+   "directed": false,
+   "summary": "松丸契（SMTK、Sax）が「浦上想起・バンド・ソサエティ」のフル編成メンバーとして、2023年の初ワンマンと2025年の恵比寿LIQUIDROOMワンマンに参加した。SMTK 本体との共演ではないため、「松丸契個人を媒介とする制作陣（直接）」と明記する。",
+   "level": "専門媒体",
+   "sources": [
+    {
+     "title": "BARKS",
+     "url": "https://barks.jp/news/976337"
+    },
+    {
+     "title": "Billboard JAPAN",
+     "url": "https://www.billboard-japan.com/d_news/detail/145480/2"
+    }
+   ],
+   "mediator": null
+  },
+  {
+   "id": 188,
+   "fromName": "ONIGAWARA",
+   "toName": "cinema staff",
+   "from": "onigawara",
+   "to": "cinema-staff",
+   "type": "制作陣（直接）",
+   "typeDetail": "制作陣（直接）",
+   "directed": false,
+   "summary": "2層の直接参加がある。①ONIGAWARA の『エビバディOK?』（2015年）収録「恋のメリーゴーランド(updated)」に久野洋平（Dr／cinema staff）が参加。②サティフォ名義で飯田瑞規（Vo/G／cinema staff）をゲストボーカルに迎えた「alien feat. 飯田瑞規」「scene feat. 飯田瑞規」（2025年）。飯田は「学生の頃からの地元の後輩であり友人」とコメントしている。",
+   "level": "専門媒体",
+   "sources": [
+    {
+     "title": "音楽ナタリー",
+     "url": "https://natalie.mu/music/news/154255"
+    },
+    {
+     "title": "音楽ナタリー",
+     "url": "https://natalie.mu/music/news/643887"
+    }
+   ],
+   "mediator": null
+  },
+  {
+   "id": 189,
+   "fromName": "ONIGAWARA",
+   "toName": "People In The Box",
+   "from": "onigawara",
+   "to": "people-in-the-box",
+   "type": "制作陣（直接）",
+   "typeDetail": "制作陣（直接）",
+   "directed": false,
+   "summary": "ONIGAWARA の「恋のメリーゴーランド(updated)」に福井健太（Ba／People In The Box）が参加した。ONIGAWARA の全国流通デビュー盤が cinema staff／People In The Box のリズム隊2名に支えられた形であり、竹内電気／ONIGAWARA と残響系の最も確かな接点である（竹内電気時代の対バンではない）。",
+   "level": "専門媒体",
+   "sources": [
+    {
+     "title": "音楽ナタリー",
+     "url": "https://natalie.mu/music/news/154255"
+    }
+   ],
+   "mediator": null
+  },
+  {
+   "id": 190,
+   "fromName": "赤い公園",
+   "toName": "君島大空",
+   "from": "akai-kouen",
+   "to": "kimishima-ohzora",
+   "type": "制作陣（直接）",
+   "typeDetail": "制作陣（直接）",
+   "directed": false,
+   "summary": "藤本ひかり（赤い公園、Ba）は君島大空の「合奏形態」ではなく、別形態「君島大空トリオ」（藤本Ba／角崎夏彦Dr）の固定メンバーである。Billboard JAPAN は2023年のツアーで両形態を明確に区別している。藤本は君島のアルバム『no public sounds』の「札」「c r a z y」のレコーディングにも参加しており、単発ではなく反復・固定編成の参加である。合奏形態への参加と誤記しないこと。",
+   "level": "専門媒体",
+   "sources": [
+    {
+     "title": "Billboard JAPAN",
+     "url": "https://www.billboard-japan.com/d_news/detail/129316/2"
+    },
+    {
+     "title": "Billboard JAPAN",
+     "url": "https://www.billboard-japan.com/d_news/detail/129498/2"
+    }
+   ],
+   "mediator": null
+  },
+  {
+   "id": 191,
+   "fromName": "赤い公園",
+   "toName": "秋山黄色",
+   "from": "akai-kouen",
+   "to": "akiyama-kiiro",
+   "type": "制作陣（直接）",
+   "typeDetail": "制作陣（直接）",
+   "directed": false,
+   "summary": "藤本ひかりが赤い公園の解散後、秋山黄色のツアーで継続的にベースサポートを務めている。rockin'on 公式ブログのツアーファイナルレポート（2022年）が「元・赤い公園の藤本ひかり（ベース）が参加してパワーアップしたメンバー」と明記し、映像作品（2023年）のメンバー表記にも藤本の名がある。候補調査では出典が「その他」だったが、追加裏取りで専門媒体の出典を得た。",
+   "level": "専門媒体",
+   "sources": [
+    {
+     "title": "rockin'on 公式ブログ「総編集長日記」",
+     "url": "https://rockinon.com:443/blog/yamazaki/202802"
+    }
+   ],
+   "mediator": null
+  },
+  {
+   "id": 192,
+   "fromName": "さよならポエジー",
+   "toName": "LOSTAGE",
+   "from": "sayonara-poetry",
+   "to": "lostage",
+   "type": "制作陣（直接）",
+   "typeDetail": "制作陣（直接）",
+   "directed": false,
+   "summary": "両組のスプリット盤『LIGHT & SOULS』をリリースした共同制作（対バンは #171 のスプリットツアーで別途記録）。",
+   "level": "専門媒体",
+   "sources": [
+    {
+     "title": "SPICE",
+     "url": "https://spice.eplus.jp/articles/341963"
+    }
+   ],
+   "mediator": null
+  },
+  {
+   "id": 193,
+   "fromName": "ゲスの極み乙女",
+   "toName": "DADARAY",
+   "from": "gesu-no-kiwami-otome",
+   "to": "dadaray",
+   "type": "制作陣（直接）",
+   "typeDetail": "制作陣（直接）",
+   "directed": false,
+   "summary": "DADARAY の楽曲制作・プロデュースを川谷絵音（ゲスの極み乙女）が担っている。川谷個人の仕事であることを明記する（メンバー兼任の線は #141 の休日課長で別途記録）。",
+   "level": "専門媒体",
+   "sources": [
+    {
+     "title": "「ゲスの極み乙女。休日課長が新ユニットDADARAY結成、楽曲は川谷絵音が制作」音楽ナタリー",
+     "url": "https://natalie.mu/music/news/218958"
+    },
+    {
+     "title": "Real Sound 川谷絵音特集",
+     "url": "https://realsound.jp/2021/03/post-722160_2.html"
+    }
+   ],
+   "mediator": null
+  },
+  {
+   "id": 194,
+   "fromName": "UNISON SQUARE GARDEN",
+   "toName": "クリープハイプ",
+   "from": "unison-square-garden",
+   "to": "creep-hyp",
+   "type": "制作陣（カバー参加）",
+   "typeDetail": "制作陣（カバー参加）",
+   "directed": true,
+   "summary": "トリビュート盤に UNISON SQUARE GARDEN が参加し「イト」をカバーした。",
+   "level": "専門媒体",
+   "sources": [
+    {
+     "title": "Rolling Stone Japan",
+     "url": "https://rollingstonejapan.com/articles/detail/41375?n=14&e=4326"
+    }
+   ],
+   "mediator": null
+  },
+  {
+   "id": 195,
+   "fromName": "back number",
+   "toName": "クリープハイプ",
+   "from": "back-number",
+   "to": "creep-hyp",
+   "type": "制作陣（カバー参加）",
+   "typeDetail": "制作陣（カバー参加）",
+   "directed": true,
+   "summary": "トリビュート盤に back number が参加し「バンド」をカバーした。",
+   "level": "専門媒体",
+   "sources": [
+    {
+     "title": "Rolling Stone Japan",
+     "url": "https://rollingstonejapan.com/articles/detail/41375?n=14&e=4326"
+    }
+   ],
+   "mediator": null
+  },
+  {
+   "id": 196,
+   "fromName": "SEKAI NO OWARI",
+   "toName": "クリープハイプ",
+   "from": "sekai-no-owari",
+   "to": "creep-hyp",
+   "type": "制作陣（カバー参加）",
+   "typeDetail": "制作陣（カバー参加）",
+   "directed": true,
+   "summary": "トリビュート盤に SEKAI NO OWARI が参加し「栞」をカバーした。",
+   "level": "専門媒体",
+   "sources": [
+    {
+     "title": "音楽ナタリー",
+     "url": "https://natalie.mu/music/news/585238"
+    }
+   ],
+   "mediator": null
+  },
+  {
+   "id": 197,
+   "fromName": "ヨルシカ",
+   "toName": "クリープハイプ",
+   "from": "yorushika",
+   "to": "creep-hyp",
+   "type": "制作陣（カバー参加）",
+   "typeDetail": "制作陣（カバー参加）",
+   "directed": true,
+   "summary": "トリビュート盤にヨルシカが参加し「憂、燦々」をカバーした。",
+   "level": "専門媒体",
+   "sources": [
+    {
+     "title": "音楽ナタリー",
+     "url": "https://natalie.mu/music/news/585238"
+    }
+   ],
+   "mediator": null
+  },
+  {
+   "id": 198,
+   "fromName": "indigo la End",
+   "toName": "クリープハイプ",
+   "from": "indigo-la-end",
+   "to": "creep-hyp",
+   "type": "制作陣（カバー参加）",
+   "typeDetail": "制作陣（カバー参加）",
+   "directed": true,
+   "summary": "トリビュート盤に indigo la End が参加し「ABCDC」をカバーした。",
+   "level": "専門媒体",
+   "sources": [
+    {
+     "title": "音楽ナタリー",
+     "url": "https://natalie.mu/music/news/585238"
+    }
+   ],
+   "mediator": null
+  },
+  {
+   "id": 199,
+   "fromName": "ヒトリエ",
+   "toName": "UNISON SQUARE GARDEN",
+   "from": "hitorie",
+   "to": "unison-square-garden",
+   "type": "制作陣（間接）",
+   "typeDetail": "制作陣（間接）",
+   "directed": false,
+   "summary": "媒介者: 田淵智也（UNISON SQUARE GARDEN）。田淵の生誕40周年ソロカバーアルバム『田淵智也』（2025年12月3日）の「センスレス・ワンダー」で、ヒトリエの現メンバー3人が本家として再レコーディング参加した。シノダは同盤の他曲でもギターを担当している。UNISON SQUARE GARDEN 名義の作品ではないため、田淵個人を媒介とする間接として記録する（対バンは #150 で別途記録）。",
+   "level": "専門媒体",
+   "sources": [
+    {
+     "title": "音楽ナタリー",
+     "url": "https://natalie.mu/music/news/646656"
+    },
+    {
+     "title": "Real Sound",
+     "url": "https://realsound.jp/2025/11/post-2208006.html"
+    }
+   ],
+   "mediator": "田淵智也（UNISON SQUARE GARDEN）"
+  },
+  {
+   "id": 200,
+   "fromName": "赤い公園",
+   "toName": "石若駿",
+   "from": "akai-kouen",
+   "to": "ishiwaka-shun",
+   "type": "制作陣（間接）",
+   "typeDetail": "制作陣（間接）",
+   "directed": false,
+   "summary": "媒介者: 君島大空。直接共演ではない。君島大空を媒介に、トリオ（藤本ひかり）と合奏形態（石若駿、新井和輝）が並立する構造であり、Billboard JAPAN の記事が同一ツアー内の2形態として両者を併記している。",
+   "level": "専門媒体",
+   "sources": [
+    {
+     "title": "Billboard JAPAN",
+     "url": "https://www.billboard-japan.com/d_news/detail/129316/2"
+    }
+   ],
+   "mediator": "君島大空"
+  },
+  {
+   "id": 201,
+   "fromName": "赤い公園",
+   "toName": "King Gnu",
+   "from": "akai-kouen",
+   "to": "king-gnu",
+   "type": "制作陣（間接）",
+   "typeDetail": "制作陣（間接）",
+   "directed": false,
+   "summary": "媒介者: 君島大空。新井和輝（King Gnu）が君島大空 合奏形態のベース、藤本ひかりが君島大空トリオのベースという対照構造による間接接続。赤い公園と King Gnu の直接共演は未確認である。",
+   "level": "専門媒体",
+   "sources": [
+    {
+     "title": "Billboard JAPAN",
+     "url": "https://www.billboard-japan.com/d_news/detail/129316/2"
+    }
+   ],
+   "mediator": "君島大空"
+  },
+  {
+   "id": 202,
+   "fromName": "ヒトリエ",
+   "toName": "米津玄師",
+   "from": "hitorie",
+   "to": "yonezu-kenshi",
+   "type": "制作陣（間接）",
+   "typeDetail": "制作陣（間接）",
+   "directed": false,
+   "summary": "媒介: 共通の基盤であるインディーズレーベル BALLOOM（2011年設立）の設立メンバー同士であること。wowaka の『アンハッピーリフレイン』と米津玄師（ハチ名義）の『diorama』が同レーベルからリリースされた。影響の線は #215 で別途記録する。",
+   "level": "専門媒体",
+   "sources": [
+    {
+     "title": "Real Sound",
+     "url": "https://realsound.jp/2019/03/post-325115_2.html"
+    }
+   ],
+   "mediator": "共通の基盤であるインディーズレーベル BALLOOM（2011年設立）の設立メンバー同士であること"
+  },
+  {
+   "id": 203,
+   "fromName": "フジファブリック",
+   "toName": "サンフジンズ",
+   "from": "fujifabric",
+   "to": "sunfujins",
+   "type": "制作陣（間接）",
+   "typeDetail": "制作陣（間接）",
+   "directed": false,
+   "summary": "媒介: サンフジンズの未音源化曲「じょじょ」の楽譜先行リリース企画。サンフジンズ（奥田民生＋岸田繁＋伊藤大地）の同曲について、本人音源の公開前にフジファブリックらが同楽譜を用いたカバーを披露した。共演・共作ではないため間接として記録する。",
+   "level": "専門媒体",
+   "sources": [
+    {
+     "title": "「民生新バンド・サンフジンズ、初の音源公開！」ORICON NEWS",
+     "url": "https://www.oricon.co.jp/news/2041169/full/"
+    }
+   ],
+   "mediator": "サンフジンズの未音源化曲「じょじょ」の楽譜先行リリース企画"
+  },
+  {
+   "id": 204,
+   "fromName": "フジファブリック",
+   "toName": "星野源",
+   "from": "fujifabric",
+   "to": "hoshino-gen",
+   "type": "制作陣（間接）",
+   "typeDetail": "制作陣（間接）",
+   "directed": false,
+   "summary": "媒介者: 伊藤大地（Dr）。伊藤大地はフジファブリックのツアーサポートドラマーを務める一方、SAKEROCK のメンバーとして星野源と活動し、星野源のソロ作品・ライブにも参加している。バンド同士の直接関係ではなく、共通のサポートドラマーを介した間接接続である。",
+   "level": "専門媒体・一次資料",
+   "sources": [
+    {
+     "title": "音楽ナタリー（フジファブリック『I Love You』ツアーレポート）",
+     "url": "https://amp.natalie.mu/music/news/434833"
+    },
+    {
+     "title": "伊藤大地 公式プロフィール（所属マネジメント NOTE Inc）",
+     "url": "https://www.note-inc.com/%e4%bc%8a%e8%97%a4%e5%a4%a7%e5%9c%b0_daichi-ito/"
+    }
+   ],
+   "mediator": "伊藤大地（Dr）"
+  },
+  {
+   "id": 205,
+   "fromName": "奥田民生",
+   "toName": "星野源",
+   "from": "okuda-tamio",
+   "to": "hoshino-gen",
+   "type": "制作陣（間接）",
+   "typeDetail": "制作陣（間接）",
+   "directed": false,
+   "summary": "媒介者: 伊藤大地。伊藤は奥田民生とサンフジンズ（#136）を組み、星野源のサポートも務める。奥田民生と星野源の直接共演は未確認のため間接に留める。",
+   "level": "専門媒体・一次資料",
+   "sources": [
+    {
+     "title": "伊藤大地 公式プロフィール（NOTE Inc）",
+     "url": "https://www.note-inc.com/%e4%bc%8a%e8%97%a4%e5%a4%a7%e5%9c%b0_daichi-ito/"
+    },
+    {
+     "title": "ORICON NEWS",
+     "url": "https://www.oricon.co.jp/news/2038886/?ref_cd=newsphotorelation_2"
+    }
+   ],
+   "mediator": "伊藤大地"
+  },
+  {
+   "id": 206,
+   "fromName": "ONIGAWARA",
+   "toName": "österreich",
+   "from": "onigawara",
+   "to": "osterreich",
+   "type": "制作陣（間接）",
+   "typeDetail": "制作陣（間接）",
+   "directed": false,
+   "summary": "媒介: 共通の楽曲提供先であるアイドル「さとりモンスター」。竹内サティフォ（ONIGAWARA）と高橋國光（österreich）が、それぞれ作家として同グループへ楽曲提供で名を連ねる。直接共演ではない。",
+   "level": "専門媒体",
+   "sources": [
+    {
+     "title": "OTOTOY",
+     "url": "https://ototoy.jp/_/default/p/1824853"
+    }
+   ],
+   "mediator": "共通の楽曲提供先であるアイドル「さとりモンスター」"
+  },
+  {
+   "id": 207,
+   "fromName": "cinema staff",
+   "toName": "österreich",
+   "from": "cinema-staff",
+   "to": "osterreich",
+   "type": "制作陣（間接）",
+   "typeDetail": "制作陣（間接）",
+   "directed": false,
+   "summary": "媒介: 共通の楽曲提供先「さとりモンスター」。三島想平（cinema staff）と高橋國光（österreich）が、それぞれ作家として同グループへ楽曲提供で名を連ねる。直接共演ではない。",
+   "level": "専門媒体",
+   "sources": [
+    {
+     "title": "OTOTOY",
+     "url": "https://ototoy.jp/_/default/p/1824853"
+    }
+   ],
+   "mediator": "共通の楽曲提供先「さとりモンスター」"
+  },
+  {
+   "id": 208,
+   "fromName": "Aooo",
+   "toName": "YOASOBI",
+   "from": "aooo",
+   "to": "yoasobi",
+   "type": "制作陣（間接）",
+   "typeDetail": "制作陣（間接）",
+   "directed": false,
+   "summary": "媒介者: やまもとひかる（Ba）。やまもとひかるは Aooo のベーシストであり、YOASOBI のライブサポートメンバーとしても活動している。Aooo と YOASOBI の直接の共演・共作ではない。",
+   "level": "専門媒体",
+   "sources": [
+    {
+     "title": "Sony Music Cocotame「石野理子インタビュー」",
+     "url": "https://cocotame.jp/series/047519/"
+    }
+   ],
+   "mediator": "やまもとひかる（Ba）"
+  },
+  {
+   "id": 209,
+   "fromName": "RADWIMPS",
+   "toName": "ゲスの極み乙女",
+   "from": "radwimps",
+   "to": "gesu-no-kiwami-otome",
+   "type": "称賛",
+   "typeDetail": "称賛",
+   "directed": true,
+   "summary": "川谷絵音は「高校時代からRADWIMPSを聴いていて、大学時代にもバンドでカバーしていた」と語っており、#154 の対バン公演でも弾き語り・バンドカバーを披露した。v5 では影響に分類していたが、「昔から聴き、カバーした」という事実のみで活動の変化に関する本人の発言がないため、v5.1 の監査対応で称賛へ格下げした（番号は維持）。",
+   "level": "一次資料・専門媒体",
+   "sources": [
+    {
+     "title": "音楽ナタリー",
+     "url": "https://amp.natalie.mu/music/news/166049"
+    },
+    {
+     "title": "RADWIMPS公式",
+     "url": "https://radwimps.jp/10th/taiban/repo1112.php"
+    }
+   ],
+   "mediator": null
+  },
+  {
+   "id": 210,
+   "fromName": "フジファブリック",
+   "toName": "パスピエ",
+   "from": "fujifabric",
+   "to": "passepied",
+   "type": "影響",
+   "typeDetail": "影響",
+   "directed": true,
+   "summary": "成田ハネダ（パスピエ）が自身のルーツ3曲にフジファブリックの「TAIFU」を挙げ、「バンドで何をしたいか、バンドだからこそできる面白さを発見できた曲」「僕ら世代のバンドマンはフジファブリックフォロワー結構いる」と発言した。本人のバンド観が変わったレベルのため影響に分類する。",
+   "level": "専門媒体",
+   "sources": [
+    {
+     "title": "Spincoaster「Rootscoaster Vol.62 成田ハネダ」",
+     "url": "https://spincoaster.com/rootscoaster-vol-62-naritahaneda"
+    }
+   ],
+   "mediator": null
+  },
+  {
+   "id": 211,
+   "fromName": "NUMBER GIRL",
+   "toName": "パスピエ",
+   "from": "number-girl",
+   "to": "passepied",
+   "type": "影響",
+   "typeDetail": "影響",
+   "directed": true,
+   "summary": "大胡田なつき（パスピエ）が、自身を開花させた音楽の1つとして NUMBER GIRL の『SCHOOL GIRL DISTORTIONAL ADDICT』を挙げ、中学2〜3年頃にレンタルで出会った経緯を本人インタビューで語っている。候補調査では出典が補助レベルだったが、追加裏取りで本人のロングインタビュー（MEETIA）を確認した。v5.1 の監査対応で追加確認したところ、向井秀徳（NUMBER GIRL）が大胡田のアートワークとパスピエ結成前のボーカルスタイルに影響を与えたことが、本人インタビュー群（音楽ナタリー 2011年インタビュー等）への出典つきで記録されており、「好きな音楽」の列挙にとどまらず本人の表現（歌唱スタイル）そのものへの影響が確認できるため、影響の分類を維持する。",
+   "level": "専門媒体",
+   "sources": [
+    {
+     "title": "「パスピエ・大胡田なつきを開花させたカルチャーたち3（Music編）」MEETIA",
+     "url": "https://meetia.net/interview/passepied-culture-music/"
+    },
+    {
+     "title": "「パスピエ (バンド)」Wikipedia（大胡田なつきの人物項、向井秀徳からの影響に関する出典つき記述）",
+     "url": "https://ja.wikipedia.org/wiki/%E3%83%91%E3%82%B9%E3%83%94%E3%82%A8_(%E3%83%90%E3%83%B3%E3%83%89"
+    }
+   ],
+   "mediator": null
+  },
+  {
+   "id": 212,
+   "fromName": "さよならポエジー",
+   "toName": "ひとひら",
+   "from": "sayonara-poetry",
+   "to": "hitohira",
+   "type": "影響",
+   "typeDetail": "影響",
+   "directed": true,
+   "summary": "ひとひらの山北せなが「今やってるような音楽の影響で言うと、高校生のときに österreich やさよならポエジーを聴いたのが大きくて」と明言した。既存データの österreich → ひとひら 線と同一証言で同時に立つため、2本を対で扱うのが正確である。",
+   "level": "一次資料に準ずる",
+   "sources": [
+    {
+     "title": "「VELTPUNCH長沼 x ひとひら山北 特別対談」SPICE",
+     "url": "https://spice.eplus.jp/articles/337695"
+    },
+    {
+     "title": "音楽ナタリー特集",
+     "url": "https://natalie.mu/music/pp/reiwa-alternative/page/2"
+    }
+   ],
+   "mediator": null
+  },
+  {
+   "id": 213,
+   "fromName": "奥田民生",
+   "toName": "フジファブリック",
+   "from": "okuda-tamio",
+   "to": "fujifabric",
+   "type": "影響",
+   "typeDetail": "影響",
+   "directed": true,
+   "summary": "志村正彦は15歳のとき、富士急ハイランドの野外イベント「サウンドコニファー229」（1995年8月19日）で奥田民生のライブを見て音楽の道を決めたと、日刊スポーツ（2010年2月12日）と ORICON NEWS が報じている。志村本人の回想発言として「奥田民生のせいで道を外れた」という言葉が、本人のインタビューに基づく記述として伝わっている。山内総一郎も音楽ナタリーの特集で「志村くんもそう。富士急ハイランドで民生さんのライブを観て『自分もこれをやろう』と思ってフジファブリックを作った」と証言しており、傍証になる。活動の起点にあたるため影響に分類する。v5.1 の監査対応で根拠を組み替えた: v5 の中心引用は山内総一郎の証言だったが、本人の回想発言＋複数媒体の報道を主根拠とする。なお富士急の体験そのものへの志村本人の直接引用は今回の検証では確認できておらず、その限界を注記する。奥田民生によるフジファブリックのプロデュース関係はクレジットが確認できず、確定データには入れていない（称賛の旧 #221 は候補30へ移動）。",
+   "level": "専門媒体",
+   "sources": [
+    {
+     "title": "日刊スポーツ「フジファブリック7・17にライブで再始動」（2010年2月12日）",
+     "url": "https://www.nikkansports.com/entertainment/news/f-et-tp0-20100212-595024.html"
+    },
+    {
+     "title": "音楽ナタリー特集",
+     "url": "https://natalie.mu/music/pp/tamioboy_music"
+    },
+    {
+     "title": "「志村正彦」Wikipedia（本人の回想発言に関する出典つき記述）",
+     "url": "https://ja.wikipedia.org/wiki/%E5%BF%97%E6%9D%91%E6%AD%A3%E5%BD%A6"
+    }
+   ],
+   "mediator": null
+  },
+  {
+   "id": 214,
+   "fromName": "竹内電気",
+   "toName": "ヒトリエ",
+   "from": "takeuchi-denki",
+   "to": "hitorie",
+   "type": "影響",
+   "typeDetail": "影響",
+   "directed": true,
+   "summary": "シノダ（ヒトリエ）が長文コメントで、2013年の竹内電気解散ライブ（竹内サティフォがギターボーカルを務めたステージ）が「歌える気がしなかった自分を駆り立てた」と証言しており、シノダがギターボーカルを務めるに至る一因として影響レベルにあたる。コメントはサティフォのソロシングル（#232）への参加に際して寄せられたものだが、影響の対象は竹内電気のステージであるため本ペアで記録する。",
+   "level": "一次資料に準ずる",
+   "sources": [
+    {
+     "title": "OTOTOY",
+     "url": "https://OTOTOY.jp/news/116897"
+    }
+   ],
+   "mediator": null
+  },
+  {
+   "id": 215,
+   "fromName": "ヒトリエ",
+   "toName": "米津玄師",
+   "from": "hitorie",
+   "to": "yonezu-kenshi",
+   "type": "影響",
+   "typeDetail": "影響",
+   "directed": true,
+   "summary": "米津玄師は wowaka の追悼文（ブログ「野暮」、2019年4月10日）で「彼にだけは負けたくないと勝手にライバル視していた」「多大な影響を受けた」「ライバルであり、親友であり、兄のようでもあった」と明記した（Real Sound 記事で文言を確認）。米津は「ワールズエンド・ダンスホール」に衝撃を受け食事ができなかったという回想も語っており、2017年には自身が「wowakaから影響を受けたクリエイターの一人」であると明かしている。受け手本人の一次資料に基づく強い影響線である。v5.1 の監査対応で以下の2点を注記する: ①影響の対象はヒトリエというバンドではなく wowaka 個人である。②作風の具体的な変化への言及はなく、根拠は本人の影響明言と、ライバル意識が創作の原動力になったという回想である。なお米津の「砂の惑星」と wowaka の「アンノウン・マザーグース」の応答関係は本人明言が未確認のため、線の根拠には含めない。",
+   "level": "一次資料",
+   "sources": [
+    {
+     "title": "日刊スポーツ",
+     "url": "https://www.nikkansports.com/m/entertainment/news/amp/201904100000381.html"
+    },
+    {
+     "title": "Real Sound",
+     "url": "https://realsound.jp/2019/04/post-350651_2.html"
+    }
+   ],
+   "mediator": null
+  },
+  {
+   "id": 216,
+   "fromName": "BUMP OF CHICKEN",
+   "toName": "おいしくるメロンパン",
+   "from": "bump-of-chicken",
+   "to": "oisicle-melonpan",
+   "type": "影響",
+   "typeDetail": "影響",
+   "directed": true,
+   "summary": "峯岸翔雪（おいしくるメロンパン、Ba）が「BUMP OF CHICKENが好きで、はじめはあこがれてギターから入りました」と本人インタビューで明言した。掲載は音楽専門媒体ではなく一般媒体（アルキタ）の本人取材記事であり、根拠レベルはその旨を明記する。",
+   "level": "一次資料（本人インタビュー・一般媒体）",
+   "sources": [
+    {
+     "title": "「IMPACT!XXIIで『おいしくるメロンパン』にインタビュー」アルキタ",
+     "url": "https://www.arukita.com/column/pickup/27641/"
+    }
+   ],
+   "mediator": null
+  },
+  {
+   "id": 217,
+   "fromName": "クリープハイプ",
+   "toName": "フジファブリック",
+   "from": "creep-hyp",
+   "to": "fujifabric",
+   "type": "称賛",
+   "typeDetail": "称賛",
+   "directed": true,
+   "summary": "交流の起点は2015年の「Bowline 2015」で、キュレーターのクリープハイプが「好きなアーティスト」としてフジファブリックを招聘したこと（招聘自体を称賛の根拠とする。Bowline は対バンには数えない。対バンは #146）。",
+   "level": "専門媒体",
+   "sources": [
+    {
+     "title": "BARKS",
+     "url": "https://barks.jp/news/765069/"
+    }
+   ],
+   "mediator": null
+  },
+  {
+   "id": 218,
+   "fromName": "クリープハイプ",
+   "toName": "back number",
+   "from": "creep-hyp",
+   "to": "back-number",
+   "type": "称賛",
+   "typeDetail": "称賛（相互）",
+   "directed": true,
+   "summary": "#156 の対バンツアーファイナルで、清水依与吏（back number）が「俺はね、尾崎（世界観）になりたかったのよ」と語り、尾崎世界観が「あの人のライバルとして尾崎世界観をやっていく」と応じた相互の称賛。",
+   "level": "専門媒体",
+   "sources": [
+    {
+     "title": "THE FIRST TIMES",
+     "url": "https://www.thefirsttimes.jp/report/0000540965/"
+    }
+   ],
+   "mediator": null
+  },
+  {
+   "id": 219,
+   "fromName": "indigo la End",
+   "toName": "クリープハイプ",
+   "from": "indigo-la-end",
+   "to": "creep-hyp",
+   "type": "称賛",
+   "typeDetail": "称賛",
+   "directed": true,
+   "summary": "川谷絵音（indigo la End／ゲスの極み乙女）が「クリープハイプが登場したことで\"邦ロック\"の定義が変わった」と評した。川谷自身の作風が変わったという明言まではないため、影響ではなく称賛に分類する。尾崎世界観と川谷は2020年のラジオ対談をきっかけに交流がある。",
+   "level": "専門媒体",
+   "sources": [
+    {
+     "title": "Billboard JAPAN",
+     "url": "https://billboard-japan.com/d_news/detail/92245/2"
+    },
+    {
+     "title": "Rolling Stone Japan",
+     "url": "https://rollingstonejapan.com/articles/detail/42344?n=5&e=42594"
+    }
+   ],
+   "mediator": null
+  },
+  {
+   "id": 220,
+   "fromName": "くるり",
+   "toName": "浦上想起",
+   "from": "quruli",
+   "to": "urakami-souki",
+   "type": "称賛",
+   "typeDetail": "称賛",
+   "directed": true,
+   "summary": "岸田繁（くるり）が2019年4月のインタビューで、浦上想起のデビュー曲「芸術と治療」を高く評価した。以後「岸田繁に絶賛された宅録音楽家」という紹介が各媒体で反復されている。浦上の活動が変わったレベルではないため称賛に分類する。",
+   "level": "専門媒体",
+   "sources": [
+    {
+     "title": "Real Sound",
+     "url": "https://realsound.jp/2022/02/post-971734.html"
+    }
+   ],
+   "mediator": null
+  },
+  {
+   "id": 222,
+   "fromName": "くるり",
+   "toName": "奥田民生",
+   "from": "quruli",
+   "to": "okuda-tamio",
+   "type": "称賛",
+   "typeDetail": "称賛",
+   "directed": true,
+   "summary": "岸田繁（くるり）が「民生さんがベースを弾くとき天才やと思う」と発言した（称賛の方向は岸田＝くるり側から奥田民生へ）。両者のメンバー接続はサンフジンズ経由の #136・#137 で記録する。",
+   "level": "専門媒体",
+   "sources": [
+    {
+     "title": "ORICON NEWS",
+     "url": "https://www.oricon.co.jp/news/2038886/?ref_cd=newsphotorelation_2"
+    },
+    {
+     "title": "音楽ナタリー",
+     "url": "https://natalie.mu/music/news/89199"
+    }
+   ],
+   "mediator": null
+  },
+  {
+   "id": 223,
+   "fromName": "UNISON SQUARE GARDEN",
+   "toName": "赤い公園",
+   "from": "unison-square-garden",
+   "to": "akai-kouen",
+   "type": "称賛",
+   "typeDetail": "称賛",
+   "directed": true,
+   "summary": "田淵智也（UNISON SQUARE GARDEN）がソロカバーアルバムの動機を「影響を受けた／尊敬するバンドの好きな楽曲を残したかった」と説明し、赤い公園の「KOIKI」を選んだ。カバーの収録自体は田淵の個人名義作品での出来事のため、#231 に個人名義対応づけとして別途記録する。",
+   "level": "専門媒体",
+   "sources": [
+    {
+     "title": "音楽ナタリー",
+     "url": "https://natalie.mu/music/news/646656"
+    }
+   ],
+   "mediator": null
+  },
+  {
+   "id": 224,
+   "fromName": "さよならポエジー",
+   "toName": "LOSTAGE",
+   "from": "sayonara-poetry",
+   "to": "lostage",
+   "type": "称賛",
+   "typeDetail": "称賛",
+   "directed": true,
+   "summary": "オサキアユ（さよならポエジー）が対談で、LOSTAGE の五味岳久を「自問自答の時間が長い、惹かれてきた先輩」と明言した（対バン・制作の線は #171・#192）。",
+   "level": "専門媒体",
+   "sources": [
+    {
+     "title": "Real Sound対談",
+     "url": "https://realsound.jp/2026/01/post-2282914_2.html"
+    }
+   ],
+   "mediator": null
+  },
+  {
+   "id": 225,
+   "fromName": "NEE",
+   "toName": "RADWIMPS",
+   "from": "nee",
+   "to": "radwimps",
+   "type": "称賛",
+   "typeDetail": "称賛",
+   "directed": true,
+   "summary": "くぅ（NEE）がぴあ関西版WEBのインタビューで、ROCK IN JAPAN FESTIVAL 2023 で初めて RADWIMPS のライブを観て「全てが衝撃」「（野田）洋次郎さんの振る舞いやカリスマ感がすげえ勉強になりました」「だいぶ影響を受けました」と語った。発言は近年のライブ体験に基づくもので活動の起点・転機の明言ではないため、影響ではなく称賛に分類する。なお「フェスのリハで RADWIMPS の曲を披露した」「愛用ギターの裏に野田のサインをもらった」という細部は専門媒体で裏取りできなかったため根拠に含めない。",
+   "level": "専門媒体",
+   "sources": [
+    {
+     "title": "「ボーカル・くぅが語る『ばっどくらい』と『泣いとけば良かった』 NEEインタビュー」ぴあ関西版WEB",
+     "url": "https://kansai.pia.co.jp/interview/music/2023-11/nee.html"
+    }
+   ],
+   "mediator": null
+  },
+  {
+   "id": 226,
+   "fromName": "ゲスの極み乙女",
+   "toName": "NEE",
+   "from": "gesu-no-kiwami-otome",
+   "to": "nee",
+   "type": "称賛",
+   "typeDetail": "称賛",
+   "directed": true,
+   "summary": "川谷絵音が『関ジャム 完全燃SHOW』（2021年1月10日放送）の企画「売れっ子プロデューサーが選ぶ2020・年間ベスト10」で、自身の9位に NEE の「不革命前夜」を選出した。川谷は indigo la End と兼任する同一人物であり、選出の文脈は川谷個人のものであることを注記する。",
+   "level": "専門媒体",
+   "sources": [
+    {
+     "title": "Real Sound",
+     "url": "https://realsound.jp/2021/01/post-689458.html/amp"
+    },
+    {
+     "title": "TOWER RECORDS ONLINE",
+     "url": "https://tower.jp/article/feature_item/2021/01/13/0706"
+    }
+   ],
+   "mediator": null
+  },
+  {
+   "id": 227,
+   "fromName": "藍坊主",
+   "toName": "THE BACK HORN",
+   "from": "aobozu",
+   "to": "the-back-horn",
+   "type": "称賛",
+   "typeDetail": "称賛",
+   "directed": true,
+   "summary": "2マン（#178）直前のフロントマン対談で、インタビュアーの「hozzyは以前からTHE BACK HORNが好きだと公言してますよね」に hozzy が「大好きです」と即答した。別の記事でも「hozzyが昔から敬愛してやまないTHE BACK HORN」と明記されている。",
+   "level": "専門媒体",
+   "sources": [
+    {
+     "title": "「hozzy(藍坊主) × 山田将司(THE BACK HORN)」JUNGLE☆LIFE",
+     "url": "https://www.jungle.ne.jp/sp_post/hozzy%e8%97%8d%e5%9d%8a%e4%b8%bb-x-%e5%b1%b1%e7%94%b0%e5%b0%86%e5%8f%b8the-back-horn/"
+    },
+    {
+     "title": "「藍坊主（2011年振り返りインタビュー）」JUNGLE☆LIFE",
+     "url": "https://www.jungle.ne.jp/sp_post/%e8%97%8d%e5%9d%8a%e4%b8%BB-2/"
+    }
+   ],
+   "mediator": null
+  },
+  {
+   "id": 228,
+   "fromName": "ゲスの極み乙女",
+   "toName": "藍坊主",
+   "from": "gesu-no-kiwami-otome",
+   "to": "aobozu",
+   "type": "称賛",
+   "typeDetail": "称賛（個人名義の称賛）",
+   "directed": true,
+   "summary": "本件は個人名義の称賛である: 選曲の主体は川谷絵音個人であり、ゲスの極み乙女を代表する発言とは限らない。その旨を明示したうえで、#226（『関ジャム』選出を川谷個人の文脈と注記してバンド間ペアに残した先例）と扱いを揃え、線は維持する。川谷絵音が KKBOX のインタビュー連載で「オフの日に聴きたい曲」のプレイリストに藍坊主の『不滅の太陽』（アルバム『フォレストーン』収録）を選出した。CINRA の藍坊主15周年インタビューでも「川谷絵音さんが\"不滅の太陽\"を好きな曲として挙げていた」と明示されている。同一人物が関与する indigo la End／ichikoro／DADARAY への横展開は水増しになるため行わない（候補26）。",
+   "level": "専門媒体",
+   "sources": [
+    {
+     "title": "「川谷絵音 オフに聴く10曲とファッション＆休みの過ごし方」KKBOX",
+     "url": "https://www.kkbox.com/jp/ja/column/interviews-209-130-1.html"
+    },
+    {
+     "title": "「藍坊主が15年を語る」CINRA",
+     "url": "https://www.cinra.net/article/interview-201901-aobozu"
+    }
+   ],
+   "mediator": null
+  },
+  {
+   "id": 229,
+   "fromName": "おいしくるメロンパン",
+   "toName": "フジファブリック",
+   "from": "oisicle-melonpan",
+   "to": "fujifabric",
+   "type": "称賛",
+   "typeDetail": "称賛",
+   "directed": true,
+   "summary": "原駿太郎（おいしくるメロンパン、Dr）の公式プロフィール（TOWER RECORDS ONLINE 掲載のメンバープロフィール）で「好きな音楽：フジファブリック、銀杏BOYZ」と明記されている。候補調査では影響とされていたが、追加裏取りで本人の影響発言のインタビューは確認できなかったため、プロフィール上の公称に基づく称賛に格下げする。",
+   "level": "専門媒体",
+   "sources": [
+    {
+     "title": "TOWER RECORDS ONLINE「おいしくるメロンパン、ミニ・アルバム『flask』2019年9月25日発売」",
+     "url": "http://tower.jp/article/feature_item/2019/07/02/0701"
+    }
+   ],
+   "mediator": null
+  },
+  {
+   "id": 230,
+   "fromName": "おいしくるメロンパン",
+   "toName": "People In The Box",
+   "from": "oisicle-melonpan",
+   "to": "people-in-the-box",
+   "type": "称賛",
+   "typeDetail": "称賛",
+   "directed": true,
+   "summary": "ナカシマ（おいしくるメロンパン、Vo/Gt）の公式プロフィールで「好きな音楽：相対性理論、People In The Box」と明記されている。#229 と同様、本人の影響発言のインタビューは確認できなかったため称賛に格下げする（対バンは #157 で別途記録）。",
+   "level": "専門媒体",
+   "sources": [
+    {
+     "title": "TOWER RECORDS ONLINE",
+     "url": "http://tower.jp/article/feature_item/2019/07/02/0701"
+    }
+   ],
+   "mediator": null
+  }
+ ],
+ "personalRelations": [
+  {
+   "id": 5,
+   "fromName": "SEKAI NO OWARI",
+   "toName": "幾田りら",
+   "from": "sekai-no-owari",
+   "to": null,
+   "type": "制作陣（直接）",
+   "typeDetail": "制作陣（直接・楽曲提供＋デュエット）",
+   "directed": false,
+   "summary": "SEKAI NO OWARIが書き下ろした挿入歌「時が止まった日」を幾田りらが歌唱。ドラマ『メリーベリーラブ』第6話ではSEKAI NO OWARI＆幾田りらのデュエット版も披露。\n名義・クレジットの確認（v2追加調査）: 日本テレビ公式の楽曲情報で、挿入歌の歌唱名義は「幾田りら」（Echoes / Sony Music Entertainment (Japan) Inc.）、作詞: Fukase／作曲: Nakajin, Fukase と明記。デュエット版の名義は「SEKAI NO OWARI＆幾田りら」。セカオワ公式も「SEKAI NO OWARI × 幾田りらさんコラボ歌唱」と表記しており、YOASOBI名義の仕事ではない。このため本件は「YOASOBI ⇔ SEKAI NO OWARI」のバンド間関係としては扱わず、個人名義の関係として記録する。",
+   "level": "一次資料",
+   "sources": [
+    {
+     "title": "日本テレビ公式",
+     "url": "https://www.ntv.co.jp/merryberrylove/articles/5615mq4ebfgkdzbpis6x.html"
+    },
+    {
+     "title": "SEKAI NO OWARI公式",
+     "url": "https://sekainoowari.jp/info/2026/11/10/9379/"
+    }
+   ],
+   "mediator": null
+  },
+  {
+   "id": 70,
+   "fromName": "秋山黄色",
+   "toName": "PEOPLE 1",
+   "from": "akiyama-kiiro",
+   "to": "people-1",
+   "type": "制作陣（直接）",
+   "typeDetail": "制作陣（直接・個人名義客演）",
+   "directed": false,
+   "summary": "コラボ曲「Caffeine Remix feat. Deu」（2024年9月11日配信、アルバム『Good Night Mare』収録）。Deu（PEOPLE 1）が客演し、歌詞を共作。名義は個人名義「Deu (PEOPLE 1)」であり、バンド名義の共作ではないため、バンド間ペアには数えず別枠に記録する（v3.1で確定データから移動）。対バンの #44 とは分けて記録する。",
+   "level": "一次資料（公式発表）",
+   "sources": [
+    {
+     "title": "Sony Music（秋山黄色公式）「秋山黄色、初コラボ相手はDeu (PEOPLE 1)。『Caffeine Remix feat. Deu』を9/11に配信リリース」",
+     "url": "https://www.sonymusic.co.jp/artist/kiroakiyama/info/566555"
+    }
+   ],
+   "mediator": null
+  },
+  {
+   "id": 71,
+   "fromName": "österreich",
+   "toName": "cinema staff",
+   "from": "osterreich",
+   "to": "cinema-staff",
+   "type": "制作陣（直接）",
+   "typeDetail": "制作陣（直接・個人名義客演）",
+   "directed": false,
+   "summary": "österreich「楽園の君」（2018年）に飯田瑞規（cinema staff）がゲストボーカルで参加。個人名義での客演のため、バンド間ペアには数えず別枠に記録する（v3.1で確定データから移動）。また EP『遺体』（2022年）では三島想平（cinema staff）がベースを担当している（こちらはWikipedia記載のため補助扱い）。",
+   "level": "一次資料（公式）",
+   "sources": [
+    {
+     "title": "Sony Music「österreich シングル『楽園の君』」",
+     "url": "https://www.sonymusic.co.jp/Music/Info/osterreich/rakuen_no_kimi/"
+    },
+    {
+     "title": "Real Sound「『東京喰種』を彩る高橋國光の音楽」",
+     "url": "https://www.realsound.jp/2018/10/post-263846.html"
+    }
+   ],
+   "mediator": null
+  },
+  {
+   "id": 72,
+   "fromName": "österreich",
+   "toName": "People In The Box",
+   "from": "osterreich",
+   "to": "people-in-the-box",
+   "type": "制作陣（直接）",
+   "typeDetail": "制作陣（直接・個人名義客演）",
+   "directed": false,
+   "summary": "österreich「楽園の君」（2018年）に山口大吾（People In The Box）がドラムで参加。個人名義での客演のため、バンド間ペアには数えず別枠に記録する（v3.1で確定データから移動）。",
+   "level": "一次資料（公式）",
+   "sources": [
+    {
+     "title": "Sony Music",
+     "url": "https://www.sonymusic.co.jp/Music/Info/osterreich/rakuen_no_kimi/"
+    },
+    {
+     "title": "Real Sound",
+     "url": "https://www.realsound.jp/2018/10/post-263846.html"
+    }
+   ],
+   "mediator": null
+  },
+  {
+   "id": 112,
+   "fromName": "柴田聡子",
+   "toName": "くるり",
+   "from": "shibata-satoko",
+   "to": "quruli",
+   "type": "制作陣（直接）",
+   "typeDetail": "制作陣（直接・個人名義プロデュース）",
+   "directed": false,
+   "summary": "柴田聡子の4thアルバム『愛の休日』（2017年5月17日）で、岸田繁（くるり）が「遊んで暮らして」「ゆべし先輩」の2曲をプロデュース／演奏で参加した。柴田本人は OTOTOY インタビューで、岸田が柴田の曲を口ずさんでいたことがきっかけで依頼したと語っている。移動の理由（v4.1）: 本件は岸田繁個人名義のプロデュースのみで成立する直接関与であり、個人名義コラボの分類基準2（個人名義でのみ成立する直接関与はバンド間ペアに数えず別枠とする）に従い、v4 の制作陣（直接）から本別枠へ移動した。関係の事実自体は確定しており、柴田聡子とくるりを結ぶ最短の接続として記録する（バンド間の接続としては間接 #123・#124 側を正とする）。",
+   "level": "専門媒体",
+   "sources": [
+    {
+     "title": "BARKS「柴田聡子、一年半ぶり新作で岸田繁、ゴンドウトモヒコらと多彩コラボ」（収録曲クレジットに「プロデュース：岸田繁〈くるり〉」）",
+     "url": "https://www.barks.jp/news/?id=1000140354"
+    },
+    {
+     "title": "OTOTOY「エモを爆発させるのは真顔?──柴田聡子が伝えないと死ねないと語る新作に迫る」（本人インタビュー）",
+     "url": "https://ototoy.jp/feature/20170517002"
+    }
+   ],
+   "mediator": null
+  },
+  {
+   "id": 231,
+   "fromName": "赤い公園",
+   "toName": "UNISON SQUARE GARDEN",
+   "from": "akai-kouen",
+   "to": "unison-square-garden",
+   "type": "制作陣（直接）",
+   "typeDetail": "制作陣（直接・個人名義カバー）",
+   "directed": false,
+   "summary": "田淵智也（UNISON SQUARE GARDEN）のソロカバーアルバム『田淵智也』（2025年12月3日）に赤い公園の「KOIKI」が収録された。演奏は赤い公園本人ではなく小出祐介（Base Ball Bear）らによるもので、赤い公園側はカバー対象である。田淵の個人名義作品での関与のみで成立するため、v4.1 の分類基準2により個人名義対応づけ別枠とする（称賛の線は #223 でバンド間ペアとして記録）。",
+   "level": "専門媒体",
+   "sources": [
+    {
+     "title": "音楽ナタリー",
+     "url": "https://natalie.mu/music/news/646656"
+    }
+   ],
+   "mediator": null
+  },
+  {
+   "id": 232,
+   "fromName": "ONIGAWARA",
+   "toName": "ヒトリエ",
+   "from": "onigawara",
+   "to": "hitorie",
+   "type": "制作陣（直接）",
+   "typeDetail": "制作陣（直接・個人名義コラボ）",
+   "directed": false,
+   "summary": "竹内サティフォのソロシングル「like a movie star (feat.シノダ)」（2024年3月4日）に、シノダ（ヒトリエ）がゲストボーカル＆ギターで参加した。両者とも個人名義での関与のみで成立するため個人名義対応づけ別枠とする（シノダの証言に基づく影響の線は #214 で竹内電気とのペアとして記録）。",
+   "level": "一次資料に準ずる",
+   "sources": [
+    {
+     "title": "OTOTOY",
+     "url": "https://OTOTOY.jp/news/116897"
+    }
+   ],
+   "mediator": null
+  },
+  {
+   "id": 233,
+   "fromName": "DADARAY",
+   "toName": "indigo la End",
+   "from": "dadaray",
+   "to": "indigo-la-end",
+   "type": "制作陣（直接）",
+   "typeDetail": "制作陣（直接・個人名義プロデュース）",
+   "directed": false,
+   "summary": "DADARAY の楽曲制作・プロデュースは川谷絵音が担うが、川谷の indigo la End 側の名義で見た場合、このペアは川谷個人の仕事のみで成立するため個人名義対応づけ別枠とする（ゲスの極み乙女とのペアでは #141・#193 として記録）。",
+   "level": "専門媒体",
+   "sources": [
+    {
+     "title": "音楽ナタリー",
+     "url": "https://natalie.mu/music/news/218958"
+    }
+   ],
+   "mediator": null
+  }
+ ]
+}

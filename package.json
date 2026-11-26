@@ -1,0 +1,1 @@
+{"dependencies":{"astro":"^5.13.0"},"description":"J-BAND DNA — 日本のバンドを、構造から聴く。音楽分析・探索型Webプラットフォーム","devDependencies":{"typescript":"^5.6.0"},"engines":{"node":">=18.17.0"},"name":"j-band-dna","private":true,"scripts":{"astro":"astro","build":"astro build","dev":"astro dev","preview":"astro preview"},"type":"module","version":"0.1.0"}

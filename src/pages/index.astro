@@ -1,0 +1,436 @@
+---
+import Base from '../layouts/Base.astro';
+import artistsData from '../data/artists.json';
+import relationsData from '../data/relations.json';
+const payload = JSON.stringify({ canvas: artistsData.canvas, artists: artistsData.artists, relations: relationsData.relations, personalRelations: relationsData.personalRelations }).replace(/</g, '\\u003c');
+---
+<Base title="J-BAND DNA — 日本のバンドを、構造から聴く。">
+<header class="site-header">
+  <div class="brand">
+    <a class="logo" href="/">J-BAND <span>DNA</span></a>
+    <p class="tagline">日本のバンドを、構造から聴く。</p>
+  </div>
+  <div class="head-right">
+    <p class="counts"><strong>95組</strong>・<strong>216件</strong>のつながり</p>
+    <nav><a href="/about/">このサイトについて</a></nav>
+  </div>
+</header>
+
+<section class="intro">
+  <p class="lead-copy">まず、人と制作のつながりから。</p>
+  <p class="intro-sub">対バン、メンバー、制作陣、影響、称賛——アーティスト同士の関係を、すべて出典つきで引いた地図です。ノードや線を選ぶと、その根拠が全部読めます。</p>
+  <div class="controls-row">
+    <label class="search-box">
+      <input id="search" type="search" list="artist-list" placeholder="アーティストを探す（例：石若駿）" autocomplete="off" />
+      <datalist id="artist-list"></datalist>
+    </label>
+    <div class="zoom-btns">
+      <button id="zoom-out" aria-label="縮小">−</button>
+      <button id="zoom-in" aria-label="拡大">＋</button>
+      <button id="zoom-fit">全体表示</button>
+    </div>
+  </div>
+  <div id="legend" class="legend" aria-label="凡例（クリックで表示切替）"></div>
+</section>
+
+<main class="map-layout">
+  <div class="map-wrap" id="map-wrap">
+    <svg id="map" role="img" aria-label="アーティスト相関図">
+      <defs>
+        <marker id="arrow-influence" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="var(--c-influence)"></path></marker>
+        <marker id="arrow-praise" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="var(--c-praise)"></path></marker>
+      </defs>
+      <g id="viewport">
+        <g id="edges"></g>
+        <g id="nodes"></g>
+      </g>
+    </svg>
+    <p class="map-hint">ドラッグで移動／ホイール・ピンチで拡大縮小</p>
+  </div>
+  <aside class="panel" id="panel" aria-live="polite"></aside>
+</main>
+
+<footer class="site-footer">
+  <p>J-BAND DNA — 掲載するすべての線に根拠（出典）があります。根拠のない線は引いていません。</p>
+  <p><a href="/about/">データの方針と訂正の窓口</a></p>
+</footer>
+
+<script type="application/json" id="dna-data" set:html={payload}></script>
+<script>
+const DATA = JSON.parse(document.getElementById('dna-data').textContent);
+const artists = new Map(DATA.artists.map(a => [a.id, a]));
+const TYPE_ORDER = ['メンバー','前身・改名','対バン','制作陣（直接）','制作陣（カバー参加）','制作陣（間接）','影響','称賛'];
+const TYPE_STYLE = {
+  '対バン':        { color:'#4da3ff', width:2,   dash:null,    arrow:false },
+  'メンバー':      { color:'#b388ff', width:3.6, dash:null,    arrow:false },
+  '前身・改名':    { color:'#ffd54f', width:2,   dash:null,    arrow:false, double:true },
+  '制作陣（直接）':{ color:'#ff9f43', width:2.2, dash:null,    arrow:false },
+  '制作陣（カバー参加）':{ color:'#ffb26b', width:2.2, dash:null, arrow:false },
+  '制作陣（間接）':{ color:'#ff9f43', width:1.3, dash:'3 5',   arrow:false },
+  '影響':          { color:'#69d66f', width:2,   dash:null,    arrow:'arrow-influence' },
+  '称賛':          { color:'#ff7eb6', width:1.6, dash:null,    arrow:'arrow-praise' },
+};
+const svg = document.getElementById('map');
+const viewport = document.getElementById('viewport');
+const edgesG = document.getElementById('edges');
+const nodesG = document.getElementById('nodes');
+const panel = document.getElementById('panel');
+const NS = 'http://www.w3.org/2000/svg';
+const W = DATA.canvas.width, H = DATA.canvas.height;
+// 座標変換は自前で管理する（viewBoxは使わない）
+
+// ---------- 関係の索引 ----------
+const pairKey = (a,b) => [a,b].sort().join('|');
+const pairMap = new Map();
+for (const r of DATA.relations) {
+  const k = pairKey(r.from, r.to);
+  if (!pairMap.has(k)) pairMap.set(k, []);
+  pairMap.get(k).push(r);
+}
+const relByArtist = new Map();
+for (const r of DATA.relations) {
+  for (const id of [r.from, r.to]) {
+    if (!relByArtist.has(id)) relByArtist.set(id, []);
+    relByArtist.get(id).push(r);
+  }
+}
+const personalByArtist = new Map();
+for (const r of DATA.personalRelations) {
+  for (const id of [r.from, r.to]) {
+    if (!id) continue;
+    if (!personalByArtist.has(id)) personalByArtist.set(id, []);
+    personalByArtist.get(id).push(r);
+  }
+}
+const radius = a => 13 + Math.sqrt(a.degree) * 3.4;
+
+// ---------- 線の描画 ----------
+const edgeEls = new Map(); // pairKey -> [path...]
+function pathFor(a, b, offset, shrink = 0) {
+  const dx = b.x - a.x, dy = b.y - a.y;
+  const d = Math.hypot(dx, dy) || 1;
+  const ux = dx / d, uy = dy / d;
+  const x1 = a.x + ux * shrink, y1 = a.y + uy * shrink;
+  const x2 = b.x - ux * shrink, y2 = b.y - uy * shrink;
+  const mx = (x1 + x2) / 2 + (-uy) * offset, my = (y1 + y2) / 2 + (ux) * offset;
+  return `M ${x1} ${y1} Q ${mx} ${my} ${x2} ${y2}`;
+}
+for (const [k, rels] of pairMap) {
+  const [idA, idB] = k.split('|');
+  const A = artists.get(idA), B = artists.get(idB);
+  const g = document.createElementNS(NS, 'g');
+  g.setAttribute('class', 'edge-group');
+  g.dataset.pair = k;
+  const paths = [];
+  rels.forEach((r, idx) => {
+    const st = TYPE_STYLE[r.type];
+    const off = (idx - (rels.length - 1) / 2) * 16;
+    const shrink = st.arrow ? radius(artists.get(r.to)) + 4 : 2;
+    const mk = (o, w) => {
+      const p = document.createElementNS(NS, 'path');
+      p.setAttribute('d', pathFor(A, B, off + o, shrink));
+      p.setAttribute('fill', 'none');
+      p.setAttribute('stroke', st.color);
+      p.setAttribute('stroke-width', w);
+      p.setAttribute('class', 'edge-line');
+      p.dataset.type = r.type;
+      if (st.dash) p.setAttribute('stroke-dasharray', st.dash);
+      if (st.arrow) p.setAttribute('marker-end', `url(#${st.arrow})`);
+      return p;
+    };
+    if (st.double) { paths.push(mk(-4, 1.8), mk(4, 1.8)); }
+    else paths.push(mk(0, st.width));
+    for (const p of paths.slice(-(st.double ? 2 : 1))) g.appendChild(p);
+    // ヒットエリア
+    const hit = document.createElementNS(NS, 'path');
+    hit.setAttribute('d', pathFor(A, B, off, 0));
+    hit.setAttribute('fill', 'none');
+    hit.setAttribute('stroke', 'transparent');
+    hit.setAttribute('stroke-width', 16);
+    hit.setAttribute('class', 'edge-hit');
+    hit.addEventListener('click', ev => { ev.stopPropagation(); selectPair(idA, idB); });
+    g.appendChild(hit);
+  });
+  edgesG.appendChild(g);
+  edgeEls.set(k, g);
+}
+
+// ---------- ノードの描画 ----------
+const nodeEls = new Map();
+for (const a of DATA.artists) {
+  const g = document.createElementNS(NS, 'g');
+  g.setAttribute('class', 'node' + (a.status === '解散' ? ' is-dissolved' : a.status === '休止中' ? ' is-paused' : ''));
+  g.dataset.id = a.id;
+  const c = document.createElementNS(NS, 'circle');
+  c.setAttribute('cx', a.x); c.setAttribute('cy', a.y);
+  c.setAttribute('r', radius(a));
+  c.setAttribute('class', 'node-circle');
+  const t = document.createElementNS(NS, 'text');
+  t.setAttribute('x', a.x); t.setAttribute('y', a.y + radius(a) + 17);
+  t.setAttribute('class', 'node-label');
+  t.setAttribute('text-anchor', 'middle');
+  t.textContent = a.name;
+  g.appendChild(c); g.appendChild(t);
+  g.addEventListener('click', ev => { ev.stopPropagation(); selectArtist(a.id, false); });
+  nodesG.appendChild(g);
+  nodeEls.set(a.id, g);
+}
+
+// ---------- パン・ズーム ----------
+let view = { x: 0, y: 0, k: 1 };
+function applyView() { viewport.setAttribute('transform', `translate(${view.x} ${view.y}) scale(${view.k})`); }
+function fit() {
+  const rect = svg.getBoundingClientRect();
+  const k = Math.min(rect.width / W, rect.height / H) * 0.98;
+  view = { k, x: (rect.width - W * k) / 2, y: (rect.height - H * k) / 2 };
+  applyView();
+}
+function centerOn(a, k) {
+  const rect = svg.getBoundingClientRect();
+  const kk = k ?? Math.max(view.k, 0.55);
+  view = { k: kk, x: rect.width / 2 - a.x * kk, y: rect.height / 2 - a.y * kk };
+  applyView();
+}
+let drag = null;
+svg.addEventListener('pointerdown', e => { drag = { x: e.clientX, y: e.clientY, vx: view.x, vy: view.y }; svg.setPointerCapture(e.pointerId); });
+svg.addEventListener('pointermove', e => { if (!drag) return; view.x = drag.vx + (e.clientX - drag.x); view.y = drag.vy + (e.clientY - drag.y); applyView(); });
+svg.addEventListener('pointerup', () => { drag = null; });
+svg.addEventListener('click', () => clearSelection());
+svg.addEventListener('wheel', e => {
+  e.preventDefault();
+  const rect = svg.getBoundingClientRect();
+  const mx = e.clientX - rect.left, my = e.clientY - rect.top;
+  const factor = e.deltaY < 0 ? 1.12 : 1 / 1.12;
+  const nk = Math.min(3.2, Math.max(0.05, view.k * factor));
+  view.x = mx - (mx - view.x) * (nk / view.k);
+  view.y = my - (my - view.y) * (nk / view.k);
+  view.k = nk; applyView();
+}, { passive: false });
+document.getElementById('zoom-in').addEventListener('click', () => { view.k = Math.min(3.2, view.k * 1.25); applyView(); });
+document.getElementById('zoom-out').addEventListener('click', () => { view.k = Math.max(0.05, view.k / 1.25); applyView(); });
+document.getElementById('zoom-fit').addEventListener('click', fit);
+
+// ---------- 凡例（種別フィルタ） ----------
+const hiddenTypes = new Set();
+const legend = document.getElementById('legend');
+for (const t of TYPE_ORDER) {
+  const st = TYPE_STYLE[t];
+  const b = document.createElement('button');
+  b.className = 'legend-item'; b.dataset.type = t;
+  b.innerHTML = `<span class="legend-swatch" style="--sw:${st.color}"></span>${t}<span class="legend-count">${DATA.relations.filter(r => r.type === t).length}</span>`;
+  b.addEventListener('click', () => {
+    if (hiddenTypes.has(t)) hiddenTypes.delete(t); else hiddenTypes.add(t);
+    b.classList.toggle('is-off', hiddenTypes.has(t));
+    for (const p of edgesG.querySelectorAll('.edge-line')) {
+      if (p.dataset.type === t) p.style.display = hiddenTypes.has(t) ? 'none' : '';
+    }
+  });
+  legend.appendChild(b);
+}
+
+// ---------- パネル ----------
+function el(tag, cls, text) { const e = document.createElement(tag); if (cls) e.className = cls; if (text != null) e.textContent = text; return e; }
+function typeBadge(t) { const s = el('span', 'badge'); s.style.setProperty('--sw', TYPE_STYLE[t].color); s.textContent = t; return s; }
+function levelBadge(level) { const s = el('span', 'level-badge'); s.textContent = level; return s; }
+function relationItem(r, otherId) {
+  const box = el('article', 'rel-item');
+  const head = el('div', 'rel-head');
+  head.appendChild(typeBadge(r.type));
+  head.appendChild(levelBadge(r.level));
+  box.appendChild(head);
+  if (otherId) {
+    const other = artists.get(otherId);
+    const btn = el('button', 'rel-other');
+    const arrow = r.directed ? (r.from === otherId ? '←' : '→') : '⇔';
+    btn.textContent = `${arrow} ${other ? other.name : r.fromName === (artists.get(r.from)?.name) ? r.toName : r.fromName}`;
+    btn.addEventListener('click', () => selectArtist(otherId, true));
+    box.appendChild(btn);
+  }
+  if (r.typeDetail && r.typeDetail !== r.type) box.appendChild(el('p', 'rel-detail', r.typeDetail));
+  if (r.mediator) box.appendChild(el('p', 'rel-mediator', `媒介者：${r.mediator}`));
+  if (r.summary) box.appendChild(el('p', 'rel-summary', r.summary));
+  const src = el('div', 'rel-sources');
+  src.appendChild(el('span', 'src-label', '出典'));
+  const ul = el('ul');
+  for (const s of r.sources) {
+    const li = el('li');
+    if (s.url) { const a = el('a', null, s.title); a.href = s.url; a.target = '_blank'; a.rel = 'noopener'; li.appendChild(a); }
+    else li.textContent = s.title;
+    ul.appendChild(li);
+  }
+  src.appendChild(ul);
+  box.appendChild(src);
+  return box;
+}
+function statusBadge(a) {
+  const s = el('span', 'status-badge st-' + a.status);
+  s.textContent = a.statusLabel;
+  return s;
+}
+let selected = null;
+function clearSelection() {
+  selected = null;
+  for (const g of nodeEls.values()) g.classList.remove('is-selected', 'is-neighbor', 'is-dim');
+  for (const g of edgeEls.values()) g.classList.remove('is-dim', 'is-active');
+}
+function highlight(id) {
+  const neighbors = new Set([id]);
+  for (const r of relByArtist.get(id) ?? []) { neighbors.add(r.from); neighbors.add(r.to); }
+  for (const [nid, g] of nodeEls) {
+    g.classList.toggle('is-selected', nid === id);
+    g.classList.toggle('is-neighbor', nid !== id && neighbors.has(nid));
+    g.classList.toggle('is-dim', !neighbors.has(nid));
+  }
+  for (const [k, g] of edgeEls) {
+    const [a, b] = k.split('|');
+    const active = a === id || b === id;
+    g.classList.toggle('is-active', active);
+    g.classList.toggle('is-dim', !active);
+  }
+}
+function selectArtist(id, pan) {
+  const a = artists.get(id); if (!a) return;
+  clearSelection(); selected = { kind: 'artist', id };
+  highlight(id);
+  if (pan) centerOn(a);
+  panel.innerHTML = '';
+  panel.appendChild(el('p', 'panel-kicker', 'アーティスト'));
+  const h = el('h2', 'panel-title', a.name); panel.appendChild(h);
+  const meta = el('div', 'panel-meta');
+  meta.appendChild(statusBadge(a));
+  meta.appendChild(el('span', 'deg', `関係 ${a.degree} 件`));
+  meta.appendChild(el('span', 'cluster', a.clusterLabel));
+  panel.appendChild(meta);
+  const rels = [...(relByArtist.get(id) ?? [])].sort((x, y) => TYPE_ORDER.indexOf(x.type) - TYPE_ORDER.indexOf(y.type) || x.id - y.id);
+  for (const r of rels) panel.appendChild(relationItem(r, r.from === id ? r.to : r.from));
+  const pers = personalByArtist.get(id) ?? [];
+  if (pers.length) {
+    panel.appendChild(el('h3', 'panel-subtitle', '個人名義の関係（線は引いていない記録）'));
+    for (const r of pers) {
+      const otherId = r.from === id ? r.to : r.from;
+      panel.appendChild(relationItem(r, artists.has(otherId) ? otherId : null));
+      if (!artists.has(otherId)) {
+        const p = el('p', 'rel-other-static', `⇔ ${r.from === id ? r.toName : r.fromName}（個人名義）`);
+        panel.lastChild.prepend(p);
+      }
+    }
+  }
+  panel.scrollTop = 0;
+  document.body.classList.add('panel-open');
+}
+function selectPair(idA, idB) {
+  const A = artists.get(idA), B = artists.get(idB);
+  clearSelection(); selected = { kind: 'pair', idA, idB };
+  for (const [nid, g] of nodeEls) g.classList.toggle('is-selected', nid === idA || nid === idB);
+  for (const [k, g] of edgeEls) g.classList.toggle('is-active', k === pairKey(idA, idB));
+  panel.innerHTML = '';
+  panel.appendChild(el('p', 'panel-kicker', '関係の詳細'));
+  const h = el('h2', 'panel-title pair-title');
+  const b1 = el('button', 'pair-name', A.name); b1.addEventListener('click', () => selectArtist(idA, true));
+  const b2 = el('button', 'pair-name', B.name); b2.addEventListener('click', () => selectArtist(idB, true));
+  h.append(b1, el('span', 'pair-x', '×'), b2);
+  panel.appendChild(h);
+  const rels = [...(pairMap.get(pairKey(idA, idB)) ?? [])].sort((x, y) => TYPE_ORDER.indexOf(x.type) - TYPE_ORDER.indexOf(y.type) || x.id - y.id);
+  for (const r of rels) {
+    const item = relationItem(r, null);
+    const dir = el('p', 'rel-dir', r.directed ? `${r.fromName} → ${r.toName}` : `${r.fromName} ⇔ ${r.toName}`);
+    item.insertBefore(dir, item.children[1] ?? null);
+    panel.appendChild(item);
+  }
+  panel.scrollTop = 0;
+  document.body.classList.add('panel-open');
+}
+
+// ---------- 検索 ----------
+const dl = document.getElementById('artist-list');
+for (const a of DATA.artists) { const o = document.createElement('option'); o.value = a.name; dl.appendChild(o); }
+document.getElementById('search').addEventListener('change', e => {
+  const a = DATA.artists.find(x => x.name === e.target.value.trim());
+  if (a) selectArtist(a.id, true);
+});
+
+// ---------- 初期表示 ----------
+fit();
+window.addEventListener('resize', () => { if (!selected) fit(); });
+selectArtist('ishiwaka-shun', false);
+</script>
+
+<style>
+  .site-header{display:flex;justify-content:space-between;align-items:flex-end;gap:16px;
+    padding:18px 22px 10px;border-bottom:1px solid var(--line);flex-wrap:wrap}
+  .logo{font-size:26px;font-weight:900;letter-spacing:.06em;color:var(--text);text-decoration:none}
+  .logo span{color:var(--accent)}
+  .tagline{margin:2px 0 0;color:var(--muted);font-size:13px}
+  .head-right{text-align:right}
+  .counts{margin:0 0 4px;font-size:14px;color:var(--muted)}
+  .counts strong{color:var(--text);font-size:17px}
+  .head-right nav a{font-size:13px}
+  .intro{padding:14px 22px 6px;max-width:1100px}
+  .lead-copy{font-size:22px;font-weight:800;margin:0 0 6px}
+  .intro-sub{margin:0;color:var(--muted);font-size:14px;line-height:1.7}
+  .controls-row{display:flex;gap:12px;flex-wrap:wrap;margin-top:14px;align-items:center}
+  .search-box input{width:min(420px,80vw);padding:10px 14px;border-radius:999px;border:1px solid var(--line);
+    background:var(--bg3);color:var(--text);font-size:14px}
+  .zoom-btns{display:flex;gap:6px}
+  .zoom-btns button,.legend-item{cursor:pointer}
+  .zoom-btns button{background:var(--bg3);color:var(--text);border:1px solid var(--line);
+    border-radius:999px;padding:8px 14px;font-size:14px}
+  .legend{display:flex;gap:8px;flex-wrap:wrap;margin:12px 0 4px}
+  .legend-item{display:inline-flex;align-items:center;gap:7px;background:var(--bg2);color:var(--text);
+    border:1px solid var(--line);border-radius:999px;padding:5px 11px;font-size:12.5px}
+  .legend-item.is-off{opacity:.38}
+  .legend-swatch{width:18px;height:0;border-top:3px solid var(--sw);border-radius:2px}
+  .legend-count{color:var(--muted);font-size:11.5px}
+  .map-layout{display:grid;grid-template-columns:1fr 380px;gap:0;border-top:1px solid var(--line);
+    height:calc(100dvh - 250px);min-height:480px}
+  .map-wrap{position:relative;background:radial-gradient(1200px 700px at 50% 40%,#191919,#121212)}
+  #map{width:100%;height:100%;display:block;touch-action:none;cursor:grab}
+  #map:active{cursor:grabbing}
+  .map-hint{position:absolute;left:12px;bottom:8px;margin:0;color:var(--muted);font-size:11.5px;pointer-events:none}
+  .node{cursor:pointer}
+  .node-circle{fill:#232323;stroke:#8a8a8a;stroke-width:1.6}
+  .node.is-dissolved .node-circle{stroke:#5c5c5c;stroke-dasharray:4 3}
+  .node.is-paused .node-circle{stroke:#f5a623}
+  .node-label{fill:#e8e8e8;font-size:15px;font-weight:600;paint-order:stroke;stroke:#121212;stroke-width:4px;pointer-events:none}
+  .node.is-dissolved .node-label{fill:#9a9a9a}
+  .node.is-selected .node-circle{stroke:var(--accent);stroke-width:3.4;fill:#3a1420}
+  .node.is-dim,.edge-group.is-dim{opacity:.13}
+  .edge-group.is-active .edge-line{filter:brightness(1.5)}
+  .panel{background:var(--bg2);border-left:1px solid var(--line);overflow-y:auto;padding:18px 18px 40px}
+  .panel-kicker{margin:0;color:var(--accent);font-size:12px;font-weight:700;letter-spacing:.12em}
+  .panel-title{margin:4px 0 10px;font-size:24px;line-height:1.3}
+  .pair-title{display:flex;align-items:center;gap:8px;flex-wrap:wrap;font-size:20px}
+  .pair-name{background:none;border:none;color:var(--text);font:inherit;font-weight:800;cursor:pointer;padding:0;border-bottom:2px solid var(--accent)}
+  .pair-x{color:var(--muted)}
+  .panel-meta{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin-bottom:14px}
+  .status-badge{font-size:12px;padding:3px 9px;border-radius:999px;border:1px solid var(--line);background:var(--bg3)}
+  .status-badge.st-解散{color:#9a9a9a}
+  .status-badge.st-休止中{color:#f5c169;border-color:#6b5320}
+  .deg,.cluster{font-size:12.5px;color:var(--muted)}
+  .panel-subtitle{font-size:15px;margin:22px 0 8px;color:var(--muted)}
+  .rel-item{background:var(--bg3);border:1px solid var(--line);border-radius:12px;padding:12px 13px;margin-bottom:10px}
+  .rel-head{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:7px}
+  .badge{font-size:12px;font-weight:700;padding:3px 9px;border-radius:999px;color:#121212;background:var(--sw)}
+  .level-badge{font-size:11.5px;padding:3px 8px;border-radius:999px;border:1px solid var(--line);color:var(--muted)}
+  .rel-other{display:block;background:none;border:none;color:var(--text);font-size:16.5px;font-weight:800;cursor:pointer;padding:0;margin:2px 0 6px;text-align:left}
+  .rel-other:hover{color:#ff5c6e}
+  .rel-other-static{font-size:15px;font-weight:700;margin:2px 0 6px}
+  .rel-dir{font-size:13.5px;color:var(--muted);margin:0 0 6px}
+  .rel-detail{font-size:12.5px;color:var(--muted);margin:0 0 6px}
+  .rel-mediator{font-size:12.5px;color:#ffb26b;margin:0 0 6px}
+  .rel-summary{font-size:13.5px;line-height:1.75;margin:0 0 8px;white-space:pre-wrap}
+  .rel-sources .src-label{font-size:11.5px;color:var(--muted);letter-spacing:.08em}
+  .rel-sources ul{margin:4px 0 0;padding-left:17px}
+  .rel-sources li{font-size:12.5px;line-height:1.6}
+  .site-footer{padding:18px 22px 30px;color:var(--muted);font-size:12.5px;border-top:1px solid var(--line)}
+  @media (max-width: 860px){
+    .map-layout{grid-template-columns:1fr;height:calc(100dvh - 210px)}
+    .panel{position:fixed;left:0;right:0;bottom:0;top:auto;max-height:56dvh;z-index:20;
+      border-left:none;border-top:2px solid var(--accent);border-radius:16px 16px 0 0;
+      box-shadow:0 -12px 32px rgba(0,0,0,.55)}
+    .lead-copy{font-size:19px}
+    .site-header{padding:14px 16px 8px}
+    .intro{padding:12px 16px 4px}
+  }
+</style>
+</Base>

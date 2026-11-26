@@ -1,0 +1,55 @@
+---
+import Base from '../layouts/Base.astro';
+const REPO = 'https://github.com/an9str0m/j-band-dna';
+---
+<Base title="このサイトについて — J-BAND DNA">
+<header class="site-header">
+  <a class="logo" href="/">J-BAND <span>DNA</span></a>
+  <nav><a href="/">相関図にもどる</a></nav>
+</header>
+<main class="about">
+  <h1>このサイトについて</h1>
+  <p class="lead">J-BAND DNA は「日本のバンドを、構造から聴く。」を掲げる音楽探索サイトです。第1弾では、アーティスト同士のつながりをたどる相関図を公開しています。まず、人と制作のつながりから。</p>
+
+  <h2>載せている関係</h2>
+  <ul>
+    <li><strong>対バン</strong>：ツーマンや主催イベントへの招聘など、対バンとして出演した公演</li>
+    <li><strong>メンバー</strong>：正規メンバーの兼任・在籍（固定編成として明記された合奏形態などを含む）</li>
+    <li><strong>前身・改名</strong>：前身バンドから改名して続いている関係</li>
+    <li><strong>制作陣（直接）</strong>：共作・客演・楽曲提供・演奏参加など、作品や公演への直接の関与</li>
+    <li><strong>制作陣（カバー参加）</strong>：トリビュート盤などで相手の楽曲をカバー収録した参加</li>
+    <li><strong>制作陣（間接）</strong>：共通の制作陣・媒介者を介したつながり（媒介者を明記しています）</li>
+    <li><strong>影響</strong>：受け手本人が、活動の起点・転機になったと明言している関係（矢印は影響を受けた側へ向きます）</li>
+    <li><strong>称賛</strong>：リスペクトや目標意識の表明にとどまる関係（影響とは分けて数えています）</li>
+  </ul>
+  <p>個人名義でのみ成立する関与は、バンド同士の線としては引かず、各アーティストのパネルに「個人名義の関係」として別枠で記録しています。</p>
+
+  <h2>データの根拠方針</h2>
+  <ul>
+    <li><strong>すべての線に出典があります。</strong>根拠が1件も確認できない関係は、線を引いていません。</li>
+    <li>各関係には出典リンクと根拠レベル（一次資料／専門媒体／その他）を併記しています。公式発表や本人の発言を優先し、他社が引用・報道したものはその旨が分かるようにしています。</li>
+    <li>直接の関与と、媒介者を介した間接のつながりは区別しています。称賛を「影響」とは言いません。</li>
+    <li>出典が取れなかった組み合わせは「確認できなかった」として記録に残し、水増しはしません。</li>
+  </ul>
+
+  <h2>訂正・情報提供の窓口</h2>
+  <p>事実誤りのご指摘、出典のある新しい関係の情報提供は、GitHub リポジトリの Issues で受け付けています。</p>
+  <p><a class="issue-link" href={`${REPO}/issues`} target="_blank" rel="noopener">GitHub Issues で訂正・情報提供をする</a></p>
+  <p class="repo-line">リポジトリ：<a href={REPO} target="_blank" rel="noopener">github.com/an9str0m/j-band-dna</a></p>
+</main>
+<footer class="site-footer"><p>J-BAND DNA</p></footer>
+<style>
+  .site-header{display:flex;justify-content:space-between;align-items:center;padding:18px 22px;border-bottom:1px solid var(--line)}
+  .logo{font-size:24px;font-weight:900;letter-spacing:.06em;color:var(--text);text-decoration:none}
+  .logo span{color:var(--accent)}
+  .about{max-width:760px;margin:0 auto;padding:28px 22px 50px;line-height:1.85;font-size:15px}
+  .about h1{font-size:27px;margin:0 0 14px}
+  .about h2{font-size:19px;margin:34px 0 8px;border-left:4px solid var(--accent);padding-left:10px}
+  .lead{color:var(--text)}
+  .about li{margin-bottom:5px}
+  .issue-link{display:inline-block;background:var(--accent);color:#fff;text-decoration:none;font-weight:700;
+    padding:11px 20px;border-radius:999px;margin-top:4px}
+  .repo-line{color:var(--muted);font-size:13px}
+  .site-footer{padding:16px 22px;color:var(--muted);font-size:12.5px;border-top:1px solid var(--line)}
+</style>
+</Base>
